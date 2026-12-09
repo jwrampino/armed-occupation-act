@@ -1,0 +1,50 @@
+{
+  "townships": [
+    {
+      "township": "11 South",
+      "range": "31 East",
+      "sheet_number": "10",
+      "line_numbers": [
+        "351",
+        "352",
+        "353",
+        "353",
+        "354",
+        "359",
+        "360",
+        "361",
+        "364",
+        "364",
+        "364",
+        "366",
+        "367",
+        "367",
+        "369",
+        "370",
+        "370"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": null
+    },
+    {
+      "township": "12 & 13 South",
+      "range": "31 & 32 East",
+      "sheet_number": "10",
+      "line_numbers": [
+        "153",
+        "153",
+        "153",
+        "153",
+        "154",
+        "155",
+        "155"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": null
+    }
+  ]
+}

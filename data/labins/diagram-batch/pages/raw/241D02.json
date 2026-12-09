@@ -1,0 +1,18 @@
+{
+  "townships": [
+    {
+      "township": "T 19 S",
+      "range": "R 24 E",
+      "sheet_number": "II",
+      "line_numbers": [
+        "11"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [
+        "11"
+      ],
+      "note": null
+    }
+  ]
+}

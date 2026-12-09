@@ -1,0 +1,24 @@
+{
+  "townships": [
+    {
+      "township": "Township 15 South",
+      "range": "Range 22 East",
+      "sheet_number": "4",
+      "line_numbers": [
+        "17",
+        "16",
+        "17",
+        "17",
+        "18",
+        "18"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [
+        "17",
+        "16"
+      ],
+      "note": "17 and 16 on the north line of Sec. 37 may be section numbers or field note page numbers."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "townships": [
+    {
+      "township": "12 S",
+      "range": "15 E",
+      "sheet_number": "4",
+      "line_numbers": [
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "52"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": null
+    }
+  ]
+}

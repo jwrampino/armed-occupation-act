@@ -1,0 +1,33 @@
+{
+  "townships": [
+    {
+      "township": "Township 15 South.",
+      "range": "Range 23 East.",
+      "sheet_number": "27",
+      "line_numbers": [
+        "396",
+        "397",
+        "398",
+        "399",
+        "400",
+        "401",
+        "472",
+        "473",
+        "474",
+        "475",
+        "476",
+        "477",
+        "478",
+        "479",
+        "480",
+        "481",
+        "482",
+        "483"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": "exterior boundaries only, no interior section lines drawn"
+    }
+  ]
+}

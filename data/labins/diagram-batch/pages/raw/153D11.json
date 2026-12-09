@@ -1,0 +1,16 @@
+{
+  "townships": [
+    {
+      "township": "34 South",
+      "range": "17 East",
+      "sheet_number": "11",
+      "line_numbers": [],
+      "stated_pages": [420, 427],
+      "text": "The Field Notes for this Township contained in this Volume, has relation to Permits and other miscellaneous examination and will be found on Pages 420. to 428.",
+      "uncertain": [
+        "427"
+      ],
+      "note": "frame only, no lines drawn; 7 written above 8 in page 428"
+    }
+  ]
+}

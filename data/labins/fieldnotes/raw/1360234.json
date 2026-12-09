@@ -1,0 +1,25 @@
+{
+  "page_type": "field notes",
+  "header": "234\nT 19 R 23 S & E Section 1\nNorth Boundary - running East",
+  "page_number": "234",
+  "lines": [
+    "16.50 To road N & S. Co.",
+    "19.00 To savanna (now full of water)",
+    "37.50 x savanna",
+    "40.00 Set 1/2 mile post",
+    "Bearing { Pine N 20 1/2° E .19",
+    "Trees { Pine S 10° W .10",
+    "80.40 Intersect East Boundary 28 lks north",
+    "temporary post permanant post",
+    "Bearing { Pine N 38° E .41",
+    "Trees { Pine S 63 1/4° E .68",
+    "Pine N 35 1/2° W .58",
+    "Pine S 69 1/2° W .13",
+    "3d rate pine land"
+  ],
+  "uncertain": [
+    "Section 1",
+    "post",
+    "3d"
+  ]
+}

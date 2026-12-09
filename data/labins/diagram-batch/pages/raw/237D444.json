@@ -1,0 +1,24 @@
+{
+  "townships": [
+    {
+      "township": "T 33 S",
+      "range": "R 17 E",
+      "sheet_number": "444",
+      "line_numbers": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [
+        "4"
+      ],
+      "note": "Meander line drawn across sections 22, 27, 26, and 35 labeled 'Meanders'; page 4 on the line between sections 22 and 27 may be obscured."
+    }
+  ]
+}

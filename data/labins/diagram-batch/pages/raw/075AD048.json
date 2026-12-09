@@ -1,0 +1,16 @@
+{
+  "townships": [
+    {
+      "township": "Township 21 South",
+      "range": "Range 18 East",
+      "sheet_number": "48",
+      "line_numbers": [],
+      "stated_pages": [471, 483],
+      "text": "The Field Notes of this Township, found in this volume have reference to Permits and the extension of lines through the same and can be found on pages 471 to 475 also from 476 to 483 inclusive.",
+      "uncertain": [
+        "471 to 475"
+      ],
+      "note": "frame only, no lines drawn"
+    }
+  ]
+}

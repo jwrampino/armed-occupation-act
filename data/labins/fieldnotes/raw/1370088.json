@@ -1,0 +1,26 @@
+{
+  "page_type": "field notes",
+  "header": "88\nT19 R24 S&E Section 12\n85\nEast Boundary running North",
+  "page_number": "88",
+  "lines": [
+    "11.00 To savanna",
+    "34.00 x savanna",
+    "40.00 Set 1/2 mile post",
+    "Bearing { Pine N 25 1/4° W . 54",
+    "Trees { Pine S 40 1/2° E . 42",
+    "65.00 To deep open pond & offset",
+    "East 3.00",
+    "North 13.50",
+    "West 3.00",
+    "78.50 therefore x pond",
+    "80.00 Set temporary post",
+    "79.00 Intersection"
+  ],
+  "uncertain": [
+    "12",
+    "85",
+    "54",
+    "therefore",
+    "79.00"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "townships": [
+    {
+      "township": "13 S.",
+      "range": "Rs. 19 + 20 E.",
+      "sheet_number": null,
+      "line_numbers": [
+        "182",
+        "185",
+        "169",
+        "198",
+        "170",
+        "199",
+        "173",
+        "181",
+        "174",
+        "200",
+        "175",
+        "180",
+        "177"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": null
+    },
+    {
+      "township": "14 S.",
+      "range": "Rs. 19 + 20 E.",
+      "sheet_number": null,
+      "line_numbers": [
+        "184",
+        "201",
+        "201",
+        "202",
+        "202",
+        "203",
+        "203"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": null
+    }
+  ]
+}

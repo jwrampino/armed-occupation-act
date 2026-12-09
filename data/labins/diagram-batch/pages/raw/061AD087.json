@@ -1,0 +1,38 @@
+{
+  "townships": [
+    {
+      "township": "Township 17 South",
+      "range": "Range 29 East",
+      "sheet_number": "87",
+      "line_numbers": [
+        "674",
+        "671",
+        "674",
+        "671",
+        "674",
+        "671",
+        "672",
+        "670",
+        "672"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": null
+    },
+    {
+      "township": "T 18. S.",
+      "range": "R. 29 E.",
+      "sheet_number": "87",
+      "line_numbers": [
+        "677"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [
+        "677"
+      ],
+      "note": null
+    }
+  ]
+}

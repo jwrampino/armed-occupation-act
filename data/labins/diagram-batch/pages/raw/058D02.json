@@ -1,0 +1,61 @@
+{
+  "townships": [
+    {
+      "township": "13 South",
+      "range": "32 East",
+      "sheet_number": "2",
+      "line_numbers": [
+        "153",
+        "149",
+        "150",
+        "157",
+        "157",
+        "157",
+        "157",
+        "149"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": null
+    },
+    {
+      "township": "14 South",
+      "range": "32 East",
+      "sheet_number": "2",
+      "line_numbers": [
+        "150",
+        "158",
+        "158",
+        "158",
+        "158",
+        "159",
+        "159",
+        "159",
+        "159",
+        "162",
+        "162",
+        "161",
+        "161"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [
+        "149"
+      ],
+      "note": null
+    },
+    {
+      "township": "15 South",
+      "range": "32 East",
+      "sheet_number": "2",
+      "line_numbers": [
+        "161"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": null
+    }
+  ]
+}

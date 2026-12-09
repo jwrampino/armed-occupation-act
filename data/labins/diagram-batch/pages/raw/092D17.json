@@ -1,0 +1,40 @@
+{
+  "townships": [
+    {
+      "township": "T. 22 S.",
+      "range": "R. 18 E.",
+      "sheet_number": "17",
+      "line_numbers": [
+        "481",
+        "480",
+        "479",
+        "478",
+        "477",
+        "476"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": "frame only, no lines drawn"
+    },
+    {
+      "township": "T. 22 S.",
+      "range": "R. 19 E.",
+      "sheet_number": "17",
+      "line_numbers": [
+        "475",
+        "474",
+        "473",
+        "472",
+        "471",
+        "470"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [
+        "R. 19 E."
+      ],
+      "note": "frame only, no lines drawn"
+    }
+  ]
+}

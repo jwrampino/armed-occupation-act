@@ -1,0 +1,41 @@
+{
+  "townships": [
+    {
+      "township": "Township 10 South.",
+      "range": "Range 19 East.",
+      "sheet_number": "25",
+      "line_numbers": [
+        "248",
+        "248",
+        "248",
+        "248",
+        "248",
+        "250",
+        "250",
+        "250",
+        "250"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": "outline only, interior not surveyed"
+    },
+    {
+      "township": "Township 11 South.",
+      "range": "Range 19 East.",
+      "sheet_number": "25",
+      "line_numbers": [
+        "254",
+        "254",
+        "254",
+        "254",
+        "254",
+        "254"
+      ],
+      "stated_pages": [252, 253],
+      "text": "attempted to survey this line & failed see page 252 & 253",
+      "uncertain": [],
+      "note": "outline only, interior not surveyed"
+    }
+  ]
+}

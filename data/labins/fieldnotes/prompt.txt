@@ -1,0 +1,14 @@
+this is one page of the field notes of a deputy surveyor working for the surveyor general of Florida, written by hand between the 1820s and the 1850s. a page holds the notes of one or more survey lines. each line of notes gives distances in chains, bearings, the trees marked at corners and posts, and, at the end of a stretch, a short description of the land, for example 'Land level 3rd rate timber pine and Black Jack' or 'Swamp timber Bay Gum and Cypress'.
+transcribe the whole page, every line, from top to bottom.
+return one json object with these keys:
+- page_type: 'field notes' if the page holds survey notes, 'blank' if nothing is written, 'title or affidavit' for a title page, oath, certificate or index, 'other' for anything else
+- header: the text written above the first line of notes, such as the township, range, section or the page number, copied as written. null if there is none
+- page_number: the page number written on the page, as a string. null if there is none
+- lines: list of strings, one for each line written on the page, copied exactly as written, including numbers, bearings, tree names and the land description. notes written in a margin are their own lines
+- uncertain: list of strings, the words or numbers you are unsure of
+
+rules:
+- copy exactly as written. keep abbreviations, spelling and capital letters. never correct or complete a word
+- write [illegible] for a word you cannot read. never guess a number
+- if a line says 'as before', 'same' or has ditto marks, copy it as written
+- do not add anything that is not on the page

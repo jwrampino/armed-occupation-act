@@ -1,0 +1,50 @@
+{
+  "townships": [
+    {
+      "township": "Township 18 South",
+      "range": "Range 17 East",
+      "sheet_number": "11",
+      "line_numbers": [
+        "17",
+        "17",
+        "17",
+        "18",
+        "18",
+        "18",
+        "20",
+        "20",
+        "19",
+        "19",
+        "19",
+        "19"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": "frame only, no interior lines drawn"
+    },
+    {
+      "township": "Township 19 South",
+      "range": "Range 17 East",
+      "sheet_number": "11",
+      "line_numbers": [
+        "23",
+        "23",
+        "23",
+        "24",
+        "24",
+        "24",
+        "22",
+        "22",
+        "22",
+        "21",
+        "21",
+        "21"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": "frame only, no interior lines drawn"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "townships": [
+    {
+      "township": "Township 5",
+      "range": "Range 19. So & East",
+      "sheet_number": "1",
+      "line_numbers": [],
+      "stated_pages": [26, 32],
+      "text": "Transcribed 26 to 32.",
+      "uncertain": [
+        "Township 5"
+      ],
+      "note": "title page, no grid or lines drawn"
+    }
+  ]
+}

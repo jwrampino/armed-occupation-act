@@ -1,0 +1,14 @@
+{
+  "townships": [
+    {
+      "township": "Township 12 South",
+      "range": "Range 19 East",
+      "sheet_number": "3",
+      "line_numbers": [],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": "Numbers 1 to 6 on the Domingo Acosta claim boundary appear to be course numbers, not page references; no field note page numbers are shown."
+    }
+  ]
+}

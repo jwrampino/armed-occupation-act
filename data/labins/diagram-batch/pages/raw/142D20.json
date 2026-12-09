@@ -1,0 +1,21 @@
+{
+  "townships": [
+    {
+      "township": "14 S",
+      "range": "23 E",
+      "sheet_number": "20",
+      "line_numbers": [
+        "434",
+        "435",
+        "435 & 436",
+        "436 & 437",
+        "437 & 438",
+        "438 & 439"
+      ],
+      "stated_pages": [410, 429],
+      "text": "The balance of T 13 & 14 and of R 22 & 23 is to be found on page 410 to page 429",
+      "uncertain": [],
+      "note": "Heading reads Township 13 & 14 South Range 22 & 23 East; plat grid is labeled T 14 S R 23 E"
+    }
+  ]
+}

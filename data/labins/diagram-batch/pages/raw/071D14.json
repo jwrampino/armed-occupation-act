@@ -1,0 +1,33 @@
+{
+  "townships": [
+    {
+      "township": "18 South",
+      "range": "17 East",
+      "sheet_number": "14",
+      "line_numbers": [
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "45",
+        "44",
+        "43",
+        "42",
+        "41",
+        "40",
+        "386",
+        "387",
+        "388",
+        "389",
+        "390",
+        "391"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": "frame only, no interior lines drawn"
+    }
+  ]
+}

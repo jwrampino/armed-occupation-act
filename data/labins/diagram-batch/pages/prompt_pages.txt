@@ -1,0 +1,25 @@
+this is a survey plat sheet from the field note volumes of the surveyor general of Florida. one sheet shows one township or two townships, one above the other.
+for each township on the sheet, find the page numbers of the field notes of that township. they are written in these ways:
+- small numbers written on or beside the township lines and section lines of the grid, one for each line surveyed. a page number can be any number from 1 up to the hundreds. copy every one
+- a sentence that names the pages, for example 'will be found on Pages 420 to 427'
+- numbers written beside a drawn feature such as a claim, lake or pond, when they are clearly page references
+
+do not include:
+- the section numbers 1 to 36 written inside the squares of the grid
+- the number of the plat itself, usually in a top corner. give it as sheet_number
+- chain lengths and distances such as 80.30 or 79.98, areas such as A.80 or A.160, the year and the compass variation
+
+return one json object with one key, townships, a list with one entry per township on the sheet from top to bottom. each entry has these keys:
+- township: the township as written
+- range: the range as written
+- sheet_number: the number of the plat itself as a string, null if there is none
+- line_numbers: list of strings, every page number written on the lines of this township, copied exactly as written (for example '7 1/2'). an empty list if there are none
+- stated_pages: [first, last] as numbers if a sentence names the pages, otherwise null
+- text: the sentence that names the pages, copied exactly, otherwise null
+- uncertain: list of strings, the numbers or readings you are unsure about
+- note: a short string, for example 'frame only, no lines drawn'. null if there is nothing to say
+
+rules:
+- copy numbers exactly as written. never guess a number you cannot read, put it in uncertain
+- do not add a page number that is not on the plat
+- the message that comes with the image lists the townships the index gives for this file. use it only to know what to look for, and report the townships as they are written on the sheet

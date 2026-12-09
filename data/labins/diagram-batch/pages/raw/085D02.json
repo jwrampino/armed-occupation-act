@@ -1,0 +1,65 @@
+{
+  "townships": [
+    {
+      "township": "T 10 & 11 S.",
+      "range": "R 19 E.",
+      "sheet_number": "2",
+      "line_numbers": [
+        "40",
+        "43",
+        "43",
+        "44",
+        "44"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": null
+    },
+    {
+      "township": "Township 10 & 11 S.",
+      "range": "Range 20 East.",
+      "sheet_number": "2",
+      "line_numbers": [
+        "33",
+        "33",
+        "35",
+        "36",
+        "37",
+        "39",
+        "40",
+        "40",
+        "41",
+        "41",
+        "41",
+        "45",
+        "45",
+        "45",
+        "46",
+        "46",
+        "46",
+        "47",
+        "47",
+        "48",
+        "48",
+        "48",
+        "48",
+        "48",
+        "49",
+        "50",
+        "51",
+        "53",
+        "53",
+        "54",
+        "55",
+        "64",
+        "64",
+        "65"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": null
+    }
+  ]
+}

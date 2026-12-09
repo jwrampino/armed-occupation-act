@@ -1,0 +1,63 @@
+{
+  "townships": [
+    {
+      "township": "T. 34 S.",
+      "range": "R. 40 E",
+      "sheet_number": "5",
+      "line_numbers": [
+        "404",
+        "414",
+        "415",
+        "416",
+        "417",
+        "418",
+        "420",
+        "431"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [
+        "420"
+      ],
+      "note": null
+    },
+    {
+      "township": "T. 35 S.",
+      "range": "R. 40 E. T. 35 S. R. 41 E",
+      "sheet_number": null,
+      "line_numbers": [
+        "371",
+        "372",
+        "374",
+        "375",
+        "376",
+        "377",
+        "378",
+        "379",
+        "381",
+        "382",
+        "383",
+        "384",
+        "385",
+        "386",
+        "387",
+        "388",
+        "389",
+        "396",
+        "397",
+        "397",
+        "398",
+        "399"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [
+        "386",
+        "387",
+        "388",
+        "389"
+      ],
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "townships": [
+    {
+      "township": "Township 12 South.",
+      "range": "Range 19 East.",
+      "sheet_number": "27",
+      "line_numbers": [
+        "258",
+        "258",
+        "258",
+        "258",
+        "259",
+        "259",
+        "266",
+        "266",
+        "266",
+        "267",
+        "267",
+        "267"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": "exterior boundaries only, no interior lines drawn"
+    },
+    {
+      "township": "Township 13 South.",
+      "range": "Range 19 East.",
+      "sheet_number": "27",
+      "line_numbers": [
+        "260",
+        "260",
+        "260",
+        "261",
+        "261",
+        "261",
+        "262",
+        "262",
+        "262",
+        "262",
+        "263",
+        "263"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": "exterior boundaries only, no interior lines drawn"
+    }
+  ]
+}

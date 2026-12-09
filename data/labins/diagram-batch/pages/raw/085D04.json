@@ -1,0 +1,33 @@
+{
+  "townships": [
+    {
+      "township": "T. 10 S.",
+      "range": "Range 20 East",
+      "sheet_number": "4",
+      "line_numbers": [
+        "35",
+        "36"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": null
+    },
+    {
+      "township": "T. 11 S.",
+      "range": "Range 20 East",
+      "sheet_number": "4",
+      "line_numbers": [
+        "33",
+        "34 and 35",
+        "37"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [
+        "p 33"
+      ],
+      "note": null
+    }
+  ]
+}

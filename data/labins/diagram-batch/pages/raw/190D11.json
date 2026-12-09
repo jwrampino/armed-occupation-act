@@ -1,0 +1,28 @@
+{
+  "townships": [
+    {
+      "township": "Townships 19 & 20 S.",
+      "range": "Ranges 30 & 31 East",
+      "sheet_number": "11",
+      "line_numbers": [
+        "397",
+        "398",
+        "398",
+        "400",
+        "401",
+        "402",
+        "403",
+        "404",
+        "405",
+        "405",
+        "405"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [
+        "398"
+      ],
+      "note": null
+    }
+  ]
+}

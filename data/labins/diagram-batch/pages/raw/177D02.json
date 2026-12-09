@@ -1,0 +1,23 @@
+{
+  "townships": [
+    {
+      "township": "Township 10. South",
+      "range": "Range 19 East",
+      "sheet_number": "2",
+      "line_numbers": [
+        "8",
+        "9",
+        "9",
+        "10",
+        "10"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [
+        "23",
+        "//"
+      ],
+      "note": "Numbers are written along the boundary lines of the G. J. F. Clarke claim. '23' may be the section number for section 23 or a page reference; '//' may represent 11 or tie marks."
+    }
+  ]
+}

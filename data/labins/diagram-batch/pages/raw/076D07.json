@@ -1,0 +1,31 @@
+{
+  "townships": [
+    {
+      "township": "Township 35 South.",
+      "range": "Range 18 East.",
+      "sheet_number": "7",
+      "line_numbers": [
+        "270",
+        "271",
+        "272",
+        "273",
+        "274",
+        "274",
+        "5",
+        "276",
+        "277",
+        "278",
+        "279",
+        "280",
+        "281"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [
+        "5",
+        "274"
+      ],
+      "note": "North and west boundaries only; no interior lines drawn. The northernmost number on the west line is written as 274 with a 5 above it (likely intended as 275). Faint diagonal mark in interior resembles '171'."
+    }
+  ]
+}

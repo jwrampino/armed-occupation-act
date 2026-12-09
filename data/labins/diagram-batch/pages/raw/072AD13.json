@@ -1,0 +1,28 @@
+{
+  "townships": [
+    {
+      "township": "Township 16 South",
+      "range": "Range 22 East",
+      "sheet_number": "13",
+      "line_numbers": [
+        "431",
+        "431",
+        "430",
+        "429",
+        "429",
+        "429",
+        "428",
+        "427",
+        "427",
+        "426",
+        "425",
+        "425",
+        "P 104"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": "frame only, no interior lines drawn"
+    }
+  ]
+}

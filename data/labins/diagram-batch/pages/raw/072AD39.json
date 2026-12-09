@@ -1,0 +1,24 @@
+{
+  "townships": [
+    {
+      "township": "Township 19 South.",
+      "range": "Range 24 East.",
+      "sheet_number": "59",
+      "line_numbers": [
+        "516",
+        "517",
+        "518",
+        "519",
+        "574",
+        "575",
+        "576"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [
+        "575"
+      ],
+      "note": "exterior boundaries only, no interior section lines drawn"
+    }
+  ]
+}

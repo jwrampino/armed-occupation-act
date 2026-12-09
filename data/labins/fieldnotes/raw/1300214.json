@@ -1,0 +1,25 @@
+{
+  "page_type": "field notes",
+  "header": "T 20 R 20 S & E",
+  "page_number": "214",
+  "lines": [
+    "Traverse of Sec 12 from S to N Boundary",
+    "N W E",
+    "N10W 28 00 2775 486",
+    "N20W 20 00 1879 684",
+    "N30E 8 00 693 400",
+    "N80E 20 00 347 1970",
+    "N19E 24 60 2324 800",
+    "100.60",
+    "Traverse of Sec 1 from S to W Boundary",
+    "N W E S",
+    "N23W 24 00 2209 938",
+    "N5W 15 00 1494 131",
+    "N40W 17 00 1302 1093",
+    "S 61 1/4 W 21 00 1841 10 10",
+    "77.00"
+  ],
+  "uncertain": [
+    "10 10"
+  ]
+}

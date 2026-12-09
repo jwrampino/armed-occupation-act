@@ -1,0 +1,74 @@
+{
+  "townships": [
+    {
+      "township": "T 17 S.",
+      "range": "R. 22 E.",
+      "sheet_number": "3",
+      "line_numbers": [
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": "frame only, no section lines drawn"
+    },
+    {
+      "township": "T 18 S.",
+      "range": "R 22 E.",
+      "sheet_number": "3",
+      "line_numbers": [
+        "77",
+        "78",
+        "79",
+        "80",
+        "81",
+        "82"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": "frame only, no section lines drawn"
+    },
+    {
+      "township": "T 19 S.",
+      "range": "R 22 E.",
+      "sheet_number": "3",
+      "line_numbers": [
+        "83",
+        "84",
+        "85",
+        "86",
+        "87",
+        "88"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": "frame only, no section lines drawn"
+    },
+    {
+      "township": "T 20 S.",
+      "range": "R 22 E.",
+      "sheet_number": "3",
+      "line_numbers": [
+        "89",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [
+        "90"
+      ],
+      "note": "frame only, no section lines drawn"
+    }
+  ]
+}

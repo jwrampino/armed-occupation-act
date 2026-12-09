@@ -1,0 +1,21 @@
+{
+  "townships": [
+    {
+      "township": "Township 12 South",
+      "range": "Range 26 East",
+      "sheet_number": "15",
+      "line_numbers": [
+        "447",
+        "448",
+        "448",
+        "449",
+        "450",
+        "450"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": null
+    }
+  ]
+}

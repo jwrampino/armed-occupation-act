@@ -1,0 +1,27 @@
+{
+  "townships": [
+    {
+      "township": "Township 23 South",
+      "range": "Range 30 East",
+      "sheet_number": "29",
+      "line_numbers": [
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [],
+      "note": "frame only, no interior lines drawn"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "townships": [
+    {
+      "township": "Township 15 South.",
+      "range": "Range 13. East.",
+      "sheet_number": "13",
+      "line_numbers": [
+        "34",
+        "34",
+        "225",
+        "225",
+        "226",
+        "226",
+        "227",
+        "227",
+        "227",
+        "228",
+        "228",
+        "228",
+        "229",
+        "229",
+        "229",
+        "230",
+        "230",
+        "230",
+        "230",
+        "231",
+        "231",
+        "231",
+        "231",
+        "232",
+        "233",
+        "234",
+        "235",
+        "235"
+      ],
+      "stated_pages": null,
+      "text": null,
+      "uncertain": [
+        "235 in section 12 could be 236",
+        "tiny numbers at coast on line between sections 16 and 10"
+      ],
+      "note": "plat crossed out with large X"
+    }
+  ]
+}
