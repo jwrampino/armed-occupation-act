@@ -1,0 +1,39 @@
+vol,page,row,parsed_key,decision,corrected_key
+vol026,4,8,R29W T2S,confirm,
+vol028,3,12,R6W T6N,correct,R6W T6S
+vol032,3,0,R19W T18S,correct,R19E T18S
+vol032,3,1,R19W T19S,correct,R19E T19S
+vol032,3,2,R18W T14S,correct,R18E T14S
+vol032,3,3,R18W T15S,correct,R18E T15S
+vol032,3,4,R18W T16S,correct,R18E T16S
+vol032,3,5,R18W T17S,correct,R18E T17S
+vol032,3,6,R18W T18S,correct,R18E T18S
+vol032,3,7,R18W T19S,correct,R18E T19S
+vol032,3,8,R19W T14S,correct,R19E T14S
+vol032,3,9,R19W T15S,correct,R19E T15S
+vol032,3,10,R19W T16S,correct,R19E T16S
+vol032,3,11,R19W T17S,correct,R19E T17S
+vol078,1,0,R34E T26S,confirm,
+vol078,4,8,R34E T26S,confirm,
+vol087,1,4,R4W T3S,correct,R4W T3N
+vol087,1,5,R4W T4S,correct,R4W T4N
+vol099,1,1,R26W T7S,correct,R26E T7S
+vol099,1,2,R28W T8S,correct,R28E T8S
+vol099,1,3,R27W T8S,correct,R27E T8S
+vol099,1,4,R26W T10S,correct,R26E T10S
+vol099,1,5,R30W T9S,correct,R30E T9S
+vol099,1,6,R30W T13S,correct,R30E T13S
+vol099,1,7,R31W T14S,correct,R31E T14S
+vol099,1,8,R31W T11S,correct,R31E T11S
+vol099,1,9,R31W T12S,correct,R31E T12S
+vol099,1,10,R32W T12S,correct,R32E T12S
+vol099,1,11,R40W T35S,correct,R40E T35S
+vol099,1,12,R42W T38S,correct,R42E T38S
+vol099,1,13,R41W T38S,correct,R41E T38S
+vol099,1,14,R41W T37S,correct,R41E T37S
+vol138,1,5,R29W T2S,confirm,
+vol139,1,2,R32W T28S,correct,R32E T28S
+vol139,1,3,R32W T29S,correct,R32E T29S
+vol189,1,8,R29W T2S,confirm,
+vol210,1,8,R27E T56S,correct,R27E T36S
+vol224,2,1,R29E T60S,correct,R29E T66S
