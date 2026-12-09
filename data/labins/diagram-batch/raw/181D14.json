@@ -1,0 +1,84 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {"key": "page_number", "value": "14", "uncertain": false},
+      {"key": "township", "value": "12 South", "uncertain": false},
+      {"key": "range", "value": "25 & 26", "uncertain": false},
+      {"key": "surveyor", "value": "A McKay", "uncertain": false},
+      {"key": "year", "value": "1849", "uncertain": false},
+      {"key": "margin_notes", "value": "No var. given.", "uncertain": false}
+    ],
+    "points": [
+      {"id": "p_nw", "x": 0.112, "y": 0.238},
+      {"id": "p_1_6_top", "x": 0.239, "y": 0.240},
+      {"id": "p_6_5_top", "x": 0.366, "y": 0.244},
+      {"id": "p_5_4_top", "x": 0.493, "y": 0.247},
+      {"id": "p_4_3_top", "x": 0.620, "y": 0.249},
+      {"id": "p_3_ne", "x": 0.647, "y": 0.249},
+      {"id": "p_sw", "x": 0.093, "y": 0.771},
+      {"id": "p_se", "x": 0.825, "y": 0.783},
+      {"id": "p_grant_w", "x": 0.110, "y": 0.327},
+      {"id": "p_grant_sw", "x": 0.187, "y": 0.479},
+      {"id": "p_grant_mid_s", "x": 0.404, "y": 0.427},
+      {"id": "p_grant_mid_n", "x": 0.324, "y": 0.280},
+      {"id": "p_grant_e", "x": 0.615, "y": 0.378}
+    ],
+    "segments": [
+      {"id": "s_grant_w", "from": "p_grant_w", "to": "p_grant_sw", "label": "p. 420", "value": 420, "unit": "page", "uncertain": false},
+      {"id": "s_grant_s1", "from": "p_grant_sw", "to": "p_grant_mid_s", "label": "p. 420", "value": 420, "unit": "page", "uncertain": false},
+      {"id": "s_grant_s2", "from": "p_grant_mid_s", "to": "p_grant_e", "label": "p. 418", "value": 418, "unit": "page", "uncertain": false},
+      {"id": "s_grant_div", "from": "p_grant_mid_s", "to": "p_grant_mid_n", "label": "417", "value": 417, "unit": "page", "uncertain": false}
+    ],
+    "regions": [
+      {"label": "Juan Perchman", "bounded_by": ["s_grant_w", "s_grant_s1", "s_grant_div"]},
+      {"label": "F. P. Sanchez", "bounded_by": ["s_grant_div", "s_grant_s2"]}
+    ],
+    "annotations": [
+      {"text": "Ocklawaha river", "x": 0.412, "y": 0.283, "uncertain": false},
+      {"text": "St. Johns river", "x": 0.635, "y": 0.478, "uncertain": false},
+      {"text": "421", "x": 0.218, "y": 0.313, "uncertain": false},
+      {"text": "419", "x": 0.398, "y": 0.306, "uncertain": false}
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n+---------+---------+---------+---------+----+  ~~\n| 1       | 6  Ockla|waha  5  | 4       | 3  | ~  ~~\n|    -421 |~ ~ ~ ~ ~|~ 419~ ~ |   river |    |~  St.~\n+---~-~-~-+---------+--------~+---------+----+ ~ Johns\n|\\ Juan             | F.P. Sanchez      |    |~   river\n|12\\    Perchman    | 417               | 9  | ~    ~~\n| p.\\               |        p. 418     |    |  ~  ~  ~\n|  42\\              |                  /|    |   ~~    ~\n|   0 \\     p. 420  |                 / |----+    ~    ~\n| 13   \\------------+----------------/  | 16 |     ~   ~\n|       | 18        | 17      |         |    |     ~  ~\n+-------+-----------+---------+---------+----+      ~~\n| 24    | 19        | 20      | 21      | 22 |     ~  ~\n+-------+-----------+---------+---------+----+--+   ~  ~\n| 25    | 30        | 29      | 28      | 27 |26|   ~  ~\n+-------+-----------+---------+---------+----+--+---+  ~\n| 36    | 31        | 32      | 33      | 34 | 35   |  ~\n+-------+-----------+---------+---------+----+------+--+",
+  "links": {
+    "1": ["421"],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": ["419"],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": ["p. 418"],
+    "10": [],
+    "11": [],
+    "12": ["p. 420"],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": ["p. 420"],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

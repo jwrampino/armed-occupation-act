@@ -1,0 +1,173 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "5",
+        "uncertain": false
+      },
+      {
+        "key": "township",
+        "value": "Township 17 South. Range 16 East",
+        "uncertain": false
+      },
+      {
+        "key": "township_2",
+        "value": "Township 18 South. Range 16 East",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "By J. B. Clements",
+        "uncertain": true
+      },
+      {
+        "key": "year",
+        "value": "1835",
+        "uncertain": false
+      },
+      {
+        "key": "margin_note",
+        "value": "No variation given.",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {
+        "id": "p1",
+        "x": 0.255,
+        "y": 0.118
+      },
+      {
+        "id": "p2",
+        "x": 0.808,
+        "y": 0.114
+      },
+      {
+        "id": "p3",
+        "x": 0.812,
+        "y": 0.457
+      },
+      {
+        "id": "p4",
+        "x": 0.354,
+        "y": 0.457
+      },
+      {
+        "id": "p5",
+        "x": 0.258,
+        "y": 0.287
+      }
+    ],
+    "segments": [
+      {
+        "id": "s_n_bound",
+        "from": "p1",
+        "to": "p2",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_e_bound",
+        "from": "p2",
+        "to": "p3",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      }
+    ],
+    "regions": [
+      {
+        "label": "Marsh",
+        "bounded_by": []
+      },
+      {
+        "label": "Marsh & Deep Water",
+        "bounded_by": []
+      }
+    ],
+    "annotations": [
+      {
+        "text": "Township 17 South. Range 16 East",
+        "x": 0.54,
+        "y": 0.078,
+        "uncertain": false
+      },
+      {
+        "text": "Township 18 South. Range 16 East",
+        "x": 0.55,
+        "y": 0.495,
+        "uncertain": false
+      },
+      {
+        "text": "Marsh",
+        "x": 0.278,
+        "y": 0.414,
+        "uncertain": false
+      },
+      {
+        "text": "Marsh & Deep Water",
+        "x": 0.518,
+        "y": 0.655,
+        "uncertain": false
+      }
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n+-----------------------------------+\n|  6  |  5  |  4  |  3  |  2  |  1  |\n+--269+--267+--266+--265+--264+--263+\n|  7  |  8  |  9  | 10  | 11  | 12  |\n+--273+--273+--272+--271+--270+--269+\n| 18  | 17  | 16  | 15  | 14  | 13  |\n+--279+--278+--277+--276+--275+--274+\n| 19  | 20  | 21  | 22  | 23  | 24  |\n|     +--284+--283+--282+--281+--280+\n| 30  | 29  | 28  | 27  | 26  | 25  |\n|     +--290+--289+--288+--287+--286+\n| 31  | 32  | 33  | 34  | 35  | 36  |\n+-----+--262+--262+--262+--261+--261+\n\n        Township 18 South\n      +-----+-----+-----+-----+-----+\n       \\  4 |  3  |  2  |  1  |\n        \\   +--309+--308+--307+\nMarsh &  \\10| 11  | 12  |\nDeep      \\ +--310+--311+\nWater      \\| 14  | 13  |\n            +-----+-----+",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [
+      "317"
+    ],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [
+      "319"
+    ],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [
+      "319"
+    ],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": [
+      "295"
+    ],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [
+      "295"
+    ],
+    "31": [
+      "291",
+      "296"
+    ],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

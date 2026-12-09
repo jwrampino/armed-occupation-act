@@ -1,0 +1,134 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "1",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "Sam Reid",
+        "uncertain": false
+      },
+      {
+        "key": "year",
+        "value": "1843",
+        "uncertain": false
+      },
+      {
+        "key": "township",
+        "value": "34 South",
+        "uncertain": false
+      },
+      {
+        "key": "range",
+        "value": "17 East",
+        "uncertain": false
+      },
+      {
+        "key": "variation",
+        "value": "4° 30' E.",
+        "uncertain": false
+      },
+      {
+        "key": "note",
+        "value": "The field notes of this Township in relation to permits in Secs. 2. 3. 10 & 11 is not understood they can be found on pages 31 & 32 and for particulars refer to Township Plat of this Township approved by Arth. Conway Sur. General.",
+        "uncertain": true
+      }
+    ],
+    "points": [
+      {"id": "p_nw", "x": 0.22, "y": 0.08},
+      {"id": "p_ne", "x": 0.58, "y": 0.08},
+      {"id": "p_se", "x": 0.58, "y": 0.88},
+      {"id": "p_sw", "x": 0.22, "y": 0.88}
+    ],
+    "segments": [
+      {"id": "s_n", "from": "p_nw", "to": "p_ne", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_e", "from": "p_ne", "to": "p_se", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_s", "from": "p_sw", "to": "p_se", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_w", "from": "p_nw", "to": "p_sw", "label": null, "value": null, "unit": null, "uncertain": false}
+    ],
+    "regions": [
+      {"label": "1", "bounded_by": []},
+      {"label": "2", "bounded_by": []},
+      {"label": "7", "bounded_by": []},
+      {"label": "8", "bounded_by": []},
+      {"label": "9", "bounded_by": []},
+      {"label": "10", "bounded_by": []},
+      {"label": "11", "bounded_by": []},
+      {"label": "12", "bounded_by": []},
+      {"label": "13", "bounded_by": []},
+      {"label": "14", "bounded_by": []},
+      {"label": "15", "bounded_by": []},
+      {"label": "16", "bounded_by": []},
+      {"label": "19", "bounded_by": []},
+      {"label": "20", "bounded_by": []},
+      {"label": "24", "bounded_by": []},
+      {"label": "25", "bounded_by": []},
+      {"label": "26", "bounded_by": []},
+      {"label": "27", "bounded_by": []},
+      {"label": "28", "bounded_by": []},
+      {"label": "29", "bounded_by": []},
+      {"label": "30", "bounded_by": []},
+      {"label": "31", "bounded_by": []},
+      {"label": "32", "bounded_by": []},
+      {"label": "33", "bounded_by": []},
+      {"label": "34", "bounded_by": []},
+      {"label": "35", "bounded_by": []},
+      {"label": "36", "bounded_by": []},
+      {"label": "Terra Ceia Bay", "bounded_by": []},
+      {"label": "Manatee River", "bounded_by": []},
+      {"label": "Palma Sola Bay", "bounded_by": []}
+    ],
+    "annotations": [
+      {"text": "Sam Reid, 1843.", "x": 0.05, "y": 0.45, "uncertain": false},
+      {"text": "Var, 4° 30' E.", "x": 0.07, "y": 0.45, "uncertain": false},
+      {"text": "Township 34 South. Range 17 East.", "x": 0.15, "y": 0.45, "uncertain": false},
+      {"text": "Terra Ceia Bay", "x": 0.28, "y": 0.55, "uncertain": false},
+      {"text": "Manatee River", "x": 0.45, "y": 0.55, "uncertain": false},
+      {"text": "Palma Sola Bay", "x": 0.64, "y": 0.88, "uncertain": false}
+    ],
+    "uncertain": ["note"]
+  },
+  "diagram": "scale: ?\n+---------+---------+---------+---------+----+----+---------+\n| Terra   |         |         |       2 | 26 |  1 |         |\n| Ceia    |         |       50|         |    |    |         |\n| Bay     |         |   10    +---31----+----+----+---25----+\n|         |       9 | 51      |      11 | 24 | 12 |         |\n|         | 35  34  +---32----+---29----+----+----+---23----+\n|       8 | 36      |      15 |      14 | 22 | 13 |         |\n| 38   37 +---------+---40----+---28----+----+----+---20----+\n|   42    |      16 | 45   46 | 27 47   |    | 24 | 48  49  |\n+----+----+---44----+         +---------+----+----+---------+\n| 41 | 7  |      ~~~ Manatee River ~~~                      |\n| 54 |    |  21     |         |         | 56 | 55 |         |\n+----+----+---12----+         |      27 | 26 | 25 |         |\n| 62 | 19 |      20 |      28 |         |    |    |         |\n| 61 |    +---16----+---10----+----6----+--3-+----+---90----+\n+----+----+      29 |      28 |      27 |    | 35 | 89 | 36 |\n| 63 | 30 +---14----+----9----+----6----+--2-+----+----+---+\n|    |    |      32 |      33 |      34 |    | 35 |    | 36 |\n+----+----+---18----+----8----+---------+----+----+----+---+\n| 63 | 31 | Palma   |         |         |         |     |   |\n|    |    | Sola Bay|         |         |         |     |   |\n+----+----+---------+---------+---------+---------+-----+---+",
+  "links": {
+    "1": ["25", "26"],
+    "2": ["26", "31", "50"],
+    "3": ["3", "52"],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": ["41", "54"],
+    "8": ["37", "38", "42", "53"],
+    "9": ["34", "35", "36", "52"],
+    "10": ["30", "32", "51"],
+    "11": ["24", "29", "30", "31"],
+    "12": ["23", "24", "25"],
+    "13": ["20", "22", "23"],
+    "14": ["22", "27", "28", "29", "39", "47"],
+    "15": ["28", "32", "40", "45", "46"],
+    "16": ["40", "43", "44"],
+    "17": [],
+    "18": [],
+    "19": ["18", "19", "61", "62"],
+    "20": ["12", "16", "20", "21"],
+    "21": ["11", "12"],
+    "22": [],
+    "23": [],
+    "24": ["24", "48", "49"],
+    "25": ["55", "90"],
+    "26": ["3", "56"],
+    "27": ["3", "6", "57", "58"],
+    "28": ["6", "9", "58"],
+    "29": ["9", "10", "14", "16"],
+    "30": ["14", "17", "18", "63"],
+    "31": ["17", "63"],
+    "32": ["8", "14", "18"],
+    "33": ["5", "8", "9"],
+    "34": ["2", "6"],
+    "35": ["2", "3", "89"],
+    "36": ["89", "90"]
+  }
+}

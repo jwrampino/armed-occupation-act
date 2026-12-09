@@ -1,0 +1,77 @@
+{
+  "doc_type": "index diagram",
+  "data": {
+    "header": [
+      {"key": "page_number", "value": "6", "uncertain": false},
+      {"key": "surveyor", "value": "C. C. Tracy", "uncertain": false},
+      {"key": "year", "value": "1846", "uncertain": false},
+      {"key": "variation", "value": "Var., 4°-30' E.", "uncertain": false},
+      {"key": "township_1", "value": "T 19 S. R 26 E.", "uncertain": false},
+      {"key": "township_2", "value": "T 20 S. R 26 E.", "uncertain": false},
+      {"key": "township_3", "value": "T 21 S. R 26 E.", "uncertain": false},
+      {"key": "township_4", "value": "T 22 S. R 26 E.", "uncertain": false}
+    ],
+    "points": [
+      {"id": "p1", "x": 0.065, "y": 0.183},
+      {"id": "p2", "x": 0.428, "y": 0.183},
+      {"id": "p3", "x": 0.428, "y": 0.430},
+      {"id": "p4", "x": 0.065, "y": 0.428},
+
+      {"id": "p5", "x": 0.528, "y": 0.186},
+      {"id": "p6", "x": 0.892, "y": 0.186},
+      {"id": "p7", "x": 0.890, "y": 0.435},
+      {"id": "p8", "x": 0.528, "y": 0.432},
+
+      {"id": "p9", "x": 0.068, "y": 0.589},
+      {"id": "p10", "x": 0.434, "y": 0.591},
+      {"id": "p11", "x": 0.431, "y": 0.838},
+      {"id": "p12", "x": 0.068, "y": 0.830},
+
+      {"id": "p13", "x": 0.533, "y": 0.597},
+      {"id": "p14", "x": 0.897, "y": 0.602},
+      {"id": "p15", "x": 0.892, "y": 0.849},
+      {"id": "p16", "x": 0.526, "y": 0.841}
+    ],
+    "segments": [
+      {"id": "s1", "from": "p1", "to": "p2", "label": "191-190-189-188-187-186", "value": null, "unit": null, "uncertain": false},
+      {"id": "s2", "from": "p1", "to": "p4", "label": "247-246-245-244-243-242", "value": null, "unit": null, "uncertain": false},
+      {"id": "s3", "from": "p4", "to": "p3", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s4", "from": "p2", "to": "p3", "label": null, "value": null, "unit": null, "uncertain": false},
+
+      {"id": "s5", "from": "p5", "to": "p6", "label": "374-373-373-373-373-372", "value": null, "unit": null, "uncertain": false},
+      {"id": "s6", "from": "p5", "to": "p8", "label": "240-240-239", "value": null, "unit": null, "uncertain": false},
+      {"id": "s7", "from": "p8", "to": "p7", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s8", "from": "p6", "to": "p7", "label": null, "value": null, "unit": null, "uncertain": false},
+
+      {"id": "s9", "from": "p9", "to": "p10", "label": "367-367-368-368-369-369", "value": null, "unit": null, "uncertain": false},
+      {"id": "s10", "from": "p9", "to": "p12", "label": "233-233-232-231-230-230", "value": null, "unit": null, "uncertain": false},
+      {"id": "s11", "from": "p12", "to": "p11", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s12", "from": "p10", "to": "p11", "label": null, "value": null, "unit": null, "uncertain": false},
+
+      {"id": "s13", "from": "p13", "to": "p14", "label": "364-365-365-365-366-366", "value": null, "unit": null, "uncertain": false},
+      {"id": "s14", "from": "p13", "to": "p16", "label": "221-220-220-219-218-218", "value": null, "unit": null, "uncertain": false},
+      {"id": "s15", "from": "p16", "to": "p15", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s16", "from": "p14", "to": "p15", "label": null, "value": null, "unit": null, "uncertain": false}
+    ],
+    "regions": [
+      {"label": "T 19 S. R 26 E.", "bounded_by": ["s1", "s4", "s3", "s2"]},
+      {"label": "T 20 S. R 26 E.", "bounded_by": ["s5", "s8", "s7", "s6"]},
+      {"label": "T 21 S. R 26 E.", "bounded_by": ["s9", "s12", "s11", "s10"]},
+      {"label": "T 22 S. R 26 E.", "bounded_by": ["s13", "s16", "s15", "s14"]}
+    ],
+    "annotations": [
+      {"text": "158-157-156-155-154", "x": 0.706, "y": 0.224, "uncertain": false},
+      {"text": "149", "x": 0.562, "y": 0.816, "uncertain": true}
+    ],
+    "uncertain": ["149"]
+  },
+  "diagram": "scale: ?\n  6\n\n  T 19 S.  R 26 E.         | T 20 S.  R 26 E.\n  +--191-190-189-188-187-186-+  +--374-373-373-373-373-372-+\n  |247                       |  |240    \\158-157-156-155/  |\n  |246                       |  |240                       |\n  |245                       |  |239                       |\n  |244                       |  |                          |\n  |243                       |  |                          |\n  |242                       |  |                          |\n  +--------------------------+  +--------------------------+\n\n               C. C. Tracy, 1846.\n                     Var., 4°-30' E.\n\n  T 21 S.  R 26 E.         | T 22 S.  R 26 E.\n  +--367-367-368-368-369-369-+  +--364-365-365-365-366-366-+\n  |233                       |  |221                       |\n  |233                       |  |220                       |\n  |232                       |  |220\\                      |\n  |231                       |  |219 \\                     |\n  |230                       |  |218  |149                 |\n  |230                       |  |218 /                     |\n  +--------------------------+  +--------------------------+",
+  "links": {
+    "1": [], "2": [], "3": [], "4": [], "5": [], "6": [],
+    "7": [], "8": [], "9": [], "10": [], "11": [], "12": [],
+    "13": [], "14": [], "15": [], "16": [], "17": [], "18": [],
+    "19": [], "20": [], "21": [], "22": [], "23": [], "24": [],
+    "25": [], "26": [], "27": [], "28": [], "29": [], "30": [],
+    "31": [], "32": [], "33": [], "34": [], "35": [], "36": []
+  }
+}

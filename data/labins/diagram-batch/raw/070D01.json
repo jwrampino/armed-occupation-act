@@ -1,0 +1,146 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {
+        "key": "township",
+        "value": "21 South",
+        "uncertain": false
+      },
+      {
+        "key": "range",
+        "value": "19 East",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "Geo. Mackay",
+        "uncertain": false
+      },
+      {
+        "key": "year",
+        "value": "1846",
+        "uncertain": false
+      },
+      {
+        "key": "variation",
+        "value": "6°- E.",
+        "uncertain": false
+      },
+      {
+        "key": "page_number",
+        "value": "1.",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {"id": "p_nw", "x": 0.098, "y": 0.188},
+      {"id": "p_ne", "x": 0.908, "y": 0.174},
+      {"id": "p_se", "x": 0.930, "y": 0.822},
+      {"id": "p_sw", "x": 0.108, "y": 0.830}
+    ],
+    "segments": [
+      {"id": "s_n", "from": "p_nw", "to": "p_ne", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_e", "from": "p_ne", "to": "p_se", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_s", "from": "p_sw", "to": "p_se", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_w", "from": "p_nw", "to": "p_sw", "label": null, "value": null, "unit": null, "uncertain": false}
+    ],
+    "regions": [
+      {"label": "1", "bounded_by": []},
+      {"label": "2", "bounded_by": []},
+      {"label": "3", "bounded_by": []},
+      {"label": "4", "bounded_by": []},
+      {"label": "5", "bounded_by": []},
+      {"label": "6", "bounded_by": []},
+      {"label": "7", "bounded_by": []},
+      {"label": "8", "bounded_by": []},
+      {"label": "9", "bounded_by": []},
+      {"label": "10", "bounded_by": []},
+      {"label": "11", "bounded_by": []},
+      {"label": "12", "bounded_by": []},
+      {"label": "13", "bounded_by": []},
+      {"label": "14", "bounded_by": []},
+      {"label": "15", "bounded_by": []},
+      {"label": "16", "bounded_by": []},
+      {"label": "17", "bounded_by": []},
+      {"label": "18", "bounded_by": []},
+      {"label": "19", "bounded_by": []},
+      {"label": "20", "bounded_by": []},
+      {"label": "21", "bounded_by": []},
+      {"label": "22", "bounded_by": []},
+      {"label": "23", "bounded_by": []},
+      {"label": "24", "bounded_by": []},
+      {"label": "25", "bounded_by": []},
+      {"label": "26", "bounded_by": []},
+      {"label": "27", "bounded_by": []},
+      {"label": "28", "bounded_by": []},
+      {"label": "29", "bounded_by": []},
+      {"label": "30", "bounded_by": []},
+      {"label": "31", "bounded_by": []},
+      {"label": "32", "bounded_by": []},
+      {"label": "33", "bounded_by": []},
+      {"label": "34", "bounded_by": []},
+      {"label": "35", "bounded_by": []},
+      {"label": "36", "bounded_by": []}
+    ],
+    "annotations": [
+      {"text": "Township 21 South. Range 19 East", "x": 0.505, "y": 0.124, "uncertain": false},
+      {"text": "Geo. Mackay, 1846.", "x": 0.059, "y": 0.528, "uncertain": false},
+      {"text": "Variation 6°- E.", "x": 0.088, "y": 0.450, "uncertain": false},
+      {"text": "W. R. Moss Permit pag-368", "x": 0.158, "y": 0.324, "uncertain": false},
+      {"text": "Gills permit page 409", "x": 0.203, "y": 0.378, "uncertain": false},
+      {"text": "R. C. Asmun permit page 359", "x": 0.141, "y": 0.404, "uncertain": true},
+      {"text": "Clarke Permit page 360", "x": 0.270, "y": 0.432, "uncertain": false},
+      {"text": "Allens Permit page 408", "x": 0.339, "y": 0.432, "uncertain": false},
+      {"text": "E. Boyt Sr permit page 402", "x": 0.418, "y": 0.430, "uncertain": false},
+      {"text": "E. Boyt Jr permit pag 395", "x": 0.548, "y": 0.481, "uncertain": false},
+      {"text": "J. Boyt permit page 396", "x": 0.556, "y": 0.537, "uncertain": false},
+      {"text": "J. Stafford permit page 407", "x": 0.206, "y": 0.563, "uncertain": false},
+      {"text": "L. Jenkins permit page 401", "x": 0.344, "y": 0.589, "uncertain": false},
+      {"text": "E. J. Knight permit page 365", "x": 0.880, "y": 0.478, "uncertain": false},
+      {"text": "Jesse Hyman permit page 376", "x": 0.927, "y": 0.573, "uncertain": false},
+      {"text": "Whitehurst permit page 406", "x": 0.210, "y": 0.806, "uncertain": false},
+      {"text": "J. B. Baker permit pag 387 1/2", "x": 0.720, "y": 0.743, "uncertain": false}
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n+----------+----------+----------+----------+----------+----------+\n|          |          |          |          |          |          |\n|    6    410   5    404   4    393   3    392   2   387 1/2 1    |\n|          |          |          |          |          |          |\n+---368----+---367----+---356----+---355----+---354----+---353----+\n|          |          |          |          |          |          |\n|    7    409   8    403   9    394  10    391  11    387  12    |\n|          |          |          |          |          |          |\n+---359----+---360----+---361----+---362----+---363----+---364----+\n|          |          |          |          |          |          |\n|   18    408  17    402  16    395  15    390  14    386  13    |\n|          |          |          |          |          |          |\n+---370----+---369----+---368----+---367----+---366----+---365----+\n|          |          |          |          |          |          |\n|   19    407  20    401  21    396  22    389  23    385  24    |\n|          |          |          |          |          |          |\n+---371----+---372----+---373----+---374----+---375----+---376----+\n|          |          |          |          |          |          |\n|   30    406  29    400  28    397  27    388  26    384  25    |\n|          |          |          |          |          |          |\n+---382----+---381----+---380----+---379----+---378----+---377----+\n|          |          |          |          |          |          |\n|   31    405  32    399  33    398  34   387 1/2 35  383  36    |\n|          |          |          |          |          |          |\n+----------+----------+----------+----------+----------+----------+",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": ["368", "409"],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": ["365"],
+    "14": [],
+    "15": ["395"],
+    "16": ["402"],
+    "17": ["360", "408"],
+    "18": ["359"],
+    "19": ["407"],
+    "20": ["401"],
+    "21": [],
+    "22": ["396"],
+    "23": [],
+    "24": ["376"],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": ["406"],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": ["387 1/2"],
+    "36": []
+  }
+}

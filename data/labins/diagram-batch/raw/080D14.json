@@ -1,0 +1,335 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "14",
+        "uncertain": false
+      },
+      {
+        "key": "township",
+        "value": "28 South",
+        "uncertain": false
+      },
+      {
+        "key": "range",
+        "value": "21 East",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "A. M. Randolph",
+        "uncertain": false
+      },
+      {
+        "key": "year",
+        "value": "1843",
+        "uncertain": false
+      },
+      {
+        "key": "variation",
+        "value": "4°-30' E.",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {
+        "id": "p_nw",
+        "x": 0.095,
+        "y": 0.19
+      },
+      {
+        "id": "p_ne",
+        "x": 0.91,
+        "y": 0.185
+      },
+      {
+        "id": "p_se",
+        "x": 0.93,
+        "y": 0.865
+      },
+      {
+        "id": "p_sw",
+        "x": 0.108,
+        "y": 0.872
+      },
+      {
+        "id": "p_w1",
+        "x": 0.096,
+        "y": 0.303
+      },
+      {
+        "id": "p_w2",
+        "x": 0.098,
+        "y": 0.417
+      },
+      {
+        "id": "p_w3",
+        "x": 0.1,
+        "y": 0.53
+      },
+      {
+        "id": "p_w4",
+        "x": 0.103,
+        "y": 0.644
+      },
+      {
+        "id": "p_w5",
+        "x": 0.105,
+        "y": 0.758
+      },
+      {
+        "id": "p_s1",
+        "x": 0.245,
+        "y": 0.871
+      },
+      {
+        "id": "p_s2",
+        "x": 0.382,
+        "y": 0.87
+      },
+      {
+        "id": "p_s3",
+        "x": 0.519,
+        "y": 0.868
+      },
+      {
+        "id": "p_s4",
+        "x": 0.656,
+        "y": 0.867
+      },
+      {
+        "id": "p_s5",
+        "x": 0.793,
+        "y": 0.866
+      }
+    ],
+    "segments": [
+      {
+        "id": "seg_n",
+        "from": "p_nw",
+        "to": "p_ne",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "seg_e",
+        "from": "p_ne",
+        "to": "p_se",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "seg_w1",
+        "from": "p_nw",
+        "to": "p_w1",
+        "label": "62",
+        "value": 62.0,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "seg_w2",
+        "from": "p_w1",
+        "to": "p_w2",
+        "label": "63",
+        "value": 63.0,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "seg_w3",
+        "from": "p_w2",
+        "to": "p_w3",
+        "label": "64",
+        "value": 64.0,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "seg_w4",
+        "from": "p_w3",
+        "to": "p_w4",
+        "label": "65",
+        "value": 65.0,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "seg_w5",
+        "from": "p_w4",
+        "to": "p_w5",
+        "label": "66",
+        "value": 66.0,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "seg_w6",
+        "from": "p_w5",
+        "to": "p_sw",
+        "label": "67",
+        "value": 67.0,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "seg_s1",
+        "from": "p_sw",
+        "to": "p_s1",
+        "label": "74",
+        "value": 74.0,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "seg_s2",
+        "from": "p_s1",
+        "to": "p_s2",
+        "label": "73",
+        "value": 73.0,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "seg_s3",
+        "from": "p_s2",
+        "to": "p_s3",
+        "label": "72",
+        "value": 72.0,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "seg_s4",
+        "from": "p_s3",
+        "to": "p_s4",
+        "label": "71",
+        "value": 71.0,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "seg_s5",
+        "from": "p_s4",
+        "to": "p_s5",
+        "label": "70",
+        "value": 70.0,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "seg_s6",
+        "from": "p_s5",
+        "to": "p_se",
+        "label": "69",
+        "value": 69.0,
+        "unit": null,
+        "uncertain": false
+      }
+    ],
+    "regions": [
+      {
+        "label": null,
+        "bounded_by": [
+          "seg_n",
+          "seg_e",
+          "seg_s6",
+          "seg_s5",
+          "seg_s4",
+          "seg_s3",
+          "seg_s2",
+          "seg_s1",
+          "seg_w6",
+          "seg_w5",
+          "seg_w4",
+          "seg_w3",
+          "seg_w2",
+          "seg_w1"
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "text": "A. M. Randolph, 1843.",
+        "x": 0.355,
+        "y": 0.535,
+        "uncertain": false
+      },
+      {
+        "text": "Var., 4°-30' E.",
+        "x": 0.405,
+        "y": 0.435,
+        "uncertain": false
+      }
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n +------------------------------------------------------------+\n |                                                            |\n62                                                            |\n |                                                            |\n +                                                            |\n |                                                            |\n63            A. M. Randolph, 1843.                           |\n |            Var., 4°-30' E.                                 |\n +                                                            |\n |                                                            |\n64                                                            |\n |                                                            |\n +                                                            |\n |                                                            |\n65                                                            |\n |                                                            |\n +                                                            |\n |                                                            |\n66                                                            |\n |                                                            |\n +                                                            |\n |                                                            |\n67                                                            |\n |                                                            |\n +---74----+---73----+---72----+---71----+---70----+---69----+",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [
+      "62"
+    ],
+    "7": [
+      "63"
+    ],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [
+      "64"
+    ],
+    "19": [
+      "65"
+    ],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [
+      "66"
+    ],
+    "31": [
+      "67",
+      "74"
+    ],
+    "32": [
+      "73"
+    ],
+    "33": [
+      "72"
+    ],
+    "34": [
+      "71"
+    ],
+    "35": [
+      "70"
+    ],
+    "36": [
+      "69"
+    ]
+  }
+}

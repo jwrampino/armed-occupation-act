@@ -1,0 +1,301 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "9",
+        "uncertain": false
+      },
+      {
+        "key": "township",
+        "value": "Township 9 South",
+        "uncertain": false
+      },
+      {
+        "key": "range",
+        "value": "Range 20 East",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "Henry Washington",
+        "uncertain": false
+      },
+      {
+        "key": "year",
+        "value": "1832-3",
+        "uncertain": false
+      },
+      {
+        "key": "margin_notes",
+        "value": "No variation given\n5° 30' E",
+        "uncertain": false
+      },
+      {
+        "key": "township",
+        "value": "Township 10 South",
+        "uncertain": false
+      },
+      {
+        "key": "range",
+        "value": "Range 20 East",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "Henry Washington",
+        "uncertain": false
+      },
+      {
+        "key": "year",
+        "value": "1832",
+        "uncertain": false
+      },
+      {
+        "key": "margin_notes",
+        "value": "5° 30' E",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {
+        "id": "p1",
+        "x": 0.203,
+        "y": 0.117
+      },
+      {
+        "id": "p2",
+        "x": 0.756,
+        "y": 0.117
+      },
+      {
+        "id": "p3",
+        "x": 0.756,
+        "y": 0.463
+      },
+      {
+        "id": "p4",
+        "x": 0.201,
+        "y": 0.463
+      },
+      {
+        "id": "p5",
+        "x": 0.203,
+        "y": 0.138
+      },
+      {
+        "id": "p6",
+        "x": 0.756,
+        "y": 0.147
+      },
+      {
+        "id": "p7",
+        "x": 0.201,
+        "y": 0.535
+      },
+      {
+        "id": "p8",
+        "x": 0.748,
+        "y": 0.535
+      },
+      {
+        "id": "p9",
+        "x": 0.748,
+        "y": 0.88
+      },
+      {
+        "id": "p10",
+        "x": 0.198,
+        "y": 0.88
+      }
+    ],
+    "segments": [
+      {
+        "id": "s_t9_n",
+        "from": "p1",
+        "to": "p2",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_t9_e",
+        "from": "p2",
+        "to": "p3",
+        "label": "156, 157, 157, 157, 157, 158",
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_t9_s",
+        "from": "p4",
+        "to": "p3",
+        "label": "-155- -155- -155- -155- -156- -156-",
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_t9_w",
+        "from": "p1",
+        "to": "p4",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_arredondo_n",
+        "from": "p5",
+        "to": "p6",
+        "label": "-54- -55- -56- -57- -58- -59-",
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_t10_n",
+        "from": "p7",
+        "to": "p8",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_t10_e",
+        "from": "p8",
+        "to": "p9",
+        "label": "161, 161, 160, 159, 159, 159",
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_t10_s",
+        "from": "p10",
+        "to": "p9",
+        "label": "Deep Water -160- -160-",
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_t10_w",
+        "from": "p7",
+        "to": "p10",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      }
+    ],
+    "regions": [
+      {
+        "label": "Township 9 South, Range 20 East",
+        "bounded_by": [
+          "s_t9_n",
+          "s_t9_e",
+          "s_t9_s",
+          "s_t9_w"
+        ]
+      },
+      {
+        "label": "Township 10 South, Range 20 East",
+        "bounded_by": [
+          "s_t10_n",
+          "s_t10_e",
+          "s_t10_s",
+          "s_t10_w"
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "text": "Township 9 South. Range 20 East.",
+        "x": 0.48,
+        "y": 0.071,
+        "uncertain": false
+      },
+      {
+        "text": "North Boundary of the Arredondo Grant",
+        "x": 0.48,
+        "y": 0.165,
+        "uncertain": false
+      },
+      {
+        "text": "Henry Washington, 1832-3",
+        "x": 0.125,
+        "y": 0.25,
+        "uncertain": false
+      },
+      {
+        "text": "No variation given\n5° 30' E",
+        "x": 0.158,
+        "y": 0.144,
+        "uncertain": false
+      },
+      {
+        "text": "Township 10 South. Range 20 East",
+        "x": 0.48,
+        "y": 0.502,
+        "uncertain": false
+      },
+      {
+        "text": "Henry Washington, 1832.\n5° 30' E",
+        "x": 0.095,
+        "y": 0.706,
+        "uncertain": false
+      },
+      {
+        "text": "Deep Water",
+        "x": 0.35,
+        "y": 0.87,
+        "uncertain": false
+      }
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n                 Township 9 South. Range 20 East.\n       +---6---+---5---+---4---+---3---+---2---+---1---+\n       |       |       |       |       |       |       |\n       +- 54 -+- 55 -+- 56 -+- 57 -+- 58 -+- 59 -+ 156 |\n       | North Boundary of the Arredondo Grant         |\n       |                                               | 157\n       |                                               |\n       |                                               | 157\n       |                                               |\n       |                                               | 157\n       |                                               |\n       |                                               | 157\n       |                                               |\n       |                                               | 158\n       +-155-+-155-+-155-+-155-+-156-+-156-------------+\n\n                 Township 10 South. Range 20 East\n       +-----------------------------------------------+\n       |                                               | 161\n       |                                               |\n       |                                               | 161\n       |                                               |\n       |                                               | 160\n       |                                               |\n       |                                               | 159\n       |                                               |\n       |                                               | 159\n       |                                               |\n       |                                               | 159\n       +- - - Deep   Water - - - - -+- 160 -+- 160 ----+",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

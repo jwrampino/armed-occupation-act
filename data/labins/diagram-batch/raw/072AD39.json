@@ -1,0 +1,87 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {"key": "page_number", "value": "59", "uncertain": false},
+      {"key": "township", "value": "19 South", "uncertain": false},
+      {"key": "range", "value": "24 East", "uncertain": false},
+      {"key": "surveyor", "value": "L. M. Prevost", "uncertain": false},
+      {"key": "year", "value": "1843", "uncertain": false},
+      {"key": "margin notes", "value": "No variation given.", "uncertain": false}
+    ],
+    "points": [
+      {"id": "nw_corner", "x": 0.198, "y": 0.208},
+      {"id": "ne_corner", "x": 0.869, "y": 0.215},
+      {"id": "sw_corner", "x": 0.192, "y": 0.748},
+      {"id": "p_lake_eustis_w", "x": 0.585, "y": 0.757},
+      {"id": "p_lake_eustis_e", "x": 0.858, "y": 0.622},
+      {"id": "se_corner", "x": 0.865, "y": 0.490},
+      {"id": "ne_lake_griffin", "x": 0.860, "y": 0.320}
+    ],
+    "segments": [
+      {"id": "north_boundary", "from": "nw_corner", "to": "ne_corner", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "west_boundary", "from": "nw_corner", "to": "sw_corner", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "south_boundary_1", "from": "sw_corner", "to": "p_lake_eustis_w", "label": "516 517 518 519", "value": null, "unit": null, "uncertain": false},
+      {"id": "south_boundary_2", "from": "p_lake_eustis_e", "to": "se_corner", "label": "576 576", "value": null, "unit": null, "uncertain": true},
+      {"id": "east_boundary", "from": "ne_corner", "to": "ne_lake_griffin", "label": null, "value": null, "unit": null, "uncertain": false}
+    ],
+    "regions": [
+      {"label": "Lake Eustis", "bounded_by": []},
+      {"label": "Lake Griffin", "bounded_by": []}
+    ],
+    "annotations": [
+      {"text": "Township 19 South. Range 24 East.", "x": 0.495, "y": 0.149, "uncertain": false},
+      {"text": "L. M. Prevost 1843.", "x": 0.128, "y": 0.395, "uncertain": false},
+      {"text": "No variation given.", "x": 0.165, "y": 0.305, "uncertain": false},
+      {"text": "516", "x": 0.239, "y": 0.749, "uncertain": false},
+      {"text": "517", "x": 0.358, "y": 0.751, "uncertain": false},
+      {"text": "518", "x": 0.467, "y": 0.752, "uncertain": false},
+      {"text": "519", "x": 0.556, "y": 0.754, "uncertain": false},
+      {"text": "Lake Eustis", "x": 0.729, "y": 0.702, "uncertain": false},
+      {"text": "Lake Griffin", "x": 0.860, "y": 0.365, "uncertain": false},
+      {"text": "576", "x": 0.852, "y": 0.602, "uncertain": true},
+      {"text": "576", "x": 0.860, "y": 0.536, "uncertain": true},
+      {"text": "574", "x": 0.846, "y": 0.738, "uncertain": false}
+    ],
+    "uncertain": ["south_boundary_2", "576"]
+  },
+  "diagram": "scale: ?\n+--------------------------------------------------------------+\n|                                                              |\n|                                                              |\n|                                                              |\n|                                                              |\n|                                                               \\\n|                                                                | Lake\n|                                                            +---+ Griffin\n|                                                            |   |\n|                                                            |   /\n|                                                            +--+\n|                                                               |\n|                                                               +- 576 - 576 +\n|                                                              /             |\n|                                                             /              |\n|                                                            /               |\n|                                                Lake       /                |\n|                                               Eustis     /                 |\n|                                                         /                  |\n|                                                        /                   |\n|                                                       /                    |\n|                                                      /                     |\n+-- 516 ----- 517 ----- 518 ----- 519 ----------------+                      |\n                                                                             |\n                                                                       |_ 574",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

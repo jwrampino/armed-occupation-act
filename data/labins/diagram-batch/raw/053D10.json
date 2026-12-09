@@ -1,0 +1,109 @@
+{
+  "data": {
+    "doc_type": "index_plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "10",
+        "uncertain": false
+      },
+      {
+        "key": "township_1",
+        "value": "Township 18 South Range 17 East",
+        "uncertain": false
+      },
+      {
+        "key": "year_1",
+        "value": "1835",
+        "uncertain": false
+      },
+      {
+        "key": "margin_note_1",
+        "value": "By J. B. Clements 1835. No variation given.",
+        "uncertain": false
+      },
+      {
+        "key": "township_2",
+        "value": "Township 19 South Range 17 East",
+        "uncertain": false
+      },
+      {
+        "key": "margin_note_2",
+        "value": "By J. B. Clements 1835. No variation given.",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {"id": "p1_tl", "x": 0.19, "y": 0.115},
+      {"id": "p1_tr", "x": 0.74, "y": 0.119},
+      {"id": "p1_bl", "x": 0.19, "y": 0.461},
+      {"id": "p1_br", "x": 0.74, "y": 0.461},
+      {"id": "p2_tl", "x": 0.19, "y": 0.536},
+      {"id": "p2_tr", "x": 0.74, "y": 0.539},
+      {"id": "p2_bl", "x": 0.19, "y": 0.876},
+      {"id": "p2_br", "x": 0.74, "y": 0.876}
+    ],
+    "segments": [
+      {"id": "s1_north", "from": "p1_tl", "to": "p1_tr", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s1_south", "from": "p1_bl", "to": "p1_br", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s1_west", "from": "p1_tl", "to": "p1_bl", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s1_east", "from": "p1_tr", "to": "p1_br", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s2_north", "from": "p2_tl", "to": "p2_tr", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s2_south", "from": "p2_bl", "to": "p2_br", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s2_west", "from": "p2_tl", "to": "p2_bl", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s2_east", "from": "p2_tr", "to": "p2_br", "label": null, "value": null, "unit": null, "uncertain": false}
+    ],
+    "regions": [
+      {"label": "Township 18 South Range 17 East", "bounded_by": ["s1_north", "s1_east", "s1_south", "s1_west"]},
+      {"label": "Township 19 South Range 17 East", "bounded_by": ["s2_north", "s2_east", "s2_south", "s2_west"]}
+    ],
+    "annotations": [
+      {"text": "10", "x": 0.87, "y": 0.035, "uncertain": false},
+      {"text": "Township 18 South Range 17 East", "x": 0.46, "y": 0.075, "uncertain": false},
+      {"text": "1835", "x": 0.48, "y": 0.102, "uncertain": false},
+      {"text": "By J. B. Clements 1835. No variation given.", "x": 0.12, "y": 0.28, "uncertain": false},
+      {"text": "Township 19 South Range 17 East", "x": 0.46, "y": 0.495, "uncertain": false},
+      {"text": "By J. B. Clements 1835. No variation given.", "x": 0.10, "y": 0.70, "uncertain": false}
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\nTownship 18 South Range 17 East (1835)\n+---+---+---+---+---+---+\n| 6 | 5 | 4 | 3 | 2 | 1 |\n+---+---+---+---+---+---+\n| 7 | 8 | 9 |10 |11 |12 |\n+---+---+---+---+---+---+\n|18 |17 |16 |15 |14 |13 |\n+---+---+---+---+---+---+\n|19 |20 |21 |22 |23 |24 |\n+---+---+---+---+---+---+\n|30 |29 |28 |27 |26 |25 |\n+---+---+---+---+---+---+\n|31 |32 |33 |34 |35 |36 |\n+---+---+---+---+---+---+\n\nTownship 19 South Range 17 East\n+---+---+---+---+---+---+\n| 6 | 5 | 4 | 3 | 2 | 1 |\n+---+---+---+---+---+---+\n| 7 | 8 | 9 |10 |11 |12 |\n+---+---+---+---+---+---+\n|18 |17 |16 |15 |14 |13 |\n+---+---+---+---+---+---+\n|19 |20 |21 |22 |23 |24 |\n+---+---+---+---+---+---+\n|30 |29 |28 |27 |26 |25 |\n+---+---+---+---+---+---+\n|31 |32 |33 |34 |35 |36 |\n+---+---+---+---+---+---+",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "1",
+        "uncertain": false
+      },
+      {
+        "key": "township",
+        "value": "9 South",
+        "uncertain": false
+      },
+      {
+        "key": "range",
+        "value": "23 East",
+        "uncertain": false
+      },
+      {
+        "key": "township",
+        "value": "10 South",
+        "uncertain": false
+      },
+      {
+        "key": "range",
+        "value": "23 East",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "Frederick L. Ming",
+        "uncertain": false
+      },
+      {
+        "key": "year",
+        "value": "1833",
+        "uncertain": false
+      },
+      {
+        "key": "margin_notes",
+        "value": "Surveyed in 1833, by Frederick L. Ming. Var. 5°15' E.",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {"id": 1, "x": 0.209, "y": 0.123},
+      {"id": 2, "x": 0.828, "y": 0.123},
+      {"id": 3, "x": 0.828, "y": 0.481},
+      {"id": 4, "x": 0.209, "y": 0.481},
+      {"id": 5, "x": 0.211, "y": 0.559},
+      {"id": 6, "x": 0.826, "y": 0.559},
+      {"id": 7, "x": 0.826, "y": 0.914},
+      {"id": 8, "x": 0.211, "y": 0.914}
+    ],
+    "segments": [
+      {"id": 1, "from": 1, "to": 2, "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": 2, "from": 2, "to": 3, "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": 3, "from": 3, "to": 4, "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": 4, "from": 4, "to": 1, "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": 5, "from": 5, "to": 6, "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": 6, "from": 6, "to": 7, "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": 7, "from": 7, "to": 8, "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": 8, "from": 8, "to": 5, "label": null, "value": null, "unit": null, "uncertain": false}
+    ],
+    "regions": [
+      {
+        "label": "Township 9 South. Range 23 East.",
+        "bounded_by": [1, 2, 3, 4]
+      },
+      {
+        "label": "Township 10 South. Range 23 East.",
+        "bounded_by": [5, 6, 7, 8]
+      }
+    ],
+    "annotations": [
+      {"text": "Pond", "x": 0.606, "y": 0.260, "uncertain": false},
+      {"text": "Lake", "x": 0.472, "y": 0.639, "uncertain": false}
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\nTownship 9 South. Range 23 East.\n+---+---+---+---+---+---+\n| 6 | 5 | 4 | 3 | 2 | 1 |\n+---+---+---+---+---+--/ \\\n| 7 | 8 | 9 | 10| 11| | 12\n+---+---+---+---+--/   \\+\n| 18| 17| 16| 15| |Pond|| 13\n+---+---+---+--/   \\+--/+\n| 19| 20| 21| | 22  | 23| 24\n+---+---+---+--\\___/+---+---+\n| 30| 29| 28| 27| 26| 25|\n+---+---+---+---+---+---+\n| 31| 32| 33| 34| 35| 36|\n+---+---+---+---+---+---+\n\nTownship 10 South. Range 23 East.\n+---+---+---+---+---+---+\n| 6 | 5 | 4 | 3 | 2 | 1 |\n+---+--/     \\--+---+---+\n| 7 | /       \\ | 11| 12|\n+---+|  Lake   |+---+---+\n| 18| \\       / | 14| 13|\n+---+--\\     /--+---+---+\n| 19| 20| 21| 22| 23| 24|\n+---+---+---+---+---+---+\n| 30| 29| 28| 27| 26| 25|\n+---+---+---+---+---+---+\n| 31| 32| 33| 34| 35| 36|\n+---+---+---+---+---+---+",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": ["61"],
+    "5": ["63"],
+    "6": [],
+    "7": [],
+    "8": ["69"],
+    "9": [],
+    "10": ["67"],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": ["74"],
+    "16": ["76"],
+    "17": ["78"],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "13",
+        "uncertain": false
+      },
+      {
+        "key": "Township",
+        "value": "28 South",
+        "uncertain": false
+      },
+      {
+        "key": "Range",
+        "value": "20 East",
+        "uncertain": false
+      },
+      {
+        "key": "Surveyor",
+        "value": "Isaac Garrison",
+        "uncertain": false
+      },
+      {
+        "key": "Year",
+        "value": "1844-5",
+        "uncertain": false
+      },
+      {
+        "key": "Variation",
+        "value": "4°-30' E.",
+        "uncertain": false
+      },
+      {
+        "key": "Note",
+        "value": "The Field Notes for this Township contained in this Volume, has relation to Permits and other Miscellaneous examination and will be found on Pages 411 to 418.",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {
+        "id": "p1",
+        "x": 0.09,
+        "y": 0.235
+      },
+      {
+        "id": "p2",
+        "x": 0.98,
+        "y": 0.245
+      },
+      {
+        "id": "p3",
+        "x": 0.965,
+        "y": 0.795
+      },
+      {
+        "id": "p4",
+        "x": 0.088,
+        "y": 0.772
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "from": "p1",
+        "to": "p2",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s2",
+        "from": "p2",
+        "to": "p3",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s3",
+        "from": "p3",
+        "to": "p4",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s4",
+        "from": "p4",
+        "to": "p1",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      }
+    ],
+    "regions": [
+      {
+        "label": null,
+        "bounded_by": [
+          "s1",
+          "s2",
+          "s3",
+          "s4"
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "text": "13",
+        "x": 0.942,
+        "y": 0.041,
+        "uncertain": false
+      },
+      {
+        "text": "Township 28 South. Range 20 East.",
+        "x": 0.528,
+        "y": 0.178,
+        "uncertain": false
+      },
+      {
+        "text": "The Field Notes for this Township\ncontained in this Volume, has relation to\nPermits and other Miscellaneous examination\nand will be found on Pages 411 to 418.",
+        "x": 0.525,
+        "y": 0.485,
+        "uncertain": false
+      },
+      {
+        "text": "Isaac Garrison, 1844-5.",
+        "x": 0.545,
+        "y": 0.812,
+        "uncertain": false
+      },
+      {
+        "text": "Var., 4°-30' E.",
+        "x": 0.605,
+        "y": 0.875,
+        "uncertain": false
+      }
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n                                                                              13\n\n            Township 28 South. Range 20 East.\n\n    +----------------------------------------------------------------------+\n    |                                                                      |\n    |                                                                      |\n    |                                                                      |\n    |                                                                      |\n    |                                                                      |\n    |       The Field Notes for this Township                              |\n    |       contained in this Volume, has relation to                      |\n    |       Permits and other Miscellaneous examination                    |\n    |       and will be found on Pages 411 to 418.                         |\n    |                                                                      |\n    |                                                                      |\n    |                                                                      |\n    |                                                                      |\n    |                                                       \\ /            |\n    |                                                       /\\             |\n    |                                                      /  \\            |\n    |                                                                      |\n    +----------------------------------------------------------------------+\n                 Isaac Garrison, 1844-5.\n                     Var., 4°-30' E.",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

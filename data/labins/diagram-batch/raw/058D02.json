@@ -1,0 +1,106 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "2",
+        "uncertain": false
+      },
+      {
+        "key": "title",
+        "value": "Townships 13, 14, & 15 South Range 32 East",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "A. M. Randolph",
+        "uncertain": false
+      },
+      {
+        "key": "year",
+        "value": "1846",
+        "uncertain": false
+      },
+      {
+        "key": "margin_notes",
+        "value": "No variation given.",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {"id": 0, "x": 0.254, "y": 0.133},
+      {"id": 1, "x": 0.336, "y": 0.133},
+      {"id": 2, "x": 0.418, "y": 0.133},
+      {"id": 3, "x": 0.254, "y": 0.747},
+      {"id": 4, "x": 0.418, "y": 0.747}
+    ],
+    "segments": [],
+    "regions": [
+      {"label": "John Bunch", "bounded_by": []},
+      {"label": "John Addison", "bounded_by": []},
+      {"label": "Heirs of T. Fitch", "bounded_by": []},
+      {"label": "Martin Hernandez", "bounded_by": []},
+      {"label": "J. P. Williamson", "bounded_by": []},
+      {"label": "Heirs of Thomas Fitch", "bounded_by": []},
+      {"label": "G. W. Perpall", "bounded_by": []},
+      {"label": "Halifax River", "bounded_by": []},
+      {"label": "Atlantic Ocean", "bounded_by": []}
+    ],
+    "annotations": [
+      {"text": "Townships 13, 14, & 15 South Range 32 East", "x": 0.505, "y": 0.083, "uncertain": false},
+      {"text": "A. M. Randolph, 1846.", "x": 0.114, "y": 0.412, "uncertain": false},
+      {"text": "No variation given.", "x": 0.158, "y": 0.320, "uncertain": false},
+      {"text": "Atlantic Ocean", "x": 0.528, "y": 0.306, "uncertain": false},
+      {"text": "Halifax River", "x": 0.603, "y": 0.615, "uncertain": false},
+      {"text": "153", "x": 0.237, "y": 0.180, "uncertain": false},
+      {"text": "149", "x": 0.470, "y": 0.455, "uncertain": false},
+      {"text": "150", "x": 0.363, "y": 0.518, "uncertain": false},
+      {"text": "157", "x": 0.518, "y": 0.388, "uncertain": false},
+      {"text": "158", "x": 0.473, "y": 0.512, "uncertain": false},
+      {"text": "159", "x": 0.435, "y": 0.552, "uncertain": false},
+      {"text": "161", "x": 0.589, "y": 0.773, "uncertain": false},
+      {"text": "162", "x": 0.463, "y": 0.718, "uncertain": false}
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n+-----+-----+   ~    ~       ~\n|  6  |  5  |    ~    ~       ~\n+-----+-----+     ~   ~       ~\n|  7  |  8  |\\     ~   ~  Atlantic\n+-----+-----+ \\     ~   ~  Ocean\n| 18  | 17  |  \\  16 ~   ~\n+-----+-----+   ~   ~ ~   ~\n      | 20  |  John ~  21  ~\nJohn Bunch  | Bunch  ~  ~   ~\n+-----+-----+         ~  ~   ~\n| 30  | John Addison   ~ 28  ~\n+-----+                 ~  27 ~\n| 31  |                  ~  GW ~\n+-----+----+              ~  34 ~\n|  7  |  8 | Heirs of Fitch~   ~\n+-----+----+                ~ 3 ~\n| 18  | 17 |  Martin Hern.   ~   ~\n+-----+----+  J.P. Williamson ~ 10~\n| 19  | 20 |    +-----------+  ~  ~\n+-----+----+    |           |   ~  ~\n| 30  | 29 |    |  Heirs of |    ~ 23\n+-----+----+    |   Thomas  | Halifax ~\n| 31  | 32 | 33 |   Fitch   |  River   ~\n+-----+----+----+           |     ~     ~\n      |  6 |  5 | 4 | 3 | 2 |      ~  36 ~",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": ["161"],
+    "4": [],
+    "5": [],
+    "6": ["153"],
+    "7": ["153"],
+    "8": ["150"],
+    "9": ["158"],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": ["19"],
+    "20": ["19"],
+    "21": ["162"],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": ["157"],
+    "28": ["157"],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": ["157"],
+    "35": ["161"],
+    "36": []
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "15-",
+        "uncertain": false
+      },
+      {
+        "key": "township",
+        "value": "Township 15 South",
+        "uncertain": false
+      },
+      {
+        "key": "range",
+        "value": "Range 13 East",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "E. D. Thomas",
+        "uncertain": true
+      },
+      {
+        "key": "year",
+        "value": "1845",
+        "uncertain": false
+      },
+      {
+        "key": "variation",
+        "value": "5° 33' E.",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {"id": "p_nw", "x": 0.075, "y": 0.228},
+      {"id": "p_n1", "x": 0.195, "y": 0.228},
+      {"id": "p_n2", "x": 0.315, "y": 0.228},
+      {"id": "p_n3", "x": 0.435, "y": 0.228},
+      {"id": "p_n4", "x": 0.555, "y": 0.228},
+      {"id": "p_n5", "x": 0.675, "y": 0.228},
+      {"id": "p_ne", "x": 0.800, "y": 0.228},
+      {"id": "p_w1", "x": 0.075, "y": 0.316},
+      {"id": "p_c1_1", "x": 0.195, "y": 0.316},
+      {"id": "p_c1_2", "x": 0.315, "y": 0.316},
+      {"id": "p_c1_3", "x": 0.435, "y": 0.316},
+      {"id": "p_c1_4", "x": 0.555, "y": 0.316},
+      {"id": "p_c1_5", "x": 0.675, "y": 0.316},
+      {"id": "p_e1", "x": 0.800, "y": 0.316},
+      {"id": "p_w2", "x": 0.075, "y": 0.404},
+      {"id": "p_c2_1", "x": 0.195, "y": 0.404},
+      {"id": "p_c2_2", "x": 0.315, "y": 0.404},
+      {"id": "p_c2_3", "x": 0.435, "y": 0.404},
+      {"id": "p_c2_4", "x": 0.555, "y": 0.404},
+      {"id": "p_c2_5", "x": 0.675, "y": 0.404},
+      {"id": "p_e2", "x": 0.800, "y": 0.378},
+      {"id": "p_sw", "x": 0.075, "y": 0.461},
+      {"id": "p_s1", "x": 0.195, "y": 0.450},
+      {"id": "p_s2", "x": 0.315, "y": 0.440},
+      {"id": "p_s3", "x": 0.435, "y": 0.420}
+    ],
+    "segments": [
+      {"id": "s_n_6", "from": "p_nw", "to": "p_n1", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_n_5", "from": "p_n1", "to": "p_n2", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_n_4", "from": "p_n2", "to": "p_n3", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_n_3", "from": "p_n3", "to": "p_n4", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_n_2", "from": "p_n4", "to": "p_n5", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_n_1", "from": "p_n5", "to": "p_ne", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_w_6", "from": "p_nw", "to": "p_w1", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_w_7", "from": "p_w1", "to": "p_w2", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_w_18", "from": "p_w2", "to": "p_sw", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_v_6_5", "from": "p_n1", "to": "p_c1_1", "label": "252", "value": 252, "unit": null, "uncertain": false},
+      {"id": "s_v_5_4", "from": "p_n2", "to": "p_c1_2", "label": "251", "value": 251, "unit": null, "uncertain": false},
+      {"id": "s_v_4_3", "from": "p_n3", "to": "p_c1_3", "label": "250", "value": 250, "unit": null, "uncertain": false},
+      {"id": "s_v_3_2", "from": "p_n4", "to": "p_c1_4", "label": "249", "value": 249, "unit": null, "uncertain": false},
+      {"id": "s_v_2_1", "from": "p_n5", "to": "p_c1_5", "label": "248", "value": 248, "unit": null, "uncertain": false},
+      {"id": "s_e_1", "from": "p_ne", "to": "p_e1", "label": "64", "value": 64, "unit": null, "uncertain": false},
+      {"id": "s_h_6_7", "from": "p_w1", "to": "p_c1_1", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_h_5_8", "from": "p_c1_1", "to": "p_c1_2", "label": "253", "value": 253, "unit": null, "uncertain": false},
+      {"id": "s_h_4_9", "from": "p_c1_2", "to": "p_c1_3", "label": "253", "value": 253, "unit": null, "uncertain": false},
+      {"id": "s_h_3_10", "from": "p_c1_3", "to": "p_c1_4", "label": "253", "value": 253, "unit": null, "uncertain": false},
+      {"id": "s_h_2_11", "from": "p_c1_4", "to": "p_c1_5", "label": "253", "value": 253, "unit": null, "uncertain": false},
+      {"id": "s_h_1_12", "from": "p_c1_5", "to": "p_e1", "label": "253", "value": 253, "unit": null, "uncertain": false},
+      {"id": "s_v_7_8", "from": "p_c1_1", "to": "p_c2_1", "label": "252", "value": 252, "unit": null, "uncertain": false},
+      {"id": "s_v_8_9", "from": "p_c1_2", "to": "p_c2_2", "label": "251", "value": 251, "unit": null, "uncertain": false},
+      {"id": "s_v_9_10", "from": "p_c1_3", "to": "p_c2_3", "label": "250", "value": 250, "unit": null, "uncertain": false},
+      {"id": "s_v_10_11", "from": "p_c1_4", "to": "p_c2_4", "label": "249", "value": 249, "unit": null, "uncertain": false},
+      {"id": "s_v_11_12", "from": "p_c1_5", "to": "p_c2_5", "label": "248", "value": 248, "unit": null, "uncertain": false},
+      {"id": "s_e_12", "from": "p_e1", "to": "p_e2", "label": "64", "value": 64, "unit": null, "uncertain": false},
+      {"id": "s_h_7_18", "from": "p_w2", "to": "p_c2_1", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_h_8_17", "from": "p_c2_1", "to": "p_c2_2", "label": "254", "value": 254, "unit": null, "uncertain": false},
+      {"id": "s_h_9_16", "from": "p_c2_2", "to": "p_c2_3", "label": "254", "value": 254, "unit": null, "uncertain": false},
+      {"id": "s_v_18_17", "from": "p_c2_1", "to": "p_s1", "label": "252", "value": 252, "unit": null, "uncertain": false},
+      {"id": "s_v_17_16", "from": "p_c2_2", "to": "p_s2", "label": "251", "value": 251, "unit": null, "uncertain": false},
+      {"id": "s_v_16_meander", "from": "p_c2_3", "to": "p_s3", "label": "250", "value": 250, "unit": null, "uncertain": false}
+    ],
+    "regions": [
+      {"label": "1", "bounded_by": ["s_n_1", "s_e_1", "s_h_1_12", "s_v_2_1"]},
+      {"label": "2", "bounded_by": ["s_n_2", "s_v_2_1", "s_h_2_11", "s_v_3_2"]},
+      {"label": "3", "bounded_by": ["s_n_3", "s_v_3_2", "s_h_3_10", "s_v_4_3"]},
+      {"label": "4", "bounded_by": ["s_n_4", "s_v_4_3", "s_h_4_9", "s_v_5_4"]},
+      {"label": "5", "bounded_by": ["s_n_5", "s_v_5_4", "s_h_5_8", "s_v_6_5"]},
+      {"label": "6", "bounded_by": ["s_n_6", "s_v_6_5", "s_h_6_7", "s_w_6"]},
+      {"label": "7", "bounded_by": ["s_h_6_7", "s_v_7_8", "s_h_7_18", "s_w_7"]},
+      {"label": "8", "bounded_by": ["s_h_5_8", "s_v_8_9", "s_h_8_17", "s_v_7_8"]},
+      {"label": "9", "bounded_by": ["s_h_4_9", "s_v_9_10", "s_h_9_16", "s_v_8_9"]},
+      {"label": "10", "bounded_by": ["s_h_3_10", "s_v_10_11", "s_v_9_10"]},
+      {"label": "11", "bounded_by": ["s_h_2_11", "s_v_11_12", "s_v_10_11"]},
+      {"label": "12", "bounded_by": ["s_h_1_12", "s_e_12", "s_v_11_12"]},
+      {"label": "16", "bounded_by": ["s_h_9_16", "s_v_16_meander", "s_v_17_16"]},
+      {"label": "17", "bounded_by": ["s_h_8_17", "s_v_17_16", "s_v_18_17"]},
+      {"label": "18", "bounded_by": ["s_h_7_18", "s_v_18_17", "s_w_18"]}
+    ],
+    "annotations": [
+      {"text": "Gulf of Mexico", "x": 0.450, "y": 0.470, "uncertain": false},
+      {"text": "255", "x": 0.272, "y": 0.435, "uncertain": false},
+      {"text": "256", "x": 0.395, "y": 0.420, "uncertain": false},
+      {"text": "258", "x": 0.518, "y": 0.380, "uncertain": false},
+      {"text": "259", "x": 0.630, "y": 0.375, "uncertain": false},
+      {"text": "260", "x": 0.748, "y": 0.372, "uncertain": false}
+    ],
+    "uncertain": ["p_e2", "p_s1", "p_s2", "p_s3"]
+  },
+  "diagram": "scale: ?\n+-----------+-----------+-----------+-----------+-----------+-----------+\n|           |           |           |           |           |           |\n|     6    252    5    251    4    250    3    249    2    248    1     64\n|           |           |           |           |           |           |\n+-----------+--- 253 ---+--- 253 ---+--- 253 ---+--- 253 ---+--- 253 ---+\n|           |           |           |           |           |           |\n|     7    252    8    251    9    250   10    249   11    248   12     64\n|           |           |           |     258   |     259   |     260   |\n+-----------+--- 254 ---+--- 254 ---+--...      +...        +...        +\n|           |           |          /       ~~~~~    ~~~~~~~~    ~~~~~~~~~\n|    18    252   17    251   16  256\n|           |   255     |       /\n+-----------+...        +......'\n ~~~~~~~~~~~~~~~~~~~~~~~~\n               Gulf. of Mexico",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [
+      "258"
+    ],
+    "11": [
+      "259"
+    ],
+    "12": [
+      "260"
+    ],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [
+      "256"
+    ],
+    "17": [
+      "255"
+    ],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

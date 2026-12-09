@@ -1,0 +1,176 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "8",
+        "uncertain": false
+      },
+      {
+        "key": "township",
+        "value": "14. S.",
+        "uncertain": false
+      },
+      {
+        "key": "range",
+        "value": "20. E:",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "J. H. Weightman",
+        "uncertain": true
+      },
+      {
+        "key": "year",
+        "value": "1843",
+        "uncertain": false
+      },
+      {
+        "key": "variation",
+        "value": "4° 20' E.",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {
+        "id": "p1",
+        "x": 0.106,
+        "y": 0.187
+      },
+      {
+        "id": "p2",
+        "x": 0.858,
+        "y": 0.189
+      },
+      {
+        "id": "p3",
+        "x": 0.849,
+        "y": 0.716
+      },
+      {
+        "id": "p4",
+        "x": 0.098,
+        "y": 0.713
+      }
+    ],
+    "segments": [
+      {
+        "id": "s_north",
+        "from": "p1",
+        "to": "p2",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_east",
+        "from": "p2",
+        "to": "p3",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_south",
+        "from": "p4",
+        "to": "p3",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_west",
+        "from": "p1",
+        "to": "p4",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      }
+    ],
+    "regions": [
+      {
+        "label": "The survey of sundry Permits in, the within Township, will be found on pages, 190 to. 211",
+        "bounded_by": [
+          "s_north",
+          "s_east",
+          "s_south",
+          "s_west"
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "text": "Township 14. S. Range 20. E:",
+        "x": 0.485,
+        "y": 0.108,
+        "uncertain": false
+      },
+      {
+        "text": "The survey of sundry\nPermits in, the within\nTownship, will be found\non pages, 190 to. 211",
+        "x": 0.478,
+        "y": 0.412,
+        "uncertain": false
+      },
+      {
+        "text": "J. H. Weightman, 1843.",
+        "x": 0.505,
+        "y": 0.751,
+        "uncertain": true
+      },
+      {
+        "text": "Var. 4° 20' E.",
+        "x": 0.565,
+        "y": 0.796,
+        "uncertain": false
+      }
+    ],
+    "uncertain": [
+      "J. H. Weightman"
+    ]
+  },
+  "diagram": "scale: ?\n\n                Township 14. S. Range 20. E:                  8\n\n+-------------------------------------------------------------+\n|                                                             |\n|                                                             |\n|                                                             |\n|                                                             |\n|                  The survey of sundry                       |\n|                  Permits in, the within                     |\n|                  Township, will be found                    |\n|                  on pages, 190 to. 211 ~                    |\n|                                                             |\n|                                                             |\n|                                                             |\n|                                                             |\n+-------------------------------------------------------------+\n\n                     J. H. Weightman, 1843.\n                           Var. 4° 20' E.\n\n                                                         /\n                                                       --+->\n                                                         /",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

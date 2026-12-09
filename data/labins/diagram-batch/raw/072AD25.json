@@ -1,0 +1,92 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {"key": "page_number", "value": "25", "uncertain": false},
+      {"key": "township", "value": "Township 19 South", "uncertain": false},
+      {"key": "range", "value": "Range 23 East", "uncertain": false},
+      {"key": "surveyor", "value": "L. M. Prevost", "uncertain": false},
+      {"key": "year", "value": "1843", "uncertain": false},
+      {"key": "margin_note", "value": "No variation given.", "uncertain": false}
+    ],
+    "points": [
+      {"id": "p_nw", "x": 0.157, "y": 0.203},
+      {"id": "p_ne", "x": 0.825, "y": 0.203},
+      {"id": "p_e5", "x": 0.825, "y": 0.293},
+      {"id": "p_e4", "x": 0.825, "y": 0.383},
+      {"id": "p_e3", "x": 0.825, "y": 0.473},
+      {"id": "p_e2", "x": 0.825, "y": 0.563},
+      {"id": "p_e1", "x": 0.825, "y": 0.653},
+      {"id": "p_se", "x": 0.825, "y": 0.743},
+      {"id": "p_s5", "x": 0.714, "y": 0.743},
+      {"id": "p_s4", "x": 0.602, "y": 0.743},
+      {"id": "p_s3", "x": 0.491, "y": 0.743},
+      {"id": "p_s2", "x": 0.380, "y": 0.743},
+      {"id": "p_s1", "x": 0.268, "y": 0.743},
+      {"id": "p_sw", "x": 0.157, "y": 0.743}
+    ],
+    "segments": [
+      {"id": "s_n", "from": "p_nw", "to": "p_ne", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_e5", "from": "p_e5", "to": "p_ne", "label": "515", "value": 515, "unit": null, "uncertain": false},
+      {"id": "s_e4", "from": "p_e4", "to": "p_e5", "label": "514", "value": 514, "unit": null, "uncertain": false},
+      {"id": "s_e3", "from": "p_e3", "to": "p_e4", "label": "513", "value": 513, "unit": null, "uncertain": false},
+      {"id": "s_e2", "from": "p_e2", "to": "p_e3", "label": "512", "value": 512, "unit": null, "uncertain": false},
+      {"id": "s_e1", "from": "p_e1", "to": "p_e2", "label": "511", "value": 511, "unit": null, "uncertain": false},
+      {"id": "s_e0", "from": "p_se", "to": "p_e1", "label": "510", "value": 510, "unit": null, "uncertain": false},
+      {"id": "s_s5", "from": "p_s5", "to": "p_se", "label": "509", "value": 509, "unit": null, "uncertain": false},
+      {"id": "s_s4", "from": "p_s4", "to": "p_s5", "label": "508", "value": 508, "unit": null, "uncertain": false},
+      {"id": "s_s3", "from": "p_s3", "to": "p_s4", "label": "507", "value": 507, "unit": null, "uncertain": false},
+      {"id": "s_s2", "from": "p_s2", "to": "p_s3", "label": "506", "value": 506, "unit": null, "uncertain": false},
+      {"id": "s_s1", "from": "p_s1", "to": "p_s2", "label": "505", "value": 505, "unit": null, "uncertain": false},
+      {"id": "s_s0", "from": "p_sw", "to": "p_s1", "label": "504", "value": 504, "unit": null, "uncertain": false},
+      {"id": "s_w", "from": "p_sw", "to": "p_nw", "label": null, "value": null, "unit": null, "uncertain": false}
+    ],
+    "regions": [
+      {
+        "label": null,
+        "bounded_by": ["s_n", "s_e5", "s_e4", "s_e3", "s_e2", "s_e1", "s_e0", "s_s5", "s_s4", "s_s3", "s_s2", "s_s1", "s_s0", "s_w"]
+      }
+    ],
+    "annotations": [],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n+-----------------------------------------------------------+\n|                                                           |\n|                                                          515\n|                                                           |\n|                                                           +\n|                                                           |\n|                                                          514\n|                                                           |\n|                                                           +\n|                                                           |\n|                                                          513\n|                                                           |\n|                                                           +\n|                                                           |\n|                                                          512\n|                                                           |\n|                                                           +\n|                                                           |\n|                                                          511\n|                                                           |\n|                                                           +\n|                                                           |\n|                                                          510\n|                                                           |\n+---504---+---505---+---506---+---507---+---508---+---509---+",
+  "links": {
+    "1": ["515"],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": ["514"],
+    "13": ["513"],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": ["512"],
+    "25": ["511"],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": ["504"],
+    "32": ["505"],
+    "33": ["506"],
+    "34": ["507"],
+    "35": ["508"],
+    "36": ["509", "510"]
+  }
+}

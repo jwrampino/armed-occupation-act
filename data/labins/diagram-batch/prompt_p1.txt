@@ -1,0 +1,30 @@
+this is a survey plat. transcribe it and redraw it as an ascii drawing.
+return one json object with three keys:
+- data: the json described below. the header list must include an entry with key page_number for the page number written on the plat itself, copied exactly as written, null if there is none
+- diagram: the ascii drawing as a string
+- links: an object from section number to the page numbers written in or beside that section on the plat.
+keys are the section numbers as strings, '1' to '36'. values are lists of strings, copied exactly as written (for example '7 1/2').
+use an empty list for a section with no page number written. do not guess
+
+json object with these keys:
+- doc_type: string
+- header: list of {key, value, uncertain}, for township, range, surveyor, year, margin notes
+- points: list of {id, x, y}, x and y as fractions of the page from the top left
+- segments: list of {id, from, to, label, value, unit, uncertain}
+- regions: list of {label, bounded_by: [segment ids]}
+- annotations: list of {text, x, y, uncertain}
+- uncertain: list of ids or keys you are unsure about
+
+rules:
+- copy text and numbers exactly as written, in label. put the parsed number in value
+- if a reading is doubtful, set uncertain to true. never guess silently
+- use null for anything unreadable or blank
+- do not add anything that is not on the page
+
+drawing rules:
+- ascii only, max 80 columns by 40 rows, north up
+- first line: scale as 'scale: 1 char = N units', or '?' if unknown
+- lines use - and |, corners and junctions use +
+- write each label inline on its line segment, exactly as given
+- regions keep their own labels
+- unreadable parts are drawn with ?

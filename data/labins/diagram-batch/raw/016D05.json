@@ -1,0 +1,92 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {"key": "page_number", "value": "57", "uncertain": false},
+      {"key": "township", "value": "Township 4 South", "uncertain": false},
+      {"key": "range", "value": "Range 18 East", "uncertain": false},
+      {"key": "surveyor", "value": "Ralph L. Norris", "uncertain": false},
+      {"key": "year", "value": "1845", "uncertain": false},
+      {"key": "margin_notes", "value": "Surveyed by Ralph L. Norris in 1845. Var not given, 4° 50' or 35' E.", "uncertain": false},
+      {"key": "township", "value": "Township 6 South", "uncertain": false},
+      {"key": "range", "value": "Range 18 East", "uncertain": false},
+      {"key": "surveyor", "value": "J. A. Jewett", "uncertain": false},
+      {"key": "year", "value": "1841", "uncertain": false},
+      {"key": "margin_notes", "value": "Surveyed by J. A. Jewett, in 1841. Var. 5° 15' E.", "uncertain": false}
+    ],
+    "points": [
+      {"id": "p1", "x": 0.228, "y": 0.106},
+      {"id": "p2", "x": 0.812, "y": 0.111},
+      {"id": "p3", "x": 0.806, "y": 0.468},
+      {"id": "p4", "x": 0.228, "y": 0.461},
+      {"id": "p5", "x": 0.223, "y": 0.538},
+      {"id": "p6", "x": 0.808, "y": 0.545},
+      {"id": "p7", "x": 0.801, "y": 0.902},
+      {"id": "p8", "x": 0.219, "y": 0.893}
+    ],
+    "segments": [
+      {"id": "s1", "from": "p1", "to": "p2", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s2", "from": "p2", "to": "p3", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s3", "from": "p3", "to": "p4", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s4", "from": "p4", "to": "p1", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s5", "from": "p5", "to": "p6", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s6", "from": "p6", "to": "p7", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s7", "from": "p7", "to": "p8", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s8", "from": "p8", "to": "p5", "label": null, "value": null, "unit": null, "uncertain": false}
+    ],
+    "regions": [
+      {"label": "Township 4 South. Range 18 East.", "bounded_by": ["s1", "s2", "s3", "s4"]},
+      {"label": "Township 6 South. Range 18 East.", "bounded_by": ["s5", "s6", "s7", "s8"]}
+    ],
+    "annotations": [
+      {"text": "Township 14 South. Range 18 East.", "x": 0.518, "y": 0.057, "uncertain": false},
+      {"text": "Surveyed by Ralph L. Norris in 1845.", "x": 0.163, "y": 0.252, "uncertain": false},
+      {"text": "Var not given, 4° 50' or 35' E.", "x": 0.208, "y": 0.147, "uncertain": false},
+      {"text": "Township 6 South. Range 18 East.", "x": 0.523, "y": 0.495, "uncertain": false},
+      {"text": "Surveyed by J. A. Jewett, in 1841.", "x": 0.162, "y": 0.686, "uncertain": false},
+      {"text": "Var. 5° 15' E.", "x": 0.207, "y": 0.669, "uncertain": false},
+      {"text": "Claim of F. R. Sanchez", "x": 0.444, "y": 0.875, "uncertain": false},
+      {"text": "Claim of Jos. S. Sanchez & others", "x": 0.651, "y": 0.868, "uncertain": false}
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n+--58--+--58--+--58--+--57--+--57--+--57--+\n|  6  83  5  80  4  76  3  72  2  69  1   |\n+--87--+--84--+--80--+--76--+--73--+--69--+\n|  7  84  8  80  9  77 10  75 11  69 12   |\n+--87--+--84--+--81--+--77--+--73--+--70--+\n| 18  85 17  81 16  77 15  74 14  70 13   |\n+--88--+--85--+--81--+--78--+--74--+--70--+\n| 19  85 20  82 21  78 22  74 23  71 24   |\n+--88--+--86--+--82--+--78--+--75--+--71--+\n| 30  86 29  82 28  79 27  75 26  71 25   |\n+--88--+--86--+--83--+--79--+--75--+--72--+\n| 31  87 32  83 33  79 34  76 35  72 36   |\n+------+------+------+------+------+------+\n\nTownship 6 South. Range 18 East.\n+------+------+------+------+------+------+\n|  6   |  5   |  4   |  3   |  2   |  1   |\n+------+------+------+------+------+------+\n|  7   |  8   |  9   |  10  |  11  |  12  |\n+------+------+------+------+------+------+\n| 18   | 17   | 16   | 15   | 14   | 13  |\n+------+------+------+------+------+------+\n| 19   | 20   | 21   | 22   | 23   | 24   |\n+------+------+------+------+------+------+\n| 30   | 29   | 28   | 27   | 26   | 25   |\n|      |      +------+------+------+------+\n| 31   | Claim of    | Claim of    | 36   |\n+-49---+ F.R.Sanchez | Sanchez &oth+--48--+",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

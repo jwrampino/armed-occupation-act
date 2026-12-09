@@ -1,0 +1,91 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {"key": "page_number", "value": "14", "uncertain": false},
+      {"key": "township", "value": "18 South", "uncertain": false},
+      {"key": "range", "value": "17 East", "uncertain": false},
+      {"key": "surveyor", "value": "A. W. Worrall", "uncertain": true},
+      {"key": "year", "value": "1844-6", "uncertain": false},
+      {"key": "variation", "value": "4° 40' E.", "uncertain": false}
+    ],
+    "points": [
+      {"id": "nw", "x": 0.165, "y": 0.297},
+      {"id": "ne", "x": 0.812, "y": 0.300},
+      {"id": "se", "x": 0.806, "y": 0.832},
+      {"id": "sw", "x": 0.161, "y": 0.832}
+    ],
+    "segments": [
+      {"id": "n_bdy", "from": "nw", "to": "ne", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "e_bdy_1", "from": "ne", "to": "se", "label": "386", "value": 386.0, "unit": "page", "uncertain": false},
+      {"id": "e_bdy_2", "from": "ne", "to": "se", "label": "387", "value": 387.0, "unit": "page", "uncertain": false},
+      {"id": "e_bdy_3", "from": "ne", "to": "se", "label": "388", "value": 388.0, "unit": "page", "uncertain": false},
+      {"id": "e_bdy_4", "from": "ne", "to": "se", "label": "389", "value": 389.0, "unit": "page", "uncertain": false},
+      {"id": "e_bdy_5", "from": "ne", "to": "se", "label": "390", "value": 390.0, "unit": "page", "uncertain": false},
+      {"id": "e_bdy_6", "from": "ne", "to": "se", "label": "391", "value": 391.0, "unit": "page", "uncertain": false},
+      {"id": "s_bdy_1", "from": "sw", "to": "se", "label": "45", "value": 45.0, "unit": "page", "uncertain": false},
+      {"id": "s_bdy_2", "from": "sw", "to": "se", "label": "44", "value": 44.0, "unit": "page", "uncertain": false},
+      {"id": "s_bdy_3", "from": "sw", "to": "se", "label": "43", "value": 43.0, "unit": "page", "uncertain": false},
+      {"id": "s_bdy_4", "from": "sw", "to": "se", "label": "42", "value": 42.0, "unit": "page", "uncertain": false},
+      {"id": "s_bdy_5", "from": "sw", "to": "se", "label": "41", "value": 41.0, "unit": "page", "uncertain": false},
+      {"id": "s_bdy_6", "from": "sw", "to": "se", "label": "40", "value": 40.0, "unit": "page", "uncertain": false},
+      {"id": "w_bdy_1", "from": "nw", "to": "sw", "label": "34", "value": 34.0, "unit": "page", "uncertain": false},
+      {"id": "w_bdy_2", "from": "nw", "to": "sw", "label": "35", "value": 35.0, "unit": "page", "uncertain": false},
+      {"id": "w_bdy_3", "from": "nw", "to": "sw", "label": "36", "value": 36.0, "unit": "page", "uncertain": false},
+      {"id": "w_bdy_4", "from": "nw", "to": "sw", "label": "37", "value": 37.0, "unit": "page", "uncertain": false},
+      {"id": "w_bdy_5", "from": "nw", "to": "sw", "label": "38", "value": 38.0, "unit": "page", "uncertain": false},
+      {"id": "w_bdy_6", "from": "nw", "to": "sw", "label": "39", "value": 39.0, "unit": "page", "uncertain": false}
+    ],
+    "regions": [
+      {
+        "label": "Township 18 South Range 17 East",
+        "bounded_by": ["n_bdy", "e_bdy_1", "e_bdy_2", "e_bdy_3", "e_bdy_4", "e_bdy_5", "e_bdy_6", "s_bdy_1", "s_bdy_2", "s_bdy_3", "s_bdy_4", "s_bdy_5", "s_bdy_6", "w_bdy_1", "w_bdy_2", "w_bdy_3", "w_bdy_4", "w_bdy_5", "w_bdy_6"]
+      }
+    ],
+    "annotations": [
+      {"text": "Township 18 South Range 17 East", "x": 0.435, "y": 0.225, "uncertain": false},
+      {"text": "A. W. Worrall, 1844-6.", "x": 0.055, "y": 0.440, "uncertain": true},
+      {"text": "Var. 4° 40' E.", "x": 0.105, "y": 0.380, "uncertain": false}
+    ],
+    "uncertain": ["surveyor"]
+  },
+  "diagram": "scale: ?\n                                                               14\n\n\n\n                Township 18 South Range 17 East\n\n         +---------------------------------------------------+\n         |                                                   |\n         34                                                  386\n         |                                                   |\n         |                                                   |\n         35                                                  387\n         |                                                   |\n         |                                                   |\n         36                                                  388\n         |                                                   |\n         |                                                   |\n         37                                                  389\n         |                                                   |\n         |                                                   |\n         38                                                  390\n         |                                                   |\n         |                                                   |\n         39                                                  391\n         |                                                   |\n         +---45------44------43------42------41------40------+\n",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

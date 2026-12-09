@@ -1,0 +1,137 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "2",
+        "uncertain": false
+      },
+      {
+        "key": "township",
+        "value": "10 & 11 S",
+        "uncertain": false
+      },
+      {
+        "key": "range",
+        "value": "20 East",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "Henry Washington",
+        "uncertain": false
+      },
+      {
+        "key": "year",
+        "value": "1845",
+        "uncertain": false
+      },
+      {
+        "key": "variation",
+        "value": "4° 45' E.",
+        "uncertain": false
+      },
+      {
+        "key": "west_range",
+        "value": "T 10 & 11 S. R 19 E.",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {"id": "p_rl_top", "x": 0.318, "y": 0.015},
+      {"id": "p_rl_bot", "x": 0.312, "y": 0.985},
+      {"id": "p_tl_left", "x": 0.030, "y": 0.549},
+      {"id": "p_tl_right", "x": 0.950, "y": 0.549},
+      {"id": "p_nap_nw", "x": 0.247, "y": 0.211},
+      {"id": "p_nap_ne", "x": 0.428, "y": 0.198},
+      {"id": "p_nap_se", "x": 0.434, "y": 0.277},
+      {"id": "p_nap_sw", "x": 0.255, "y": 0.290},
+      {"id": "p_cl2_w", "x": 0.428, "y": 0.198},
+      {"id": "p_cl2_n", "x": 0.477, "y": 0.158},
+      {"id": "p_cl2_e", "x": 0.573, "y": 0.170},
+      {"id": "p_cl2_s", "x": 0.524, "y": 0.224},
+      {"id": "p_cl1_sw", "x": 0.260, "y": 0.360},
+      {"id": "p_cl1_se", "x": 0.441, "y": 0.354},
+      {"id": "p_mc_s", "x": 0.310, "y": 0.418},
+      {"id": "p_mc_se", "x": 0.450, "y": 0.465},
+      {"id": "p_levy_nw", "x": 0.395, "y": 0.468},
+      {"id": "p_levy_sw", "x": 0.358, "y": 0.799},
+      {"id": "p_levy_se1", "x": 0.781, "y": 0.835},
+      {"id": "p_levy_se2", "x": 0.922, "y": 0.858},
+      {"id": "p_levy_ne", "x": 0.928, "y": 0.513}
+    ],
+    "segments": [
+      {"id": "s_nap_n", "from": "p_nap_nw", "to": "p_nap_ne", "label": "48 47", "value": null, "unit": null, "uncertain": false},
+      {"id": "s_nap_w", "from": "p_nap_nw", "to": "p_nap_sw", "label": "48", "value": 48.0, "unit": "chains", "uncertain": false},
+      {"id": "s_nap_s", "from": "p_nap_sw", "to": "p_nap_se", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_nap_e", "from": "p_nap_se", "to": "p_nap_ne", "label": "51", "value": 51.0, "unit": "chains", "uncertain": false},
+      {"id": "s_cl2_nw", "from": "p_cl2_w", "to": "p_cl2_n", "label": "50", "value": 50.0, "unit": "chains", "uncertain": false},
+      {"id": "s_cl2_ne", "from": "p_cl2_n", "to": "p_cl2_e", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_cl2_se", "from": "p_cl2_e", "to": "p_cl2_s", "label": "49", "value": 49.0, "unit": "chains", "uncertain": false},
+      {"id": "s_cl2_sw", "from": "p_cl2_s", "to": "p_cl2_w", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_cl1_w", "from": "p_nap_sw", "to": "p_cl1_sw", "label": "45", "value": 45.0, "unit": "chains", "uncertain": false},
+      {"id": "s_cl1_s", "from": "p_cl1_sw", "to": "p_cl1_se", "label": "46", "value": 46.0, "unit": "chains", "uncertain": false},
+      {"id": "s_cl1_e", "from": "p_cl1_se", "to": "p_nap_se", "label": "46", "value": 46.0, "unit": "chains", "uncertain": false},
+      {"id": "s_mc_e", "from": "p_cl1_se", "to": "p_mc_se", "label": "39", "value": 39.0, "unit": "chains", "uncertain": false},
+      {"id": "s_levy_w", "from": "p_levy_nw", "to": "p_levy_sw", "label": "36", "value": 36.0, "unit": "chains", "uncertain": false},
+      {"id": "s_levy_s", "from": "p_levy_sw", "to": "p_levy_se1", "label": "37", "value": 37.0, "unit": "chains", "uncertain": false},
+      {"id": "s_levy_se", "from": "p_levy_se1", "to": "p_levy_se2", "label": "33", "value": 33.0, "unit": "chains", "uncertain": false},
+      {"id": "s_levy_n", "from": "p_levy_nw", "to": "p_levy_ne", "label": "35", "value": 35.0, "unit": "chains", "uncertain": false}
+    ],
+    "regions": [
+      {
+        "label": "Thos. Napier",
+        "bounded_by": ["s_nap_n", "s_nap_e", "s_nap_s", "s_nap_w"]
+      },
+      {
+        "label": "D. L. Clinch 2d Tract",
+        "bounded_by": ["s_cl2_nw", "s_cl2_ne", "s_cl2_se", "s_cl2_sw"]
+      },
+      {
+        "label": "D. L. Clinch 1st Tract",
+        "bounded_by": ["s_nap_s", "s_cl1_e", "s_cl1_s", "s_cl1_w"]
+      },
+      {
+        "label": "J. McIntosh",
+        "bounded_by": ["s_cl1_s", "s_mc_e"]
+      },
+      {
+        "label": "G. I. F. Clarke",
+        "bounded_by": []
+      },
+      {
+        "label": "Moses Levy",
+        "bounded_by": ["s_levy_w", "s_levy_s", "s_levy_se", "s_levy_n"]
+      },
+      {
+        "label": "D. L. Clinch 3d Tract",
+        "bounded_by": []
+      },
+      {
+        "label": "Clinch",
+        "bounded_by": []
+      }
+    ],
+    "annotations": [
+      {"text": "Township 10 & 11 S. Range 20 East.", "x": 0.638, "y": 0.082, "uncertain": false},
+      {"text": "T 10 & 11 S. R 19 E.", "x": 0.155, "y": 0.078, "uncertain": false},
+      {"text": "T 10 S", "x": 0.113, "y": 0.297, "uncertain": false},
+      {"text": "T 10 S", "x": 0.627, "y": 0.313, "uncertain": false},
+      {"text": "T 11 S", "x": 0.134, "y": 0.735, "uncertain": false},
+      {"text": "Henry Washington 1845", "x": 0.446, "y": 0.849, "uncertain": false},
+      {"text": "Variation, 4° 45' E.", "x": 0.620, "y": 0.880, "uncertain": false},
+      {"text": "China Tree Place of beginning", "x": 0.835, "y": 0.765, "uncertain": false}
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n  T 10 & 11 S. R 19 E.   |  Township 10 & 11 S. Range 20 East.             2\n                         |\n                         |          +--50--+\n                         |         / D. L.  \\\n                         |   +-48-47+ Clinch \\\n                         | 48| Tho. | 2d Tract+\n                         |   |Napier|51   49 /\n    T 10 S               |   +------+-------+\n                         | 45| D. L. Clinch |46           T 10 S\n                 +---+   |   |  1st Tract   |\n            +---+|   |   |   +------46------+\n      +----+|G.I|40  |   |    \\ J. McIntosh /\n      |    ||.F.|    |   |     +---41--+---+\n      |    ||Cla|41  |   |             |39                 +--55--+\n      +40--+|rke|    |   |             |                   | D. L.|53\n            +43-+----+   |             |                   |Clinch|\n        +--+             |             +------------35-----|3d Tr.|-+\n        |  |             |            /                     +--54-+ |\n    +---+  |             |           /                              |\n----+Clinch+-------------+----------/-------------------------------+\n    +---+                |         |                                |\n        +---+            |         |                                |\n            +--+         |         |                                |\n                         |         |                                |\n                         |         |                                |\n    T 11 S               |         |         Moses Levy             |\n                         |       36|                                |\n                         |         |                      China Tree|\n                         |         |                        Place of|\n                         |         |                       beginning|\n                         |         +--------------37---------+33----+--+\n                         |  Henry Washington 1845\n                         |       Variation, 4° 45' E.\n                         |",
+  "links": {
+    "1": [], "2": [], "3": [], "4": [], "5": [], "6": [],
+    "7": [], "8": [], "9": [], "10": [], "11": [], "12": [],
+    "13": [], "14": [], "15": [], "16": [], "17": [], "18": [],
+    "19": [], "20": [], "21": [], "22": [], "23": [], "24": [],
+    "25": [], "26": [], "27": [], "28": [], "29": [], "30": [],
+    "31": [], "32": [], "33": [], "34": [], "35": [], "36": []
+  }
+}

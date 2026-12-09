@@ -1,0 +1,56 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {"key": "township", "value": "14 South", "uncertain": false},
+      {"key": "range", "value": "18 East", "uncertain": false},
+      {"key": "township", "value": "15 South", "uncertain": false},
+      {"key": "range", "value": "18 East", "uncertain": false},
+      {"key": "surveyor", "value": null, "uncertain": false},
+      {"key": "year", "value": null, "uncertain": false},
+      {"key": "margin_notes", "value": "Surveyor, date, and variation not given.", "uncertain": false},
+      {"key": "page_number", "value": null, "uncertain": false}
+    ],
+    "points": [
+      {"id": "p1", "x": 0.27, "y": 0.086},
+      {"id": "p2", "x": 0.82, "y": 0.076},
+      {"id": "p3", "x": 0.826, "y": 0.424},
+      {"id": "p4", "x": 0.275, "y": 0.426},
+      {"id": "p5", "x": 0.276, "y": 0.503},
+      {"id": "p6", "x": 0.825, "y": 0.498},
+      {"id": "p7", "x": 0.832, "y": 0.840},
+      {"id": "p8", "x": 0.283, "y": 0.848}
+    ],
+    "segments": [
+      {"id": "s1", "from": "p1", "to": "p2", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s2", "from": "p2", "to": "p3", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s3", "from": "p3", "to": "p4", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s4", "from": "p4", "to": "p1", "label": "25, 25, 25, 26, 26, 26", "value": null, "unit": null, "uncertain": false},
+      {"id": "s5", "from": "p5", "to": "p6", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s6", "from": "p6", "to": "p7", "label": "27, 27, 27, 27 1/2, 28, 28", "value": null, "unit": null, "uncertain": false},
+      {"id": "s7", "from": "p7", "to": "p8", "label": "29, 29, 29, 29, 30, 31", "value": null, "unit": null, "uncertain": false},
+      {"id": "s8", "from": "p8", "to": "p5", "label": "31, 31, 31, 31, 32, 32", "value": null, "unit": null, "uncertain": false}
+    ],
+    "regions": [
+      {"label": "Township 14 South. Range 18 East.", "bounded_by": ["s1", "s2", "s3", "s4"]},
+      {"label": "Township 15 South. Range 18 East.", "bounded_by": ["s5", "s6", "s7", "s8"]}
+    ],
+    "annotations": [
+      {"text": "Township 14 South. Range 18 East.", "x": 0.54, "y": 0.045, "uncertain": false},
+      {"text": "Township 15 South. Range 18 East.", "x": 0.56, "y": 0.465, "uncertain": false},
+      {"text": "Surveyor, date, and variation not given.", "x": 0.165, "y": 0.435, "uncertain": false},
+      {"text": "4", "x": 0.90, "y": 0.28, "uncertain": true},
+      {"text": "4", "x": 0.92, "y": 0.66, "uncertain": true}
+    ],
+    "uncertain": ["4"]
+  },
+  "diagram": "scale: ?\n          Township 14 South. Range 18 East.\n    +------------------------------------------------+\n-25-|                                                |\n-25-|                                                |\n-25-|                                                |\n-26-|                                                |\n-26-|                                                |\n-26-|                                                |\n    +------------------------------------------------+\n\n          Township 15 South. Range 18 East.\n    +------------------------------------------------+\n-31-|                                                |-27-\n-31-|                                                |-27-\n-31-|                                                |-27-\n-31-|                                                |-27 1/2-\n-32-|                                                |-28-\n-32-|                                                |-28-\n    +---31----30----29----29----29----29-------------+\n",
+  "links": {
+    "1": [], "2": [], "3": [], "4": [], "5": [], "6": [],
+    "7": [], "8": [], "9": [], "10": [], "11": [], "12": [],
+    "13": [], "14": [], "15": [], "16": [], "17": [], "18": [],
+    "19": [], "20": [], "21": [], "22": [], "23": [], "24": [],
+    "25": [], "26": [], "27": [], "28": [], "29": [], "30": [],
+    "31": [], "32": [], "33": [], "34": [], "35": [], "36": []
+  }
+}

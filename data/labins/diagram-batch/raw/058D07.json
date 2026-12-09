@@ -1,0 +1,129 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "7",
+        "uncertain": false
+      },
+      {
+        "key": "township",
+        "value": "8 South",
+        "uncertain": false
+      },
+      {
+        "key": "township",
+        "value": "9 & 10 South",
+        "uncertain": false
+      },
+      {
+        "key": "range",
+        "value": "30 East",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "J. B. Clements",
+        "uncertain": false
+      },
+      {
+        "key": "year",
+        "value": "1834",
+        "uncertain": false
+      },
+      {
+        "key": "margin_notes",
+        "value": "No variation given.",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {"id": "p1", "x": 0.258, "y": 0.130},
+      {"id": "p2", "x": 0.362, "y": 0.124},
+      {"id": "p3", "x": 0.258, "y": 0.198},
+      {"id": "p4", "x": 0.362, "y": 0.198},
+      {"id": "p5", "x": 0.258, "y": 0.260},
+      {"id": "p6", "x": 0.336, "y": 0.207},
+      {"id": "p7", "x": 0.258, "y": 0.332},
+      {"id": "p8", "x": 0.338, "y": 0.332},
+      {"id": "p9", "x": 0.256, "y": 0.435},
+      {"id": "p10", "x": 0.511, "y": 0.435},
+      {"id": "p11", "x": 0.251, "y": 0.560},
+      {"id": "p12", "x": 0.536, "y": 0.560},
+      {"id": "p13", "x": 0.244, "y": 0.868},
+      {"id": "p14", "x": 0.488, "y": 0.868}
+    ],
+    "segments": [
+      {"id": "s1", "from": "p1", "to": "p2", "label": "268", "value": 268, "unit": null, "uncertain": false},
+      {"id": "s2", "from": "p1", "to": "p3", "label": "272", "value": 272, "unit": null, "uncertain": false},
+      {"id": "s3", "from": "p5", "to": "p6", "label": "276", "value": 276, "unit": null, "uncertain": false},
+      {"id": "s4", "from": "p7", "to": "p8", "label": "280", "value": 280, "unit": null, "uncertain": false},
+      {"id": "s5", "from": "p9", "to": "p10", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s6", "from": "p11", "to": "p12", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s7", "from": "p13", "to": "p14", "label": null, "value": null, "unit": null, "uncertain": false}
+    ],
+    "regions": [
+      {"label": "6", "bounded_by": ["s1", "s2"]},
+      {"label": "18", "bounded_by": ["s3"]},
+      {"label": "19", "bounded_by": ["s4"]}
+    ],
+    "annotations": [
+      {"text": "Township 8 South Range 30 East", "x": 0.505, "y": 0.083, "uncertain": false},
+      {"text": "By J. B. Clements, 1834. No variation given.", "x": 0.147, "y": 0.245, "uncertain": false},
+      {"text": "Townships 9 & 10 South Range 30 East", "x": 0.472, "y": 0.514, "uncertain": false},
+      {"text": "By J. B. Clements, 1834. No variation given.", "x": 0.142, "y": 0.680, "uncertain": false},
+      {"text": "G Dupont", "x": 0.326, "y": 0.155, "uncertain": false},
+      {"text": "M. Pons", "x": 0.344, "y": 0.231, "uncertain": false},
+      {"text": "J Falaney", "x": 0.398, "y": 0.254, "uncertain": false},
+      {"text": "Peter Miranda", "x": 0.373, "y": 0.302, "uncertain": false},
+      {"text": "Achille Murat", "x": 0.418, "y": 0.334, "uncertain": false},
+      {"text": "Andres Papy", "x": 0.298, "y": 0.373, "uncertain": false},
+      {"text": "G. F. Clarke", "x": 0.462, "y": 0.407, "uncertain": false},
+      {"text": "Jno G. Clarke", "x": 0.534, "y": 0.614, "uncertain": false},
+      {"text": "R. M. McIntire", "x": 0.584, "y": 0.718, "uncertain": false},
+      {"text": "E. Betts & E. White", "x": 0.598, "y": 0.819, "uncertain": false},
+      {"text": "J. M. Hernandez", "x": 0.528, "y": 0.840, "uncertain": false}
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: 1 char = ?\nTownship 8 South Range 30 East                                    7\n+--268--+\\      \\\n|   6   | \\      \\\n|G Dupont  \\      \\\n+-------+   \\      \\\n \\   M. Pons \\      \\\n  \\ 18   17   \\      \\\n   +-----+-----+      \\\n   | 19  |Peter Miranda\\\n   +-----+-----+---+-+  \\\n   | 30  | 29  |Achille Murat\n   +-----+-----+     \\    \\\n   | 31  | 32  |  33  \\    \\\n   +-----+-----+-------+----+---\n\nTownships 9 & 10 South Range 30 East\n+-----+-----+-----+-----+\\\n|  6  |  5  |  4  |   10 |\\\n+-----+-----+-----+--317-+\\  \\\n|  7  |  8  |  9  |   15  |\\  \\\n+-----+-----+--317+--318--+ \\  \\\n| 18  | 17  | 16  |   22   | \\  \\\n+-----+--318+-----+--319---+  \\  \\\n| 19  | 20  | 21  |   27    |  \\  \\\n+-----+-----+-----+----+----+   \\  \\\n| 30  | 29  | 28  |    |     |   \\  \\\n+-----+-----+-----+----+-----+----+--+---\n| 31  | 32  | 33  | J.M.Hernandez   |",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": ["267", "268", "272", "273"],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": ["315", "316"],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": ["318"],
+    "16": ["317", "318"],
+    "17": ["275", "277", "278", "280", "317"],
+    "18": ["275", "276"],
+    "19": ["279", "280", "284"],
+    "20": ["282", "287", "318"],
+    "21": ["318"],
+    "22": ["319"],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": ["326", "328", "329"],
+    "28": [],
+    "29": ["282", "285", "286", "287", "289"],
+    "30": ["290"],
+    "31": ["291"],
+    "32": [],
+    "33": ["293", "294"],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

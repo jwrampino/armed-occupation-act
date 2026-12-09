@@ -1,0 +1,136 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "27",
+        "uncertain": false
+      },
+      {
+        "key": "township",
+        "value": "15 South",
+        "uncertain": false
+      },
+      {
+        "key": "range",
+        "value": "23 East",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "L. M. Prevost",
+        "uncertain": false
+      },
+      {
+        "key": "year",
+        "value": "1843",
+        "uncertain": false
+      },
+      {
+        "key": "margin_note",
+        "value": "No variation given.",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {"id": "p_nw", "x": 0.169, "y": 0.191},
+      {"id": "p_n1", "x": 0.281, "y": 0.191},
+      {"id": "p_n2", "x": 0.392, "y": 0.191},
+      {"id": "p_n3", "x": 0.501, "y": 0.192},
+      {"id": "p_n4", "x": 0.610, "y": 0.192},
+      {"id": "p_n5", "x": 0.720, "y": 0.193},
+      {"id": "p_ne", "x": 0.833, "y": 0.194},
+      {"id": "p_e1", "x": 0.832, "y": 0.283},
+      {"id": "p_e2", "x": 0.831, "y": 0.372},
+      {"id": "p_e3", "x": 0.830, "y": 0.461},
+      {"id": "p_e4", "x": 0.828, "y": 0.551},
+      {"id": "p_e5", "x": 0.827, "y": 0.640},
+      {"id": "p_se", "x": 0.825, "y": 0.730},
+      {"id": "p_s5", "x": 0.718, "y": 0.730},
+      {"id": "p_s4", "x": 0.605, "y": 0.730},
+      {"id": "p_s3", "x": 0.496, "y": 0.730},
+      {"id": "p_s2", "x": 0.383, "y": 0.730},
+      {"id": "p_s1", "x": 0.273, "y": 0.730},
+      {"id": "p_sw", "x": 0.165, "y": 0.730}
+    ],
+    "segments": [
+      {"id": "s_n1", "from": "p_nw", "to": "p_n1", "label": "396", "value": 396, "unit": null, "uncertain": false},
+      {"id": "s_n2", "from": "p_n1", "to": "p_n2", "label": "397", "value": 397, "unit": null, "uncertain": false},
+      {"id": "s_n3", "from": "p_n2", "to": "p_n3", "label": "398", "value": 398, "unit": null, "uncertain": false},
+      {"id": "s_n4", "from": "p_n3", "to": "p_n4", "label": "399", "value": 399, "unit": null, "uncertain": false},
+      {"id": "s_n5", "from": "p_n4", "to": "p_n5", "label": "400", "value": 400, "unit": null, "uncertain": false},
+      {"id": "s_n6", "from": "p_n5", "to": "p_ne", "label": "401", "value": 401, "unit": null, "uncertain": false},
+      {"id": "s_e1", "from": "p_ne", "to": "p_e1", "label": "483", "value": 483, "unit": null, "uncertain": false},
+      {"id": "s_e2", "from": "p_e1", "to": "p_e2", "label": "482", "value": 482, "unit": null, "uncertain": false},
+      {"id": "s_e3", "from": "p_e2", "to": "p_e3", "label": "481", "value": 481, "unit": null, "uncertain": false},
+      {"id": "s_e4", "from": "p_e3", "to": "p_e4", "label": "480", "value": 480, "unit": null, "uncertain": false},
+      {"id": "s_e5", "from": "p_e4", "to": "p_e5", "label": "479", "value": 479, "unit": null, "uncertain": false},
+      {"id": "s_e6", "from": "p_e5", "to": "p_se", "label": "478", "value": 478, "unit": null, "uncertain": false},
+      {"id": "s_s6", "from": "p_se", "to": "p_s5", "label": "477", "value": 477, "unit": null, "uncertain": false},
+      {"id": "s_s5", "from": "p_s5", "to": "p_s4", "label": "476", "value": 476, "unit": null, "uncertain": false},
+      {"id": "s_s4", "from": "p_s4", "to": "p_s3", "label": "475", "value": 475, "unit": null, "uncertain": false},
+      {"id": "s_s3", "from": "p_s3", "to": "p_s2", "label": "474", "value": 474, "unit": null, "uncertain": false},
+      {"id": "s_s2", "from": "p_s2", "to": "p_s1", "label": "473", "value": 473, "unit": null, "uncertain": false},
+      {"id": "s_s1", "from": "p_s1", "to": "p_sw", "label": "472", "value": 472, "unit": null, "uncertain": false},
+      {"id": "s_w", "from": "p_sw", "to": "p_nw", "label": null, "value": null, "unit": null, "uncertain": false}
+    ],
+    "regions": [
+      {
+        "label": "Township 15 South. Range 23 East.",
+        "bounded_by": [
+          "s_n1", "s_n2", "s_n3", "s_n4", "s_n5", "s_n6",
+          "s_e1", "s_e2", "s_e3", "s_e4", "s_e5", "s_e6",
+          "s_s6", "s_s5", "s_s4", "s_s3", "s_s2", "s_s1",
+          "s_w"
+        ]
+      }
+    ],
+    "annotations": [
+      {"text": "27", "x": 0.943, "y": 0.38, "uncertain": false},
+      {"text": "Township 15 South. Range 23 East.", "x": 0.505, "y": 0.125, "uncertain": false},
+      {"text": "L. M. Prevost, 1843.", "x": 0.088, "y": 0.395, "uncertain": false},
+      {"text": "No variation given.", "x": 0.138, "y": 0.263, "uncertain": false}
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n                 Township 15 South. Range 23 East.\n\n    +---396---+---397---+---398---+---399---+---400---+---401---+\n    |                                                           | 483\n    |                                                           |\n    |                                                           + \n    |                                                           | 482\n    |                                                           |\n    |                                                           + \n    |                                                           | 481\n    |                                                           |\n    |                                                           + \n    |                                                           | 480\n    |                                                           |\n    |                                                           + \n    |                                                           | 479\n    |                                                           |\n    |                                                           + \n    |                                                           | 478\n    |                                                           |\n    +---472---+---473---+---474---+---475---+---476---+---477---+",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

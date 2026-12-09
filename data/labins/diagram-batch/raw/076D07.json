@@ -1,0 +1,95 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {"key": "page_number", "value": "7", "uncertain": false},
+      {"key": "township", "value": "35 South", "uncertain": false},
+      {"key": "range", "value": "18 East", "uncertain": false},
+      {"key": "surveyor", "value": "Sam Reid", "uncertain": false},
+      {"key": "year", "value": "1843", "uncertain": false},
+      {"key": "margin_notes", "value": "No var. given.", "uncertain": false}
+    ],
+    "points": [
+      {"id": "p_nw", "x": 0.151, "y": 0.158},
+      {"id": "p_n1", "x": 0.268, "y": 0.158},
+      {"id": "p_n2", "x": 0.388, "y": 0.158},
+      {"id": "p_n3", "x": 0.508, "y": 0.158},
+      {"id": "p_n4", "x": 0.628, "y": 0.158},
+      {"id": "p_n5", "x": 0.748, "y": 0.158},
+      {"id": "p_ne", "x": 0.869, "y": 0.158},
+      {"id": "p_se", "x": 0.861, "y": 0.736},
+      {"id": "p_sw", "x": 0.151, "y": 0.736},
+      {"id": "p_w1", "x": 0.151, "y": 0.640},
+      {"id": "p_w2", "x": 0.151, "y": 0.544},
+      {"id": "p_w3", "x": 0.151, "y": 0.448},
+      {"id": "p_w4", "x": 0.151, "y": 0.352},
+      {"id": "p_w5", "x": 0.151, "y": 0.256}
+    ],
+    "segments": [
+      {"id": "s_n6", "from": "p_nw", "to": "p_n1", "label": "281", "value": 281, "unit": null, "uncertain": false},
+      {"id": "s_n5", "from": "p_n1", "to": "p_n2", "label": "280", "value": 280, "unit": null, "uncertain": false},
+      {"id": "s_n4", "from": "p_n2", "to": "p_n3", "label": "279", "value": 279, "unit": null, "uncertain": false},
+      {"id": "s_n3", "from": "p_n3", "to": "p_n4", "label": "278", "value": 278, "unit": null, "uncertain": false},
+      {"id": "s_n2", "from": "p_n4", "to": "p_n5", "label": "277", "value": 277, "unit": null, "uncertain": false},
+      {"id": "s_n1", "from": "p_n5", "to": "p_ne", "label": "276", "value": 276, "unit": null, "uncertain": false},
+      {"id": "s_e", "from": "p_ne", "to": "p_se", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_s", "from": "p_se", "to": "p_sw", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_w31", "from": "p_sw", "to": "p_w1", "label": "270", "value": 270, "unit": null, "uncertain": false},
+      {"id": "s_w30", "from": "p_w1", "to": "p_w2", "label": "271", "value": 271, "unit": null, "uncertain": false},
+      {"id": "s_w19", "from": "p_w2", "to": "p_w3", "label": "272", "value": 272, "unit": null, "uncertain": false},
+      {"id": "s_w18", "from": "p_w3", "to": "p_w4", "label": "273", "value": 273, "unit": null, "uncertain": false},
+      {"id": "s_w7", "from": "p_w4", "to": "p_w5", "label": "274", "value": 274, "unit": null, "uncertain": false},
+      {"id": "s_w6", "from": "p_w5", "to": "p_nw", "label": "274", "value": 274, "unit": null, "uncertain": true}
+    ],
+    "regions": [
+      {
+        "label": "Township 35 South. Range 18 East.",
+        "bounded_by": ["s_n6", "s_n5", "s_n4", "s_n3", "s_n2", "s_n1", "s_e", "s_s", "s_w31", "s_w30", "s_w19", "s_w18", "s_w7", "s_w6"]
+      }
+    ],
+    "annotations": [
+      {"text": "5", "x": 0.126, "y": 0.187, "uncertain": false},
+      {"text": "175", "x": 0.655, "y": 0.627, "uncertain": true}
+    ],
+    "uncertain": ["s_w6"]
+  },
+  "diagram": "scale: ?\n+---281---+---280---+---279---+---278---+---277---+---276---+\n|                                                           |\n5                                                           |\n274                                                         |\n|                                                           |\n274                                                         |\n|                                                           |\n273                                                         |\n|                                                           |\n272                                                         |\n|                                                           |\n271                                                         |\n|                                                           |\n270                                                         |\n|                                                           |\n+-----------------------------------------------------------+",
+  "links": {
+    "1": ["276"],
+    "2": ["277"],
+    "3": ["278"],
+    "4": ["279"],
+    "5": ["280"],
+    "6": ["281", "274"],
+    "7": ["274"],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": ["273"],
+    "19": ["272"],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": ["271"],
+    "31": ["270"],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {"key": "page_number", "value": "17", "uncertain": false},
+      {"key": "surveyor", "value": "Henry Washington", "uncertain": false},
+      {"key": "year", "value": "1843", "uncertain": false},
+      {"key": "variation", "value": "4° 30' E.", "uncertain": false}
+    ],
+    "points": [
+      {"id": "p1", "x": 0.104, "y": 0.134},
+      {"id": "p2", "x": 0.355, "y": 0.138},
+      {"id": "p3", "x": 0.352, "y": 0.508},
+      {"id": "p4", "x": 0.105, "y": 0.505},
+      {"id": "p5", "x": 0.101, "y": 0.589},
+      {"id": "p6", "x": 0.351, "y": 0.589},
+      {"id": "p7", "x": 0.350, "y": 0.957},
+      {"id": "p8", "x": 0.102, "y": 0.957},
+      {"id": "p9", "x": 0.539, "y": 0.128},
+      {"id": "p10", "x": 0.791, "y": 0.134},
+      {"id": "p11", "x": 0.789, "y": 0.499},
+      {"id": "p12", "x": 0.540, "y": 0.498},
+      {"id": "p13", "x": 0.537, "y": 0.581},
+      {"id": "p14", "x": 0.787, "y": 0.580},
+      {"id": "p15", "x": 0.788, "y": 0.949},
+      {"id": "p16", "x": 0.539, "y": 0.951}
+    ],
+    "segments": [
+      {"id": "s1", "from": "p1", "to": "p2", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s2", "from": "p2", "to": "p3", "label": "475-474-473-472-471-470-", "value": null, "unit": null, "uncertain": false},
+      {"id": "s3", "from": "p3", "to": "p4", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s4", "from": "p4", "to": "p1", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s5", "from": "p5", "to": "p6", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s6", "from": "p6", "to": "p7", "label": "469-468-467-466-465-464-", "value": null, "unit": null, "uncertain": false},
+      {"id": "s7", "from": "p7", "to": "p8", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s8", "from": "p8", "to": "p5", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s9", "from": "p9", "to": "p10", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s10", "from": "p10", "to": "p11", "label": "487-486-485-484-483-482-", "value": null, "unit": null, "uncertain": false},
+      {"id": "s11", "from": "p11", "to": "p12", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s12", "from": "p12", "to": "p9", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s13", "from": "p13", "to": "p14", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s14", "from": "p14", "to": "p15", "label": "481-480-479-478-477-476-", "value": null, "unit": null, "uncertain": false},
+      {"id": "s15", "from": "p15", "to": "p16", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s16", "from": "p16", "to": "p13", "label": null, "value": null, "unit": null, "uncertain": false}
+    ],
+    "regions": [
+      {"label": "T. 22 S., R. 19 E.", "bounded_by": ["s1", "s2", "s3", "s4"]},
+      {"label": "T. 22 S., R. 20 E.", "bounded_by": ["s5", "s6", "s7", "s8"]},
+      {"label": "T. 22 S., R. 17 E.", "bounded_by": ["s9", "s10", "s11", "s12"]},
+      {"label": "T. 22 S., R. 18 E.", "bounded_by": ["s13", "s14", "s15", "s16"]}
+    ],
+    "annotations": [
+      {"text": "T. 22 S., R. 19 E.", "x": 0.076, "y": 0.354, "uncertain": false},
+      {"text": "22-19", "x": 0.187, "y": 0.334, "uncertain": false},
+      {"text": "T. 22 S., R. 20 E.", "x": 0.072, "y": 0.773, "uncertain": false},
+      {"text": "22-20", "x": 0.158, "y": 0.771, "uncertain": false},
+      {"text": "Henry Washington, 1843.", "x": 0.418, "y": 0.505, "uncertain": false},
+      {"text": "Var. 4° 30' E.", "x": 0.449, "y": 0.490, "uncertain": false},
+      {"text": "T. 22 S., R. 17 E.", "x": 0.501, "y": 0.347, "uncertain": false},
+      {"text": "T. 22 S., R. 18 E.", "x": 0.504, "y": 0.774, "uncertain": false},
+      {"text": "17", "x": 0.864, "y": 0.098, "uncertain": false}
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n+-----------------------+              +-----------------------+\n|                       |              |                       |\n|                       |              |                       |\n|         22-20         |              |         22-19         |\n|           X           |              |           X           |\n|                       |              |                       |\n|                       |              |                       |\n+-----------------------+              +-----------------------+\n469-468-467-466-465-464-               475-474-473-472-471-470-\nT. 22 S., R. 20 E.                     T. 22 S., R. 19 E.\n\n               Henry Washington, 1843.\n                    Var. 4° 30' E.\n\n+-----------------------+              +-----------------------+\n|                       |              |                       |\n|                       |              |                       |\n|                       |              |           X           |\n|           X           |              |                       |\n|                       |              |                       |\n|                       |              |                       |\n+-----------------------+              +-----------------------+\n481-480-479-478-477-476-               487-486-485-484-483-482-\nT. 22 S., R. 18 E.                     T. 22 S., R. 17 E.",
+  "links": {
+    "1": [], "2": [], "3": [], "4": [], "5": [], "6": [],
+    "7": [], "8": [], "9": [], "10": [], "11": [], "12": [],
+    "13": [], "14": [], "15": [], "16": [], "17": [], "18": [],
+    "19": [], "20": [], "21": [], "22": [], "23": [], "24": [],
+    "25": [], "26": [], "27": [], "28": [], "29": [], "30": [],
+    "31": [], "32": [], "33": [], "34": [], "35": [], "36": []
+  }
+}

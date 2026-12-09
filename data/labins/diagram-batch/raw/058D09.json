@@ -1,0 +1,93 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {"key": "township", "value": "9 & 10 South, 12 & 13 South", "uncertain": false},
+      {"key": "range", "value": "27 & 28 East, 28 East", "uncertain": false},
+      {"key": "surveyor", "value": "A. M. Randolph", "uncertain": false},
+      {"key": "year", "value": "1849", "uncertain": false},
+      {"key": "page_number", "value": "9", "uncertain": false},
+      {"key": "margin_notes", "value": "No variation given.", "uncertain": false}
+    ],
+    "points": [
+      {"id": "p1", "x": 0.22, "y": 0.13},
+      {"id": "p2", "x": 0.71, "y": 0.13},
+      {"id": "p3", "x": 0.71, "y": 0.48},
+      {"id": "p4", "x": 0.22, "y": 0.48},
+      {"id": "p5", "x": 0.14, "y": 0.38},
+      {"id": "p6", "x": 0.14, "y": 0.48},
+      {"id": "p7", "x": 0.22, "y": 0.56},
+      {"id": "p8", "x": 0.71, "y": 0.56},
+      {"id": "p9", "x": 0.22, "y": 0.56},
+      {"id": "p10", "x": 0.71, "y": 0.86}
+    ],
+    "segments": [
+      {"id": "s1", "from": "p1", "to": "p2", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s2", "from": "p2", "to": "p3", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s3", "from": "p3", "to": "p4", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s4", "from": "p4", "to": "p1", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s5", "from": "p5", "to": "p6", "label": "45", "value": 45, "unit": "chains", "uncertain": false}
+    ],
+    "regions": [
+      {"label": "Township 9 & 10 South Range 27 & 28 East", "bounded_by": ["s1", "s2", "s3", "s4"]},
+      {"label": "Hannah Smith 37", "bounded_by": []},
+      {"label": "G.I.T. Clarke 38", "bounded_by": []},
+      {"label": "G.I.T. Clarke 39", "bounded_by": []},
+      {"label": "F. P. Sanchez", "bounded_by": []},
+      {"label": "H. Kingsley", "bounded_by": []},
+      {"label": "Dunn's Lake", "bounded_by": []}
+    ],
+    "annotations": [
+      {"text": "A. M. Randolph, 1849-(8).", "x": 0.08, "y": 0.25, "uncertain": false},
+      {"text": "No variation given.", "x": 0.11, "y": 0.22, "uncertain": false},
+      {"text": "Township 9 & 10 South Range 27 & 28 East", "x": 0.45, "y": 0.08, "uncertain": false},
+      {"text": "Townships 12 & 13 South Range 28 East", "x": 0.45, "y": 0.51, "uncertain": false},
+      {"text": "Hannah Smith 37", "x": 0.46, "y": 0.35, "uncertain": false},
+      {"text": "G.I.T. Clarke 38", "x": 0.51, "y": 0.41, "uncertain": false},
+      {"text": "G.I.T. Clarke 39", "x": 0.25, "y": 0.42, "uncertain": false},
+      {"text": "Dunn's Lake", "x": 0.40, "y": 0.67, "uncertain": false},
+      {"text": "F. P. Sanchez", "x": 0.54, "y": 0.65, "uncertain": false},
+      {"text": "H. Kingsley", "x": 0.53, "y": 0.67, "uncertain": false}
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n+---+---+---+---+---+---+\n| 6 | 5 | 4 | 3 | 2 | 1 |\n+---+---+---+---+---+---+\n| 7 | 8 | 9 | 10| 11| 12|\n+---+---+---+---+---+---+\n| 18| 17| 16| 15| 14| 13|\n+---+---+-33+-33+---+---+\n| 19| 20| 21|33 22|34 23| 24|\n+---+---+-29+---+---+---+\n| 30| 29| 28|H.S| 27| 26| 25|\n+---+---+-31+---+---+---+\n| 36| 31| 32| 33|34 34| 35| 36|\n+---+---+---+---+---+---+\n| 1 | 6 | 5 | 4 | 3 | 2 | 1 |\n+---+---+---+---+---+---+\n\nTownships 12 & 13 S, R 28 E\n+---+       +---+---+---+\n| 19| ~~~   | 22| 23| 24|\n+---+  ~~~~ +---+---+---+\n| 30| Dunn's|   | 26| 25|\n+---+  Lake |Sanchez+---+\n| 31| 32 ~~~| Kingsley  | 36|\n+---+---+   +---+---+---+\n| 6 | 5 |~~~~~  |   |   |\n+---+---+---+---+---+---+\n| 7 | 8 | 9 | 10| 11| 12|\n+---+---+---+---+---+---+\n| 18| 17| 16| 15| 14| 13|\n+---+---+---+---+---+---+",
+  "links": {
+    "1": ["41", "44"],
+    "2": ["39"],
+    "3": ["37", "39", "40"],
+    "4": ["40", "42", "43"],
+    "5": ["42", "43"],
+    "6": ["41", "42", "43", "44"],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": ["33"],
+    "16": ["33"],
+    "17": [],
+    "18": [],
+    "19": ["52"],
+    "20": [],
+    "21": ["29", "31", "33", "34"],
+    "22": ["15", "33", "34", "51", "52"],
+    "23": ["15", "34", "49", "50", "51"],
+    "24": ["49"],
+    "25": ["49", "50"],
+    "26": ["34", "47", "49", "50"],
+    "27": ["34", "35", "38"],
+    "28": ["29", "31", "34"],
+    "29": [],
+    "30": ["30"],
+    "31": ["41", "42", "45", "46"],
+    "32": ["42", "46"],
+    "33": ["31", "34", "42", "46"],
+    "34": ["34", "35", "37", "38", "39", "42"],
+    "35": ["34", "39"],
+    "36": ["44", "45", "49"]
+  }
+}

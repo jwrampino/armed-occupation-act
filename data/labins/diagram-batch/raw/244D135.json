@@ -1,0 +1,129 @@
+{
+  "data": {
+    "doc_type": "survey_plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "135",
+        "uncertain": false
+      },
+      {
+        "key": "form_number",
+        "value": "(4-674.)",
+        "uncertain": false
+      },
+      {
+        "key": "township",
+        "value": "N 5.",
+        "uncertain": true
+      },
+      {
+        "key": "range",
+        "value": "20 E.",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "J. C. Fries",
+        "uncertain": false
+      },
+      {
+        "key": "year",
+        "value": "1885",
+        "uncertain": false
+      },
+      {
+        "key": "variation",
+        "value": "2° 58' E",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {"id": "nw_corner", "x": 0.155, "y": 0.153},
+      {"id": "ne_corner", "x": 0.908, "y": 0.160},
+      {"id": "se_corner", "x": 0.880, "y": 0.612},
+      {"id": "sw_corner", "x": 0.148, "y": 0.608}
+    ],
+    "segments": [
+      {"id": "n_bdy", "from": "nw_corner", "to": "ne_corner", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "e_bdy", "from": "ne_corner", "to": "se_corner", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_bdy", "from": "sw_corner", "to": "se_corner", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "w_bdy", "from": "nw_corner", "to": "sw_corner", "label": null, "value": null, "unit": null, "uncertain": false}
+    ],
+    "regions": [
+      {"label": "Pritchard's I.", "bounded_by": []},
+      {"label": "Wilson's I.", "bounded_by": []}
+    ],
+    "annotations": [
+      {"text": "135", "x": 0.111, "y": 0.053, "uncertain": false},
+      {"text": "Township N 5., R. 20 E.", "x": 0.418, "y": 0.082, "uncertain": true},
+      {"text": "149", "x": 0.390, "y": 0.260, "uncertain": false},
+      {"text": "148", "x": 0.468, "y": 0.258, "uncertain": false},
+      {"text": "Pritchard's I.", "x": 0.505, "y": 0.285, "uncertain": true},
+      {"text": "147", "x": 0.472, "y": 0.291, "uncertain": false},
+      {"text": "146", "x": 0.473, "y": 0.301, "uncertain": false},
+      {"text": "144", "x": 0.387, "y": 0.330, "uncertain": false},
+      {"text": "152", "x": 0.443, "y": 0.328, "uncertain": false},
+      {"text": "Wilson's I.", "x": 0.573, "y": 0.322, "uncertain": false},
+      {"text": "153", "x": 0.528, "y": 0.338, "uncertain": false},
+      {"text": "6-389", "x": 0.444, "y": 0.619, "uncertain": false},
+      {"text": "J. C. Fries, 1885.", "x": 0.528, "y": 0.672, "uncertain": false},
+      {"text": "Var., 2° 58' E", "x": 0.540, "y": 0.716, "uncertain": false},
+      {"text": "14492 b--10 m", "x": 0.174, "y": 0.865, "uncertain": false}
+    ],
+    "uncertain": [
+      "township",
+      "Pritchard's I."
+    ]
+  },
+  "diagram": "scale: ?\n+-----+-----+-----+-----+-----+-----+\n|  6  |  5  |  4  |  3  |  2  |  1  |\n|     |     |     |     |     |     |\n+--+--+--+--+--+--+--+--+--+--+--+--+\n|  7  |  8 149  148  9 | 10  | 11  | 12  |\n|     |   (\\  147/ )   |     |     |     |\n|     |    ( Pritchard's I. ) |     |\n+--+--+--+-146--+--+--+--+--+--+--+--+\n| 18  | 17 144| 16152(Wilson's I.)  14 | 13  |\n|     |       |      \\_153/   | 15  |     |\n+--+--+--+--+--+--+--+--+--+--+--+--+\n| 19  | 20  | 21  | 22  | 23  | 24  |\n|     |     |     |     |     |     |\n+--+--+--+--+--+--+--+--+--+--+--+--+\n| 30  | 29  | 28  | 27  | 26  | 25  |\n|     |     |     |     |     |     |\n+--+--+--+--+--+--+--+--+--+--+--+--+\n| 31  | 32  | 33  | 34  | 35  | 36  |\n|     |     |     |     |     |     |\n+-----+-----+-----+-----+-----+-----+",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [
+      "149"
+    ],
+    "9": [
+      "148",
+      "147",
+      "146"
+    ],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [
+      "152",
+      "153"
+    ],
+    "17": [
+      "144"
+    ],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

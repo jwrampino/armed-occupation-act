@@ -1,0 +1,147 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "34",
+        "uncertain": false
+      },
+      {
+        "key": "township",
+        "value": "33 South",
+        "uncertain": false
+      },
+      {
+        "key": "range",
+        "value": "17 East",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "Saml. Reid",
+        "uncertain": false
+      },
+      {
+        "key": "year",
+        "value": "1843",
+        "uncertain": false
+      },
+      {
+        "key": "variation",
+        "value": "4° 30' E.",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {
+        "id": "p1",
+        "x": 0.735,
+        "y": 0.228
+      },
+      {
+        "id": "p2",
+        "x": 0.836,
+        "y": 0.228
+      },
+      {
+        "id": "p3",
+        "x": 0.836,
+        "y": 0.322
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "from": "p1",
+        "to": "p2",
+        "label": "-291-",
+        "value": 291,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s2",
+        "from": "p2",
+        "to": "p3",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      }
+    ],
+    "regions": [],
+    "annotations": [
+      {
+        "text": "Township 33 South Range 17 East",
+        "x": 0.468,
+        "y": 0.161,
+        "uncertain": false
+      },
+      {
+        "text": "Saml. Reid, 1843.",
+        "x": 0.076,
+        "y": 0.505,
+        "uncertain": false
+      },
+      {
+        "text": "Var. 4° 30' E.",
+        "x": 0.113,
+        "y": 0.442,
+        "uncertain": false
+      },
+      {
+        "text": "Espiritu Santo Bay",
+        "x": 0.445,
+        "y": 0.542,
+        "uncertain": false
+      },
+      {
+        "text": "34",
+        "x": 0.887,
+        "y": 0.029,
+        "uncertain": false
+      }
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n\n                                                                34\n\n       Township 33 South Range 17 East\n\n                                                  ~~\n                                                 ~  +---291----+   \n                                                ~              |   \n                                                 ~             |   \n                                                  ~            |   \n                                                   ~           |   \n                                                    ~~~        |   \n                                                       ~~~~~---+   \n                                                            ~~~\n\n\n\n                                         Bay\n\n\n                        Santo\n\n\n         Espiritu\n",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

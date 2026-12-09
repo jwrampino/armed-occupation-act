@@ -1,0 +1,84 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {"key": "page_number", "value": "3", "uncertain": false},
+      {"key": "township", "value": "12 South", "uncertain": false},
+      {"key": "range", "value": "19 East", "uncertain": false},
+      {"key": "surveyor", "value": "C. C. Tracy", "uncertain": false},
+      {"key": "year", "value": "1848", "uncertain": false},
+      {"key": "notes", "value": "No var. given.", "uncertain": false}
+    ],
+    "points": [
+      {"id": "p_nw", "x": 0.257, "y": 0.294},
+      {"id": "p_n", "x": 0.413, "y": 0.339},
+      {"id": "p_ne1", "x": 0.415, "y": 0.354},
+      {"id": "p_ne2", "x": 0.470, "y": 0.380},
+      {"id": "p_se", "x": 0.395, "y": 0.443},
+      {"id": "p_s", "x": 0.366, "y": 0.424},
+      {"id": "p_w2", "x": 0.248, "y": 0.388},
+      {"id": "p_w1", "x": 0.207, "y": 0.388}
+    ],
+    "segments": [
+      {"id": "s_top", "from": "p_nw", "to": "p_n", "label": "4", "value": 4.0, "unit": null, "uncertain": false},
+      {"id": "s_ne1", "from": "p_n", "to": "p_ne1", "label": "3", "value": 3.0, "unit": null, "uncertain": false},
+      {"id": "s_ne2", "from": "p_ne1", "to": "p_ne2", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_se", "from": "p_ne2", "to": "p_se", "label": "1", "value": 1.0, "unit": null, "uncertain": false},
+      {"id": "s_s", "from": "p_se", "to": "p_s", "label": "2", "value": 2.0, "unit": null, "uncertain": false},
+      {"id": "s_sw", "from": "p_s", "to": "p_w2", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_w_bot", "from": "p_w2", "to": "p_w1", "label": "6", "value": 6.0, "unit": null, "uncertain": false},
+      {"id": "s_w_side", "from": "p_w1", "to": "p_nw", "label": "5", "value": 5.0, "unit": null, "uncertain": false}
+    ],
+    "regions": [
+      {
+        "label": "Domingo Acosta 1000, a",
+        "bounded_by": ["s_top", "s_ne1", "s_ne2", "s_se", "s_s", "s_sw", "s_w_bot", "s_w_side"]
+      }
+    ],
+    "annotations": [
+      {"text": "Township 12 South, Range 19 East", "x": 0.435, "y": 0.155, "uncertain": false},
+      {"text": "C. C. Tracy, 1848.", "x": 0.385, "y": 0.835, "uncertain": false},
+      {"text": "No var., given.", "x": 0.565, "y": 0.895, "uncertain": false}
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n+---------+---------+---------+---------+---------+---------+\n|    6    |    5    |    4    |    3    |    2    |    1    |\n|         |    +----4----+    |         |         |         |\n|         |   /           3   |         |         |         |\n|         |  5  Domingo    \\  |         |         |         |\n+---------+--+   Acosta     +-+---------+---------+---------+\n|    7    |  |   1000, a     \\|   10    |   11    |   12    |\n|         |  8-6-+            +         |         |         |\n|         |    | |  9  2     /|         |         |         |\n|         |    | +------+-1-+ |         |         |         |\n+---------+----+--------+-+-|-+---------+---------+---------+\n|   18    |   17   |   16   | |   15    |   14    |   13    |\n|         |        |        + |         |         |         |\n|         |        |          |         |         |         |\n|         |        |          |         |         |         |\n+---------+--------+----------+---------+---------+---------+\n|   19    |   20   |    21    |   22    |   23    |   24    |\n|         |        |          |         |         |         |\n|         |        |          |         |         |         |\n|         |        |          |         |         |         |\n+---------+--------+----------+---------+---------+---------+\n|   30    |   29   |    28    |   27    |   26    |   25    |\n|         |        |          |         |         |         |\n|         |        |          |         |         |         |\n|         |        |          |         |         |         |\n+---------+--------+----------+---------+---------+---------+\n|   31    |   32   |    33    |   34    |   35    |   36    |\n|         |        |          |         |         |         |\n|         |        |          |         |         |         |\n|         |        |          |         |         |         |\n+---------+--------+----------+---------+---------+---------+",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

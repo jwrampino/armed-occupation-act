@@ -1,0 +1,82 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {"key": "page_number", "value": "19", "uncertain": false},
+      {"key": "township_1", "value": "Township 10 South", "uncertain": false},
+      {"key": "range_1", "value": "Range 22 East", "uncertain": false},
+      {"key": "township_2", "value": "Township 11 South", "uncertain": false},
+      {"key": "range_2", "value": "Range 22 East", "uncertain": false},
+      {"key": "surveyor", "value": "Henry Washington", "uncertain": false},
+      {"key": "year", "value": "1835", "uncertain": false},
+      {"key": "variation", "value": "5° 50' E", "uncertain": false},
+      {"key": "margin_note", "value": "No variation given.", "uncertain": false}
+    ],
+    "points": [
+      {"id": "t10_nw", "x": 0.245, "y": 0.118},
+      {"id": "t10_ne", "x": 0.748, "y": 0.118},
+      {"id": "t10_sw", "x": 0.245, "y": 0.457},
+      {"id": "t10_se", "x": 0.748, "y": 0.457},
+      {"id": "t11_nw", "x": 0.252, "y": 0.536},
+      {"id": "t11_ne", "x": 0.750, "y": 0.536},
+      {"id": "t11_sw", "x": 0.252, "y": 0.876},
+      {"id": "t11_se", "x": 0.750, "y": 0.876}
+    ],
+    "segments": [
+      {"id": "t10_w_bnd", "from": "t10_nw", "to": "t10_sw", "label": "East Boundary of the Arredondo Grant", "value": null, "unit": null, "uncertain": false},
+      {"id": "t11_w_bnd", "from": "t11_nw", "to": "t11_sw", "label": "East Boundary of the Arredondo Grant", "value": null, "unit": null, "uncertain": false}
+    ],
+    "regions": [
+      {"label": "Lockloosa Lake", "bounded_by": []}
+    ],
+    "annotations": [
+      {"text": "Township 10 South. Range 22 East", "x": 0.485, "y": 0.076, "uncertain": false},
+      {"text": "Henry Washington, 1835.", "x": 0.082, "y": 0.285, "uncertain": false},
+      {"text": "No variation given. 5° 50' E", "x": 0.125, "y": 0.242, "uncertain": false},
+      {"text": "Township 11 South. Range 22 East.", "x": 0.485, "y": 0.495, "uncertain": false},
+      {"text": "Henry Washington, 1835", "x": 0.072, "y": 0.725, "uncertain": false},
+      {"text": "No variation given. 5° 50' E", "x": 0.110, "y": 0.675, "uncertain": false},
+      {"text": "Lockloosa Lake", "x": 0.365, "y": 0.742, "uncertain": false}
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\nTownship 10 South. Range 22 East\n+---+---+---+---+---+---+\n| 6 | 5 | 4 | 3 | 2 | 1 |\n+---+---+---+---+---+---+\n| 7 | 8 | 9 | 10| 11| 12|\n+---+---+---+---+---+---+\n| 18| 17| 16| 15| 14| 13|\n+---+---+---+---+---+---+\n| 19| 20| 21| 22| 23| 24|\n+---+---+---+---+---+---+\n| 30| 29| 28| 27| 26| 25|\n+---+---+---+---+---+---+\n| 31| 32| 33| 34| 35| 36|\n+---+---+---+---+---+---+\n\nTownship 11 South. Range 22 East.\n+---+---+---+---+---+---+\n| 6 | 5 | 4 | 3 | 2 | 1 |\n+---+---+---+---+---+---+\n|   | 8 | 9 | 10| 11| 12|\n|   +---+---+---+---+---+\n|    Lock-  | 15| 14| 13|\n|    loosa  +---+---+---+\n|    Lake   | 22| 23| 24|\n|           +---+---+---+\n|           | 27| 26| 25|\n+---+---+---+---+---+---+\n| 31| 32| 33| 34| 35| 36|\n+---+---+---+---+---+---+",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

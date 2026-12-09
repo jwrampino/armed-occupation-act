@@ -52,8 +52,6 @@ armed-occupation-act/
 │   └── plss/                                        # BLM and FGDL PLSS layers
 ├── ocr-congress.ipynb                              # OCR pipeline for 1848 Abstract
 ├── ocr-labins-index.ipynb                          # OCR pipeline for LABINS index
-├── htr-letters.ipynb                               # HTR pipeline (forthcoming)
-├── htr-permits.ipynb                               # HTR pipeline (forthcoming)
 ├── cv-labins-diagram.ipynb                         # LABINS CV pipeline pilot
 ├── cv-labins-fieldnote.ipynb                       # CV pipeline for LABINS fieldnotes
 ├── scraper-labins.ipynb                            # Scraper for LABINS indexes and diagrams

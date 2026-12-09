@@ -1,0 +1,92 @@
+{
+  "data": {
+    "doc_type": "survey_plat",
+    "header": [
+      {"key": "page_number", "value": "11", "uncertain": false},
+      {"key": "township", "value": "19 & 20 S.", "uncertain": false},
+      {"key": "range", "value": "30 & 31 East.", "uncertain": false},
+      {"key": "surveyor", "value": "A. M. Randolph", "uncertain": false},
+      {"key": "year", "value": "1850", "uncertain": false},
+      {"key": "variation", "value": "4° 30' E.", "uncertain": false}
+    ],
+    "points": [
+      {"id": "p_nw_corner", "x": 0.188, "y": 0.147},
+      {"id": "p_lake_bend1", "x": 0.435, "y": 0.235},
+      {"id": "p_lake_bend2", "x": 0.536, "y": 0.297},
+      {"id": "p_lake_bend3", "x": 0.831, "y": 0.313},
+      {"id": "p_lake_ne", "x": 0.831, "y": 0.270},
+      {"id": "p_grant_se", "x": 0.567, "y": 0.697},
+      {"id": "p_grant_sw", "x": 0.052, "y": 0.528},
+      {"id": "p_bnd_w", "x": 0.052, "y": 0.370}
+    ],
+    "segments": [
+      {"id": "s_397_398", "from": "p_bnd_w", "to": "p_nw_corner", "label": "397", "value": 397, "unit": null, "uncertain": false},
+      {"id": "s_lake_shore", "from": "p_nw_corner", "to": "p_lake_ne", "label": null, "value": null, "unit": null, "uncertain": false},
+      {"id": "s_east_line", "from": "p_lake_bend3", "to": "p_grant_se", "label": "403", "value": 403, "unit": null, "uncertain": false},
+      {"id": "s_south_line", "from": "p_grant_se", "to": "p_grant_sw", "label": "401", "value": 401, "unit": null, "uncertain": false}
+    ],
+    "regions": [
+      {
+        "label": "Philip R. Young,\nconfirmed\nto Moses E. Levy.",
+        "bounded_by": ["s_397_398", "s_lake_shore", "s_east_line", "s_south_line"]
+      }
+    ],
+    "annotations": [
+      {"text": "Lake Monroe", "x": 0.627, "y": 0.213, "uncertain": false},
+      {"text": "Philip R. Young,\nconfirmed\nto Moses E. Levy.", "x": 0.366, "y": 0.437, "uncertain": false},
+      {"text": "Townships 19 & 20 S. Ranges 30 & 31 East.", "x": 0.449, "y": 0.129, "uncertain": false},
+      {"text": "Range 30 East", "x": 0.297, "y": 0.817, "uncertain": false},
+      {"text": "R. 31 E.", "x": 0.763, "y": 0.815, "uncertain": false},
+      {"text": "A. M. Randolph, 1850.", "x": 0.472, "y": 0.865, "uncertain": false},
+      {"text": "Var., 4° 30' E.", "x": 0.534, "y": 0.916, "uncertain": false},
+      {"text": "398", "x": 0.101, "y": 0.334, "uncertain": false},
+      {"text": "397", "x": 0.129, "y": 0.252, "uncertain": false},
+      {"text": "405", "x": 0.207, "y": 0.187, "uncertain": false},
+      {"text": "405", "x": 0.457, "y": 0.279, "uncertain": false},
+      {"text": "405", "x": 0.722, "y": 0.334, "uncertain": false},
+      {"text": "404", "x": 0.814, "y": 0.339, "uncertain": false},
+      {"text": "402", "x": 0.601, "y": 0.635, "uncertain": false},
+      {"text": "400", "x": 0.104, "y": 0.548, "uncertain": false}
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n                         Lake Monroe\n            +~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~+\n           / 405             405                         405   \\\n    397   /                                                 404 \\\n         /                                                       + 30\n        /                                                       /|\n       /                                                       / |\n   398/       Philip R. Young,                                /  | 31\n     /           confirmed                                   /   |\n    /          to Moses E. Levy.                            /    |\n   +                                                       /   4 |---+\n   |                                                 403  +------+ 6 |\n   +-----+                                               /|      |   |\n 5  \\ 400 \\                                             / |  12  | 7 |\n  +---\\----+-----------------------+                   /  |      |   |\n  |    \\    \\ 401                  |             402  /   +------+---+\n  | 8   \\ 9  \\                     |                 /    |      |   |\n  |      \\    \\ 10                 | 11             +     |  13  | 18|\n  +-------+----+-------------------+---------------+      |      |   |\n  |       |    |                   |               |      +------+---+\n  |  17   | 16 |        15         |      14       |         R. 31 E.\n  +-------+----+-------------------+---------------+\n              Range 30 East\n                       A. M. Randolph, 1850.\n                       Var., 4° 30' E.",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

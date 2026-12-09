@@ -1,0 +1,215 @@
+{
+  "data": {
+    "doc_type": "plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "11",
+        "uncertain": false
+      },
+      {
+        "key": "township",
+        "value": "Township 20 South",
+        "uncertain": false
+      },
+      {
+        "key": "range",
+        "value": "Range 22 East",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "B. F. Whitner",
+        "uncertain": false
+      },
+      {
+        "key": "year",
+        "value": "1844",
+        "uncertain": false
+      },
+      {
+        "key": "variation",
+        "value": "4°-30' E.",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {
+        "id": "nw_corner",
+        "x": 0.052,
+        "y": 0.187
+      },
+      {
+        "id": "p_lake_w",
+        "x": 0.385,
+        "y": 0.187
+      },
+      {
+        "id": "p_lake_e",
+        "x": 0.51,
+        "y": 0.187
+      },
+      {
+        "id": "ne_corner",
+        "x": 0.92,
+        "y": 0.187
+      },
+      {
+        "id": "se_corner",
+        "x": 0.902,
+        "y": 0.771
+      },
+      {
+        "id": "sw_corner",
+        "x": 0.052,
+        "y": 0.771
+      }
+    ],
+    "segments": [
+      {
+        "id": "n_bdy_1",
+        "from": "nw_corner",
+        "to": "p_lake_w",
+        "label": "76-77-78",
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "n_bdy_2",
+        "from": "p_lake_e",
+        "to": "ne_corner",
+        "label": "75-74-73",
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "e_bdy",
+        "from": "ne_corner",
+        "to": "se_corner",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_bdy",
+        "from": "sw_corner",
+        "to": "se_corner",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "w_bdy",
+        "from": "nw_corner",
+        "to": "sw_corner",
+        "label": "72-71-70-69-68-67",
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      }
+    ],
+    "regions": [
+      {
+        "label": "Panasoffka Lake",
+        "bounded_by": []
+      }
+    ],
+    "annotations": [
+      {
+        "text": "Panasoffka Lake",
+        "x": 0.445,
+        "y": 0.225,
+        "uncertain": false
+      },
+      {
+        "text": "70",
+        "x": 0.106,
+        "y": 0.521,
+        "uncertain": false
+      },
+      {
+        "text": "67",
+        "x": 0.095,
+        "y": 0.718,
+        "uncertain": false
+      },
+      {
+        "text": "71",
+        "x": 0.765,
+        "y": 0.705,
+        "uncertain": true
+      }
+    ],
+    "uncertain": [
+      "annotation_71"
+    ]
+  },
+  "diagram": "scale: ?\n\n+---76---+---77---+---78---+       +---75---+---74---+---73---+\n|                           (Panasoffka)                       :\n72                           \\  Lake   /                       :\n|                             +-------+                        :\n71                                                             :\n|                                                              :\n70                                                             :\n|                                                              :\n69  70                                                         :\n|                                                              :\n68                                                             :\n|                                                              :\n67  67                                                         :\n|                                                              :\n+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -+",
+  "links": {
+    "1": [
+      "73"
+    ],
+    "2": [
+      "74"
+    ],
+    "3": [
+      "75"
+    ],
+    "4": [
+      "78"
+    ],
+    "5": [
+      "77"
+    ],
+    "6": [
+      "76",
+      "72"
+    ],
+    "7": [
+      "71"
+    ],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [
+      "70"
+    ],
+    "19": [
+      "69",
+      "70"
+    ],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [
+      "68"
+    ],
+    "31": [
+      "67",
+      "67"
+    ],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

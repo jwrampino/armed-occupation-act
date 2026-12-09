@@ -1,0 +1,169 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "61",
+        "uncertain": false
+      },
+      {
+        "key": "Township",
+        "value": "16 South",
+        "uncertain": false
+      },
+      {
+        "key": "Range",
+        "value": "22 East",
+        "uncertain": false
+      },
+      {
+        "key": "Surveyor",
+        "value": "A. H. Jones",
+        "uncertain": false
+      },
+      {
+        "key": "Year",
+        "value": "1847",
+        "uncertain": false
+      },
+      {
+        "key": "Variation",
+        "value": "not given",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {
+        "id": "p1",
+        "x": 0.096,
+        "y": 0.207
+      },
+      {
+        "id": "p2",
+        "x": 0.884,
+        "y": 0.211
+      },
+      {
+        "id": "p3",
+        "x": 0.890,
+        "y": 0.875
+      },
+      {
+        "id": "p4",
+        "x": 0.096,
+        "y": 0.872
+      }
+    ],
+    "segments": [
+      {
+        "id": "s1",
+        "from": "p1",
+        "to": "p2",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s2",
+        "from": "p2",
+        "to": "p3",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s3",
+        "from": "p3",
+        "to": "p4",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s4",
+        "from": "p4",
+        "to": "p1",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      }
+    ],
+    "regions": [
+      {
+        "label": "Township 16 South, Range 22 East",
+        "bounded_by": ["s1", "s2", "s3", "s4"]
+      }
+    ],
+    "annotations": [
+      {
+        "text": "Township 16 South. Range 22 East.",
+        "x": 0.509,
+        "y": 0.144,
+        "uncertain": false
+      },
+      {
+        "text": "The field notes of this Township found in this volume have reference to Permits and the extension of lines through the same and can be found on pages 462 & 463 also on pages 465 to 469 Inclusive.",
+        "x": 0.490,
+        "y": 0.495,
+        "uncertain": false
+      },
+      {
+        "text": "A. H. Jones, 1847.",
+        "x": 0.252,
+        "y": 0.718,
+        "uncertain": false
+      },
+      {
+        "text": "Var. not given.",
+        "x": 0.298,
+        "y": 0.686,
+        "uncertain": false
+      }
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n+----------------------------------------------------------------------+\n|                                                                      |\n|                                                                      |\n|                                                                      |\n|                                                                      |\n|                                                                      |\n|                                                                      |\n|  The field notes of this Township found in this volume               |\n|  have reference to Permits and the extension of lines through        |\n|  the same and can be found on pages 462 & 463 also on pages 465      |\n|  to 469 Inclusive.                                                   |\n|                                                                      |\n|                                                                      |\n|   A                                                                  |\n|   .                                                                  |\n|   H   V                                                              |\n|   .   a                                                              |\n|   J   r                                                              |\n|   o   .                                                              |\n|   n                                                                  |\n|   e   n                                                              |\n|   s   o                                                              |\n|   ,   t                                                              |\n|                                                   \\  /               |\n|   1   g                                            \\/                |\n|   8   i                                            /\\                |\n|   4   v                                           /  \\               |\n|   7   e                                                              |\n|   .   n                                                              |\n|       .                                                              |\n|                                                                      |\n+----------------------------------------------------------------------+",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

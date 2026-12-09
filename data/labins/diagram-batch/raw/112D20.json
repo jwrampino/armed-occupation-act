@@ -1,0 +1,317 @@
+{
+  "data": {
+    "doc_type": "plat",
+    "header": [
+      {
+        "key": "page_number",
+        "value": "20",
+        "uncertain": false
+      },
+      {
+        "key": "township",
+        "value": "17 South",
+        "uncertain": false
+      },
+      {
+        "key": "range",
+        "value": "22 East",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "B. F. Whitner",
+        "uncertain": false
+      },
+      {
+        "key": "year",
+        "value": "1845",
+        "uncertain": false
+      },
+      {
+        "key": "variation",
+        "value": "4°-30' E.",
+        "uncertain": false
+      }
+    ],
+    "points": [
+      {
+        "id": "nw_corner",
+        "x": 0.086,
+        "y": 0.216
+      },
+      {
+        "id": "nw_ext",
+        "x": 0.171,
+        "y": 0.216
+      },
+      {
+        "id": "ne_corner",
+        "x": 0.835,
+        "y": 0.213
+      },
+      {
+        "id": "ne_ext_w",
+        "x": 0.756,
+        "y": 0.213
+      },
+      {
+        "id": "ne_ext_s",
+        "x": 0.835,
+        "y": 0.276
+      },
+      {
+        "id": "se_corner",
+        "x": 0.836,
+        "y": 0.741
+      },
+      {
+        "id": "se_ext_w",
+        "x": 0.757,
+        "y": 0.741
+      },
+      {
+        "id": "se_ext_n",
+        "x": 0.836,
+        "y": 0.687
+      },
+      {
+        "id": "sw_corner",
+        "x": 0.086,
+        "y": 0.741
+      },
+      {
+        "id": "sw_ext",
+        "x": 0.159,
+        "y": 0.741
+      },
+      {
+        "id": "w_pt_22",
+        "x": 0.086,
+        "y": 0.268
+      },
+      {
+        "id": "w_pt_21",
+        "x": 0.086,
+        "y": 0.352
+      },
+      {
+        "id": "w_pt_20",
+        "x": 0.086,
+        "y": 0.441
+      },
+      {
+        "id": "w_pt_19",
+        "x": 0.086,
+        "y": 0.526
+      },
+      {
+        "id": "w_pt_18",
+        "x": 0.086,
+        "y": 0.609
+      },
+      {
+        "id": "w_pt_17",
+        "x": 0.086,
+        "y": 0.697
+      }
+    ],
+    "segments": [
+      {
+        "id": "n_tick_w",
+        "from": "nw_corner",
+        "to": "nw_ext",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "w_sec6",
+        "from": "nw_corner",
+        "to": "w_pt_22",
+        "label": "22",
+        "value": 22,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "w_sec7",
+        "from": "w_pt_22",
+        "to": "w_pt_21",
+        "label": "21",
+        "value": 21,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "w_sec18",
+        "from": "w_pt_21",
+        "to": "w_pt_20",
+        "label": "20",
+        "value": 20,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "w_sec19",
+        "from": "w_pt_20",
+        "to": "w_pt_19",
+        "label": "19",
+        "value": 19,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "w_sec30",
+        "from": "w_pt_19",
+        "to": "w_pt_18",
+        "label": "18",
+        "value": 18,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "w_sec31",
+        "from": "w_pt_18",
+        "to": "w_pt_17",
+        "label": "17",
+        "value": 17,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "w_sec31_end",
+        "from": "w_pt_17",
+        "to": "sw_corner",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_tick_w",
+        "from": "sw_corner",
+        "to": "sw_ext",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "ne_tick_w",
+        "from": "ne_ext_w",
+        "to": "ne_corner",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "ne_tick_s",
+        "from": "ne_corner",
+        "to": "ne_ext_s",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "se_tick_w",
+        "from": "se_ext_w",
+        "to": "se_corner",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "se_tick_n",
+        "from": "se_ext_n",
+        "to": "se_corner",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      }
+    ],
+    "regions": [],
+    "annotations": [
+      {
+        "text": "Township 17 South. Range 22. East.",
+        "x": 0.512,
+        "y": 0.126,
+        "uncertain": false
+      },
+      {
+        "text": "20",
+        "x": 0.880,
+        "y": 0.027,
+        "uncertain": false
+      },
+      {
+        "text": "B. F. Whitner, 1845.",
+        "x": 0.564,
+        "y": 0.793,
+        "uncertain": false
+      },
+      {
+        "text": "Var., 4°-30' E.",
+        "x": 0.686,
+        "y": 0.835,
+        "uncertain": false
+      }
+    ],
+    "uncertain": []
+  },
+  "diagram": "scale: ?\n                                                                 20\n\n          Township 17 South. Range 22. East.\n\n\n  +---------                                         ---------+\n  |                                                           |\n  | 22                                                        |\n  |                                                           |\n  |                                                           |\n  | 21\n  |\n  |\n  | 20\n  |\n  |\n  | 19\n  |\n  |\n  | 18\n  |\n  |\n  | 17                                                        |\n  |                                                           |\n  +---------                                         ---------+\n\n                              B. F. Whitner, 1845.\n                                  Var., 4°-30' E.",
+  "links": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [
+      "22"
+    ],
+    "7": [
+      "21"
+    ],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [
+      "20"
+    ],
+    "19": [
+      "19"
+    ],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": [],
+    "24": [],
+    "25": [],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [
+      "18"
+    ],
+    "31": [
+      "17"
+    ],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}

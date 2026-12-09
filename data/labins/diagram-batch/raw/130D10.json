@@ -1,0 +1,228 @@
+{
+  "data": {
+    "doc_type": "survey plat",
+    "header": [
+      {
+        "key": "township",
+        "value": "21 South",
+        "uncertain": false
+      },
+      {
+        "key": "range",
+        "value": "20 East",
+        "uncertain": false
+      },
+      {
+        "key": "surveyor",
+        "value": "W. S. Reyes",
+        "uncertain": false
+      },
+      {
+        "key": "year",
+        "value": "1854",
+        "uncertain": false
+      },
+      {
+        "key": "variation",
+        "value": "4° 45' E.",
+        "uncertain": false
+      },
+      {
+        "key": "page_number",
+        "value": "14",
+        "uncertain": true
+      }
+    ],
+    "points": [
+      { "id": "p_nw", "x": 0.065, "y": 0.231 },
+      { "id": "p_ne", "x": 0.860, "y": 0.243 },
+      { "id": "p_sw", "x": 0.046, "y": 0.767 },
+      { "id": "p_se", "x": 0.838, "y": 0.778 },
+      { "id": "p_e_1_12", "x": 0.858, "y": 0.334 },
+      { "id": "p_1_12_w", "x": 0.720, "y": 0.332 },
+      { "id": "p_e_12_13", "x": 0.853, "y": 0.426 },
+      { "id": "p_c_13_14_top", "x": 0.718, "y": 0.424 },
+      { "id": "p_c_13_14_23_24", "x": 0.715, "y": 0.510 },
+      { "id": "p_14_23_w", "x": 0.583, "y": 0.507 },
+      { "id": "p_e_13_24", "x": 0.850, "y": 0.513 },
+      { "id": "p_c_23_24_bot", "x": 0.712, "y": 0.598 },
+      { "id": "p_e_24_25", "x": 0.849, "y": 0.601 }
+    ],
+    "segments": [
+      {
+        "id": "s_north",
+        "from": "p_nw",
+        "to": "p_ne",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_west",
+        "from": "p_nw",
+        "to": "p_sw",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_south",
+        "from": "p_sw",
+        "to": "p_se",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_east_1",
+        "from": "p_ne",
+        "to": "p_e_1_12",
+        "label": "219",
+        "value": 219,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_east_dashed",
+        "from": "p_e_1_12",
+        "to": "p_se",
+        "label": null,
+        "value": null,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_1_12",
+        "from": "p_1_12_w",
+        "to": "p_e_1_12",
+        "label": "221",
+        "value": 221,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_12_13",
+        "from": "p_c_13_14_top",
+        "to": "p_e_12_13",
+        "label": "222",
+        "value": 222,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_13_14",
+        "from": "p_c_13_14_top",
+        "to": "p_c_13_14_23_24",
+        "label": "227",
+        "value": 227,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_14_23",
+        "from": "p_14_23_w",
+        "to": "p_c_13_14_23_24",
+        "label": "226",
+        "value": 226,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_13_24",
+        "from": "p_c_13_14_23_24",
+        "to": "p_e_13_24",
+        "label": "223",
+        "value": 223,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_23_24",
+        "from": "p_c_13_14_23_24",
+        "to": "p_c_23_24_bot",
+        "label": "225",
+        "value": 225,
+        "unit": null,
+        "uncertain": false
+      },
+      {
+        "id": "s_24_25",
+        "from": "p_c_23_24_bot",
+        "to": "p_e_24_25",
+        "label": "224",
+        "value": 224,
+        "unit": null,
+        "uncertain": false
+      }
+    ],
+    "regions": [
+      {
+        "label": "Township 21 South, Range 20 East",
+        "bounded_by": ["s_north", "s_east_1", "s_east_dashed", "s_south", "s_west"]
+      }
+    ],
+    "annotations": [
+      {
+        "text": "Township 21 South, Range 20 East.",
+        "x": 0.495,
+        "y": 0.150,
+        "uncertain": false
+      },
+      {
+        "text": "W. S. Reyes, 1854.",
+        "x": 0.366,
+        "y": 0.814,
+        "uncertain": false
+      },
+      {
+        "text": "Var., 4°-45' E.",
+        "x": 0.491,
+        "y": 0.855,
+        "uncertain": false
+      }
+    ],
+    "uncertain": ["page_number"]
+  },
+  "diagram": "scale: ?\n+-------------------------------------------------------------+\n|                                                             |219\n|   6        5        4        3        2        1            |\n|                                                  ----221----+ \n|                                                             :\n|   7        8        9       10       11       12            :\n|                                                             :\n|                                            +-----222--------+ \n|                                            |                :\n|  18       17       16       15       14   227 13            :\n|                                            |                :\n|                                   ---226---+-----223--------+ \n|                                            |                :\n|  19       20       21       22       23   225 24            :\n|                                            |                :\n|                                            +-----224--------+ \n|                                                             :\n|  30       29       28       27       26       25            :\n|                                                             :\n|                                                             :\n|  31       32       33       34       35       36            :\n|                                                             :\n+-------------------------------------------------------------+",
+  "links": {
+    "1": ["219", "221"],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": ["221", "222"],
+    "13": ["222", "223", "227"],
+    "14": ["226", "227"],
+    "15": [],
+    "16": [],
+    "17": [],
+    "18": [],
+    "19": [],
+    "20": [],
+    "21": [],
+    "22": [],
+    "23": ["225", "226"],
+    "24": ["223", "224", "225"],
+    "25": ["224"],
+    "26": [],
+    "27": [],
+    "28": [],
+    "29": [],
+    "30": [],
+    "31": [],
+    "32": [],
+    "33": [],
+    "34": [],
+    "35": [],
+    "36": []
+  }
+}
