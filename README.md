@@ -41,16 +41,21 @@ armed-occupation-act/
 │   ├── congress-abstract/                           # 1848 Abstract and OCR outputs
 │   ├── labins/                                      # LABINS data
 │   │   ├── diagram-detections/                       # CV outputs for diagrams
+│   │   ├── fieldnotes/                               # CV outputs for fieldnotes
 │   │   ├── index-ocr/                                # OCR outputs for indexes
-│   │   ├── index-ocr-check/                          # OCR confidence charts
-│   │   └── index-pdfs/                               # Scraped indexes and diagrams
+│   │   ├── index-ocr-check/                          # OCR heuristic confidence charts
+│   │   ├── index-pdfs/                               # Scraped indexes and diagrams
+│   │   ├── index-clean/                              # Validation for linkage failures
+│   │   ├── master-spotcheck/                         # Surveyor hand validation
+│   │   ├── searchidx-only-check/                     # Silver failed TWP resolution
+│   │   └── site/                                     # LABINS sitemap
 │   └── plss/                                        # BLM and FGDL PLSS layers
 ├── ocr-congress.ipynb                              # OCR pipeline for 1848 Abstract
 ├── ocr-labins-index.ipynb                          # OCR pipeline for LABINS index
-├── htr-labins-fieldnote.ipynb                      # HTR pipeline for LABINS fieldnotes
 ├── htr-letters.ipynb                               # HTR pipeline (forthcoming)
 ├── htr-permits.ipynb                               # HTR pipeline (forthcoming)
 ├── cv-labins-diagram.ipynb                         # LABINS CV pipeline pilot
+├── cv-labins-fieldnote.ipynb                       # CV pipeline for LABINS fieldnotes
 ├── scraper-labins.ipynb                            # Scraper for LABINS indexes and diagrams
 ├── environment.yml                                 # Conda stuff
 └── README.md                                       # You are here

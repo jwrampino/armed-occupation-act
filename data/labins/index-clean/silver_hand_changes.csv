@@ -1,0 +1,39 @@
+key,status_before,status_after,year_min_before,year_min_after,rows_added,in_layer,hand_label
+R18E T14S,silver,silver,1844.0,1835.0,1,True,1 rows corrected in from R18W T14S
+R18E T15S,gold,gold,1844.0,1835.0,1,True,1 rows corrected in from R18W T15S
+R18E T16S,silver,silver,1844.0,1835.0,1,True,1 rows corrected in from R18W T16S
+R18E T17S,silver,silver,1844.0,1835.0,1,True,1 rows corrected in from R18W T17S
+R18E T18S,silver,silver,1844.0,1835.0,1,True,1 rows corrected in from R18W T18S
+R18E T19S,gold,gold,1844.0,1835.0,1,True,1 rows corrected in from R18W T19S
+R18E T52S,issue,silver,1881.0,1881.0,1,False,1 rows confirmed
+R19E T14S,silver,silver,1844.0,1835.0,1,True,1 rows corrected in from R19W T14S
+R19E T15S,silver,silver,1843.0,1835.0,1,True,1 rows corrected in from R19W T15S
+R19E T16S,gold,gold,1843.0,1835.0,1,True,1 rows corrected in from R19W T16S
+R19E T17S,silver,silver,1843.0,1835.0,1,True,1 rows corrected in from R19W T17S
+R19E T18S,silver,silver,1843.0,1835.0,1,True,1 rows corrected in from R19W T18S
+R19E T19S,gold,gold,1843.0,1835.0,1,True,1 rows corrected in from R19W T19S
+R26E T7S,gold,gold,1833.0,1833.0,1,True,1 rows corrected in from R26W T7S
+R26E T10S,gold,gold,1833.0,1833.0,1,True,1 rows corrected in from R26W T10S
+R27E T8S,gold,gold,1833.0,1833.0,1,True,1 rows corrected in from R27W T8S
+R27E T36S,silver,silver,1858.0,1858.0,1,True,1 rows corrected in from R27E T56S
+R28E T8S,gold,gold,1834.0,1834.0,1,True,1 rows corrected in from R28W T8S
+R29E T57S,issue,silver,1882.0,1882.0,1,False,1 rows confirmed
+R29E T66S,issue,silver,,1873.0,1,True,1 rows corrected in from R29E T60S
+R30E T9S,gold,gold,1834.0,1834.0,1,True,1 rows corrected in from R30W T9S
+R30E T13S,silver,silver,1835.0,1835.0,1,True,1 rows corrected in from R30W T13S
+R31E T11S,silver,silver,1834.0,1834.0,1,True,1 rows corrected in from R31W T11S
+R31E T12S,gold,gold,1834.0,1834.0,1,True,1 rows corrected in from R31W T12S
+R31E T14S,gold,gold,1834.0,1834.0,1,True,1 rows corrected in from R31W T14S
+R32E T12S,gold,gold,1835.0,1835.0,1,True,1 rows corrected in from R32W T12S
+R32E T28S,issue,silver,,1852.0,1,True,1 rows corrected in from R32W T28S
+R32E T29S,issue,silver,,1853.0,1,True,1 rows corrected in from R32W T29S
+R34E T26S,issue,silver,1845.0,1845.0,3,True,3 rows confirmed
+R40E T35S,silver,silver,1845.0,1845.0,1,True,1 rows corrected in from R40W T35S
+R41E T37S,gold,gold,1845.0,1845.0,1,True,1 rows corrected in from R41W T37S
+R41E T38S,silver,silver,1845.0,1845.0,1,True,1 rows corrected in from R41W T38S
+R42E T38S,silver,silver,1845.0,1845.0,1,True,1 rows corrected in from R42W T38S
+R44E T44S,issue,silver,1885.0,1885.0,1,False,1 rows confirmed
+R4W T3N,issue,silver,,1825.0,1,True,1 rows corrected in from R4W T3S
+R4W T4N,silver,silver,1826.0,1825.0,1,True,1 rows corrected in from R4W T4S
+R6W T6S,issue,silver,,1825.0,1,True,1 rows corrected in from R6W T6N
+R29W T2S,issue,silver,1827.0,1827.0,3,True,3 rows confirmed
