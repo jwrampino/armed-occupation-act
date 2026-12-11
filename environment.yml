@@ -14,7 +14,16 @@ dependencies:
   - pyarrow
   - fastparquet
   - geopandas
+  - pandas
+  - shapely
+  - pyproj
+  - requests
+  - matplotlib
+  - tqdm
+  - python-dotenv
   - pip:
+      - google-genai
+      - sentence-transformers
       - pytesseract
       - paddlepaddle
       - paddleocr
