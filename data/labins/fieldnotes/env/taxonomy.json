@@ -1,0 +1,124 @@
+{
+ "dimensions": {
+  "land_type": [
+   "pine land",
+   "hammock",
+   "swamp",
+   "pond",
+   "scrub",
+   "prairie",
+   "savanna",
+   "saw grass",
+   "bay gall",
+   "sand hills",
+   "black jack",
+   "marsh"
+  ],
+  "relief": [
+   "low",
+   "flat",
+   "level",
+   "undulating",
+   "rolling",
+   "high"
+  ],
+  "wetness": [
+   "dry",
+   "damp",
+   "wet",
+   "inundated"
+  ],
+  "soil": [
+   "sandy",
+   "clay",
+   "loam",
+   "marl",
+   "shell",
+   "limestone",
+   "rich",
+   "fertile",
+   "barren",
+   "poor",
+   "thin",
+   "soil"
+  ],
+  "timber": [
+   "pine",
+   "oak",
+   "black jack",
+   "gum",
+   "bay",
+   "ash",
+   "elm",
+   "cypress",
+   "maple",
+   "hickory",
+   "cedar",
+   "magnolia",
+   "lightwood"
+  ],
+  "undergrowth": [
+   "saw palmetto",
+   "cabbage palmetto",
+   "palmetto",
+   "bushes",
+   "scrub",
+   "briar",
+   "saw grass",
+   "grass",
+   "gall berry",
+   "titi"
+  ],
+  "water": [
+   "pond",
+   "lake",
+   "creek",
+   "branch",
+   "river",
+   "stream",
+   "slough",
+   "spring",
+   "bayou",
+   "swamp"
+  ],
+  "human": [
+   "road",
+   "trail",
+   "clearing",
+   "field",
+   "improvement",
+   "cultivation",
+   "house",
+   "fence",
+   "indian"
+  ]
+ },
+ "ordinal": {
+  "relief": [
+   "low",
+   "flat",
+   "level",
+   "undulating",
+   "rolling",
+   "high"
+  ],
+  "wetness": [
+   "dry",
+   "damp",
+   "wet",
+   "inundated"
+  ],
+  "rate": [
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ "fertility_sign": {
+  "rich": 1,
+  "fertile": 1,
+  "barren": -1,
+  "poor": -1,
+  "thin": -1
+ }
+}
