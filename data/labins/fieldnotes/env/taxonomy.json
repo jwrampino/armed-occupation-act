@@ -79,7 +79,8 @@
    "gall berry",
    "titi",
    "vines",
-   "cane"
+   "cane",
+   "fern"
   ],
   "water": [
    "pond",
@@ -114,7 +115,10 @@
    "cultivation",
    "house",
    "fence",
-   "indian"
+   "indian",
+   "abandoned",
+   "fort",
+   "town"
   ]
  },
  "ordinal": {
@@ -152,9 +156,9 @@
  "patterns": {
   "land_type": {
    "pine land": "\\bpine?\\s*(?:land|barren|flat|woods)|\\bflat\\s*woods",
-   "hammock": "\\bh[ao]mm?[ao]?ck|\\bhamm?k\\b|\\bhummock|\\bham(?:m|moc)?\\b|\\bhmck\\b",
-   "swamp": "\\bswamp",
-   "pond": "\\bpond(?:s|y)?\\b",
+   "hammock": "\\bh[ao]mm?[aou]?ck|\\bhammac\\b|\\bhamc\\b|\\bhamm?k\\b|\\bhumm?ock|\\bham(?:m|moc)?\\b|\\bhmck\\b",
+   "swamp": "\\bswamp|\\bswp\\b",
+   "pond": "\\bpond(?:s|y)?\\b|\\bcy\\s*pd\\b",
    "scrub": "\\bscrub",
    "prairie": "\\bprair",
    "savanna": "\\bsavann?ah?",
@@ -166,13 +170,13 @@
    "beach": "\\bbeach",
    "mangrove": "\\bmangrove",
    "island": "\\bislands?\\b",
-   "shore": "\\bshore"
+   "shore": "\\bshore|\\bcoast\\b|\\batlantic\\b"
   },
   "relief": {
    "low": "\\blow\\b",
    "flat": "\\bflats?\\b",
    "level": "\\blevel\\b",
-   "undulating": "\\bundulat|\\bwavy",
+   "undulating": "\\bundulat|\\bwave?y",
    "rolling": "\\bro+l+ing",
    "high": "\\bhigh\\b|\\bhill|\\bridge"
   },
@@ -180,7 +184,7 @@
    "dry": "\\bdry\\b",
    "damp": "\\bdamp|\\bmoist",
    "wet": "\\bwet\\b|\\bboggy|\\bmarshy|\\bponds?\\b|\\bpondy|\\bponded|\\bwater\\b(?!\\s*oaks?)",
-   "inundated": "\\bswamp|\\binundat|\\boverflow|\\bsubmerg|impracticab|impassab|impapab"
+   "inundated": "\\bswamp|\\bswp\\b|\\beverglades?\\b|\\binundat|\\boverflow|\\bsubmerg|impracticab|impassab|impapab"
   },
   "soil": {
    "sandy": "\\bsand(?:y)?\\b(?!\\s*hills?)",
@@ -188,7 +192,7 @@
    "loam": "\\bloam",
    "marl": "\\bmarl",
    "shell": "\\bshell|\\boyster",
-   "limestone": "\\blime\\s*stone|\\blimerock",
+   "limestone": "\\blime\\s*stone|\\blimerock|\\blime\\b",
    "rich": "\\brich",
    "fertile": "\\bfertil",
    "barren": "\\bbarren",
@@ -205,7 +209,7 @@
    "bay": "\\bbays?\\b(?![\\s-]*gall)",
    "ash": "\\bash\\b",
    "elm": "\\belm",
-   "cypress": "\\bcypr(?:[eu]ss|us)\\b|\\bcypre\\b|\\bcyps?\\b",
+   "cypress": "\\bcypr(?:[eu]ss|us|ss?|e)?\\b|\\bcyps?\\b|\\bcy\\s*(?:hd|head|pd|pond)\\b",
    "maple": "\\bmaple",
    "hickory": "\\bhickory",
    "cedar": "\\bcedar",
@@ -215,33 +219,36 @@
    "dogwood": "\\bdog\\s*wood",
    "myrtle": "\\bmyrtle",
    "willow": "\\bwillow",
-   "buttonwood": "\\bbutton\\s*-?wood"
+   "buttonwood": "\\bbutton\\s*-?wood",
+   "general": "\\btimber(?:ed)?\\b|\\bwoods\\b|\\bforest\\b"
   },
   "undergrowth": {
    "saw palmetto": "\\bsaw\\s*palmett",
    "cabbage palmetto": "\\bcabbage",
-   "palmetto": "\\bpalmett?o",
+   "palmetto": "\\bpalmett?o|\\bpalmitto|\\bpalm\\b",
    "bushes": "\\bbush",
    "scrub": "\\bscrub",
-   "briar": "\\bbri[ae]rs?\\b",
+   "briar": "\\bbri[ae]r(?:s|y|ies)?\\b",
    "saw grass": "\\bsaw\\s*grass",
    "grass": "\\bgrass(?:y|es)?\\b",
    "gall berry": "\\bgall\\s*berr",
    "titi": "\\btit[iy]\\b",
    "vines": "\\bvines?\\b",
-   "cane": "\\bcane\\b"
+   "cane": "\\bcane\\b",
+   "fern": "\\bferns?\\b",
+   "general": "\\bunder\\s*growth|\\bunder\\s*brush|\\bbrush\\b"
   },
   "water": {
-   "pond": "\\bponds?\\b",
+   "pond": "\\bponds?\\b|\\bcy\\s*pd\\b",
    "lake": "\\blake",
    "creek": "\\bcreek",
    "branch": "\\bbranch",
    "river": "\\briver|\\briv\\b",
    "stream": "\\bstream",
-   "slough": "\\bslough|\\bslue\\b",
+   "slough": "\\bslough|\\bslue\\b|\\bslew\\b",
    "spring": "\\bspring",
    "bayou": "\\bbayou",
-   "swamp": "\\bswamp",
+   "swamp": "\\bswamp|\\bswp\\b",
    "brook": "\\bbrook",
    "channel": "\\bchannel",
    "ditch": "\\bditch",
@@ -249,22 +256,26 @@
    "sink": "\\bsinks?\\b",
    "bank": "\\bbanks?\\b",
    "lagoon": "\\blagoon",
-   "inlet": "\\binlet"
+   "inlet": "\\binlet",
+   "general": "\\bwaters?\\b(?!\\s*oaks?)"
   },
   "density": {
    "open": "\\bopen\\s*(?:woods?|timber|forest)",
-   "thick": "\\bthick|\\bdense|\\bheav(?:y|ily)\\b"
+   "thick": "\\bthick|\\bdense|\\bheav(?:y|ily)\\b|\\bovergrown"
   },
   "human": {
    "road": "\\broad|\\bhighway",
    "trail": "\\btrail|\\bpath\\b",
    "clearing": "\\bclear(?:ing|ed)",
-   "field": "\\bfields?\\b",
+   "field": "\\bfields?\\b|\\bcorn\\s*field",
    "improvement": "\\bimprov",
-   "cultivation": "\\bcultivat",
+   "cultivation": "\\bcultivat|\\bplanted\\b|\\bcrops?\\b",
    "house": "\\bhouses?\\b|\\bcabin|\\bhut\\b|\\bsettle|\\bdwelling",
    "fence": "\\bfence",
-   "indian": "\\bindian"
+   "indian": "\\bindian",
+   "abandoned": "\\babandon",
+   "fort": "\\bforts?\\b",
+   "town": "\\btowns?\\b"
   }
  },
  "rate": "((?:\\b[123]\\s*(?:st|nd|rd|d|th)?\\.?\\s*(?:&|and|,|or|to|-)?\\s*)+)\\s*(?:rate|qual\\w*|qlty)\\b|\\b(first|second|third)\\s+(?:rate|quality)\\b|\\b(st|nd|rd)\\s+(?:rate|qual\\w*|qlty)\\b",

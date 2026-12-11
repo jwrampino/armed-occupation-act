@@ -50,10 +50,12 @@ armed-occupation-act/
 │   │   ├── searchidx-only-check/                     # Silver failed TWP resolution
 │   │   └── site/                                     # LABINS sitemap
 │   └── plss/                                        # BLM and FGDL PLSS layers
-├── ocr-congress.ipynb                              # OCR pipeline for 1848 Abstract
-├── ocr-labins-index.ipynb                          # OCR pipeline for LABINS index
-├── cv-labins-diagram.ipynb                         # LABINS CV pipeline pilot
-├── cv-labins-fieldnote.ipynb                       # CV pipeline for LABINS fieldnotes
+├── ocr-congress.ipynb                              # OCR for 1848 Abstract of claims
+├── ocr-labins-index.ipynb                          # OCR for LABINS index
+├── cv-congress.ipynb                               # CV for validating OCR and claimant layer
+├── cv-labins-diagram.ipynb                         # CV for LABINS pilot pipeline
+├── cv-labins-fieldnote.ipynb                       # CV for LABINS fieldnote transcription
+├── env-layer.ipynb                                 # Extracting fieldnote features for layer
 ├── scraper-labins.ipynb                            # Scraper for LABINS indexes and diagrams
 ├── environment.yml                                 # Conda stuff
 └── README.md                                       # You are here
