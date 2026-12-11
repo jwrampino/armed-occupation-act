@@ -45,6 +45,7 @@ armed-occupation-act/
 │   │   ├── searchidx-only-check/                       # Silver failed TWP resolution
 │   │   └── site/                                       # LABINS sitemap
 │   └── plss/                                         # BLM and FGDL PLSS layers
+├── results/                                        # Analysis outputs
 ├── scraper-labins.ipynb                            # Scraper for LABINS indexes and diagrams
 ├── ocr-congress.ipynb                              # OCR for 1848 Abstract of claims
 ├── ocr-labins-index.ipynb                          # OCR for LABINS index
@@ -55,6 +56,6 @@ armed-occupation-act/
 ├── conflict-layer.ipynb                            # Extracting conflict features for layer
 ├── analysis.ipynb                                  # Quantitative analysis and hypothesis testing
 ├── environment.yml                                 # Conda stuff
-├── FUTURE.md                                       # Post-course project plans
+├── FUTURE.md                                       # Post-course project plans (scratch)
 └── README.md                                       # You are here
 ```
