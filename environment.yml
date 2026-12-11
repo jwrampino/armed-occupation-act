@@ -21,6 +21,9 @@ dependencies:
   - matplotlib
   - tqdm
   - python-dotenv
+  - scipy
+  - scikit-learn
+  - statsmodels
   - pip:
       - google-genai
       - sentence-transformers
