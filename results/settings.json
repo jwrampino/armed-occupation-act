@@ -1,0 +1,64 @@
+{
+ "model": "statsmodels Logit, standard errors clustered on township (claims on sections), anchor place (approximation points), printed abstract page (no location)",
+ "pass_rule": "odds ratio above 1 and the 95% interval excludes 1; fail otherwise; not estimable when the fit fails",
+ "outcomes": {
+  "core": "fail = abandoned or never occupied, failed to prove settlement in one year, forfeited other; annulled, sold, rejected, 1844 act left out; compared with no outcome recorded",
+  "core_annulled": "as core, and annulled counts as fail"
+ },
+ "controls": {
+  "none": [],
+  "office": [
+   "St. Augustine office"
+  ],
+  "office_plus": [
+   "St. Augustine office",
+   "survey status",
+   "family status",
+   "notice year"
+  ]
+ },
+ "control_note": "H1a and H1b add log(1 + records in the section or quarter) to the office sets, H1c leaves out family status",
+ "h1a_h1b_scales": {
+  "section": "records of the claim's sections",
+  "quarter": "records at cell or edge level in the four quarter-quarter cells of the claim's quarter, claims naming one quarter of one section"
+ },
+ "h1a_measures": [
+  "rate_mean",
+  "rate3_share"
+ ],
+ "h1b_measures": [
+  "wet_share",
+  "inund_share",
+  "wetpos_mean"
+ ],
+ "h1c_scopes": [
+  "all claims with a family status",
+  "located claims only"
+ ],
+ "h1d_radii_km": [
+  25,
+  50,
+  75,
+  100,
+  150
+ ],
+ "h1d_event_sets": {
+  "real": [
+   "E1",
+   "E2",
+   "E6"
+  ],
+  "all": [
+   "E1",
+   "E2",
+   "E3",
+   "E4",
+   "E6"
+  ]
+ },
+ "h1d_location_sets": {
+  "sections": "claims on sections",
+  "sections_points": "claims on sections and on approximation points"
+ },
+ "h1d_timing": "a claim is exposed to an event if it is within the radius and its notice month is before the event month; a claim within the radius that was noticed in or after the event month, or has no notice date, is left out; it counts as unexposed only if it is outside every radius it was tested against"
+}

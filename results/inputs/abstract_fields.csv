@@ -1,0 +1,1321 @@
+pid,office,permit,page,name,group,status,notice_year,notice_month,notice_day,family_status,survey_status,fail_core,fail_annulled,in_core,in_core_annulled
+N1,Newnansville,1,40,Elias Joseph Hart,no outcome recorded,no outcome recorded,1842.0,12.0,15.0,single man,surveyed,False,False,True,True
+N2,Newnansville,2,40,James Harn,no outcome recorded,no outcome recorded,1842.0,12.0,17.0,single man,surveyed,False,False,True,True
+N3,Newnansville,3,40,James Frederick Miller,no outcome recorded,no outcome recorded,1842.0,12.0,19.0,head of family,surveyed,False,False,True,True
+N4,Newnansville,4,40,Isaac Garrason,no outcome recorded,no outcome recorded,1842.0,12.0,1.0,head of family,not surveyed,False,False,True,True
+N5,Newnansville,5,40,John Adam Gieger,no outcome recorded,no outcome recorded,1842.0,12.0,19.0,single man,surveyed,False,False,True,True
+N6,Newnansville,6,40,Richard R. Crum,no outcome recorded,no outcome recorded,1842.0,12.0,7.0,head of family,surveyed,False,False,True,True
+N7,Newnansville,7,40,Laburn Burnett,no outcome recorded,no outcome recorded,1842.0,12.0,13.0,head of family,surveyed,False,False,True,True
+N8,Newnansville,8,40,Jesse Carlisle,no outcome recorded,no outcome recorded,1842.0,12.0,19.0,head of family,surveyed,False,False,True,True
+N9,Newnansville,9,40,James M. Bates,no outcome recorded,no outcome recorded,1842.0,12.0,3.0,head of family,not surveyed,False,False,True,True
+N10,Newnansville,10,40,Elias J. Knight,no outcome recorded,no outcome recorded,1842.0,11.0,19.0,single man,surveyed,False,False,True,True
+N11,Newnansville,11,40,James Gibbons,no outcome recorded,no outcome recorded,1842.0,12.0,20.0,single man,surveyed,False,False,True,True
+N13,Newnansville,13,40,William Harn,no outcome recorded,no outcome recorded,1842.0,10.0,29.0,single man,not surveyed,False,False,True,True
+N14,Newnansville,14,40,John Garren,no outcome recorded,no outcome recorded,1842.0,11.0,14.0,single man,surveyed,False,False,True,True
+N15,Newnansville,15,40,John M. Stafford,no outcome recorded,no outcome recorded,1842.0,11.0,20.0,head of family,surveyed,False,False,True,True
+N16,Newnansville,16,40,William Turner,no outcome recorded,no outcome recorded,1842.0,12.0,21.0,head of family,surveyed,False,False,True,True
+N17,Newnansville,17,40,Edward Dennson,no outcome recorded,no outcome recorded,1842.0,12.0,21.0,head of family,surveyed,False,False,True,True
+N18,Newnansville,18,40,John Curry,annulled,annulled or cancelled,1842.0,12.0,21.0,unknown,surveyed,False,True,False,True
+N19,Newnansville,19,40,Daniel Wilson,no outcome recorded,no outcome recorded,1842.0,12.0,22.0,head of family,surveyed,False,False,True,True
+N20,Newnansville,20,40,John S. Taylor,no outcome recorded,no outcome recorded,1842.0,11.0,4.0,head of family,surveyed,False,False,True,True
+N21,Newnansville,21,40,Wm. M. Cummings,no outcome recorded,no outcome recorded,1842.0,12.0,22.0,single man,not surveyed,False,False,True,True
+N22,Newnansville,22,40,Thomas Colding,no outcome recorded,no outcome recorded,1842.0,11.0,4.0,head of family,surveyed,False,False,True,True
+N23,Newnansville,23,40,Jackson J. Willis,no outcome recorded,no outcome recorded,1842.0,11.0,14.0,single man,not surveyed,False,False,True,True
+N24,Newnansville,24,40,Emanuel Crawford,no outcome recorded,no outcome recorded,1842.0,11.0,21.0,head of family,surveyed,False,False,True,True
+N25,Newnansville,25,40,Thomas Henry Parsons,annulled,annulled or cancelled,1842.0,11.0,21.0,single man,not surveyed,False,True,False,True
+N26,Newnansville,26,40,John W. Ballard,no outcome recorded,no outcome recorded,1842.0,12.0,28.0,single man,not surveyed,False,False,True,True
+N27,Newnansville,27,40,John Gallaghen,no outcome recorded,no outcome recorded,1842.0,12.0,28.0,head of family,surveyed,False,False,True,True
+N28,Newnansville,28,40,Thomas Colding,no outcome recorded,no outcome recorded,1842.0,11.0,4.0,head of family,surveyed,False,False,True,True
+N29,Newnansville,29,40,Enoch Tilmon Gieger,no outcome recorded,no outcome recorded,1842.0,12.0,29.0,single man,not surveyed,False,False,True,True
+N30,Newnansville,30,40,John Christopher Sherouse,no outcome recorded,no outcome recorded,1842.0,12.0,31.0,head of family,surveyed,False,False,True,True
+N31,Newnansville,31,40,Allen Dixon Douglass,no outcome recorded,no outcome recorded,1842.0,12.0,31.0,head of family,surveyed,False,False,True,True
+N32,Newnansville,32,40,John Crosby,no outcome recorded,no outcome recorded,1842.0,12.0,27.0,head of family,surveyed,False,False,True,True
+N33,Newnansville,33,40,James Garner,no outcome recorded,no outcome recorded,1842.0,12.0,31.0,head of family,surveyed,False,False,True,True
+N34,Newnansville,34,40,John D. Young,no outcome recorded,no outcome recorded,1842.0,12.0,2.0,head of family,surveyed,False,False,True,True
+N35,Newnansville,35,40,George W. Priest,no outcome recorded,no outcome recorded,1842.0,12.0,6.0,single man,surveyed,False,False,True,True
+N36,Newnansville,36,40,William Priest,annulled,annulled or cancelled,1842.0,12.0,6.0,head of family,surveyed,False,True,False,True
+N37,Newnansville,37,40,Grandville Priest,no outcome recorded,no outcome recorded,1843.0,1.0,4.0,head of family,surveyed,False,False,True,True
+N38,Newnansville,38,40,John E. Curry,no outcome recorded,no outcome recorded,1842.0,12.0,5.0,single man,surveyed,False,False,True,True
+N39,Newnansville,39,40,David Priest,no outcome recorded,no outcome recorded,1842.0,11.0,4.0,head of family,surveyed,False,False,True,True
+N40,Newnansville,40,40,Jesse Crofford,no outcome recorded,no outcome recorded,1842.0,11.0,12.0,head of family,surveyed,False,False,True,True
+N41,Newnansville,41,40,Emanuel Crawford,sold,sold,1842.0,11.0,2.0,head of family,surveyed,False,False,False,False
+N42,Newnansville,42,40,Stanislaus Glinski,no outcome recorded,no outcome recorded,1842.0,12.0,6.0,head of family,not surveyed,False,False,True,True
+N43,Newnansville,43,40,Josiah Seckinger,failed to prove settlement in one year,annulled or cancelled,1843.0,1.0,2.0,head of family,surveyed,True,False,True,True
+N44,Newnansville,44,40,Thomas E. Barrow,no outcome recorded,no outcome recorded,1842.0,11.0,23.0,head of family,surveyed,False,False,True,True
+N45,Newnansville,45,40,Benjamin Crews,failed to prove settlement in one year,annulled or cancelled,1843.0,1.0,4.0,single man,not surveyed,True,False,True,True
+N46,Newnansville,46,40,John C. Atkins,annulled,annulled or cancelled,1842.0,11.0,23.0,head of family,surveyed,False,True,False,True
+N47,Newnansville,47,40,Andrew Jackson,no outcome recorded,no outcome recorded,1842.0,11.0,21.0,head of family,not surveyed,False,False,True,True
+N48,Newnansville,48,40,Simon Wilson,failed to prove settlement in one year,annulled or cancelled,1842.0,11.0,19.0,head of family,surveyed,True,False,True,True
+N49,Newnansville,49,40,John M. McIntosh,no outcome recorded,no outcome recorded,1843.0,1.0,2.0,single man,surveyed,False,False,True,True
+N50,Newnansville,50,40,Miles Price,annulled,annulled or cancelled,1843.0,1.0,5.0,single man,not surveyed,False,True,False,True
+N51,Newnansville,51,40,Robert H. Williams,annulled,annulled or cancelled,1843.0,1.0,6.0,head of family,not surveyed,False,True,False,True
+N52,Newnansville,52,40,Bernard Skiffington,annulled,annulled or cancelled,1843.0,1.0,7.0,single man,surveyed,False,True,False,True
+N53,Newnansville,53,40,Solomon Godwin,annulled,annulled or cancelled,1843.0,1.0,2.0,single man,surveyed,False,True,False,True
+N54,Newnansville,54,40,John Dyess,failed to prove settlement in one year,annulled or cancelled,1843.0,1.0,7.0,single man,surveyed,True,False,True,True
+N55,Newnansville,55,40,William Mills,failed to prove settlement in one year,annulled or cancelled,1843.0,1.0,9.0,single man,surveyed,True,False,True,True
+N56,Newnansville,56,40,Henry Agnew,no outcome recorded,no outcome recorded,1843.0,1.0,10.0,single man,surveyed,False,False,True,True
+N57,Newnansville,57,40,Ashley H. Brooks,annulled,annulled or cancelled,1843.0,1.0,10.0,single man,unknown,False,True,False,True
+N58,Newnansville,58,40,Allen B. Munden,no outcome recorded,no outcome recorded,1843.0,1.0,10.0,head of family,surveyed,False,False,True,True
+N59,Newnansville,59,40,Allen Godwin,no outcome recorded,no outcome recorded,1843.0,1.0,10.0,head of family,not surveyed,False,False,True,True
+N60,Newnansville,60,40,Henry Benner,no outcome recorded,no outcome recorded,1843.0,1.0,7.0,single man,surveyed,False,False,True,True
+N61,Newnansville,61,40,Edward Dennison,annulled,annulled or cancelled,1843.0,1.0,9.0,single man,surveyed,False,True,False,True
+N62,Newnansville,62,40,Rebecca Munden,no outcome recorded,no outcome recorded,1843.0,1.0,10.0,head of family,surveyed,False,False,True,True
+N63,Newnansville,63,40,Allen B. Munden,no outcome recorded,no outcome recorded,1843.0,1.0,10.0,head of family,surveyed,False,False,True,True
+N64,Newnansville,64,40,Malcolm Galbreath,no outcome recorded,no outcome recorded,1842.0,11.0,10.0,head of family,surveyed,False,False,True,True
+N65,Newnansville,65,40,Samuel Clifton,no outcome recorded,no outcome recorded,1843.0,1.0,11.0,head of family,not surveyed,False,False,True,True
+N66,Newnansville,66,40,Nicholas Tuttle,no outcome recorded,no outcome recorded,1842.0,11.0,14.0,head of family,not surveyed,False,False,True,True
+N67,Newnansville,67,40,William Clifton,no outcome recorded,no outcome recorded,1843.0,1.0,11.0,head of family,surveyed,False,False,True,True
+N68,Newnansville,68,40,Berryan Harvull,no outcome recorded,no outcome recorded,1843.0,1.0,14.0,single man,not surveyed,False,False,True,True
+N69,Newnansville,69,40,Robert Harvull,no outcome recorded,no outcome recorded,1843.0,1.0,14.0,head of family,surveyed,False,False,True,True
+N70,Newnansville,70,40,James Turner,no outcome recorded,no outcome recorded,1843.0,1.0,14.0,single man,surveyed,False,False,True,True
+N71,Newnansville,71,40,James Turner,failed to prove settlement in one year,annulled or cancelled,1843.0,1.0,14.0,single man,not surveyed,True,False,True,True
+N72,Newnansville,72,40,Lewis Microukie,no outcome recorded,no outcome recorded,1843.0,1.0,14.0,single man,surveyed,False,False,True,True
+N73,Newnansville,73,40,William Daniels,no outcome recorded,no outcome recorded,1842.0,12.0,14.0,single man,surveyed,False,False,True,True
+N74,Newnansville,74,40,Wiley Daniels,no outcome recorded,no outcome recorded,1842.0,12.0,14.0,head of family,surveyed,False,False,True,True
+N75,Newnansville,75,40,Abraham Geiger,no outcome recorded,no outcome recorded,1842.0,11.0,4.0,head of family,surveyed,False,False,True,True
+N76,Newnansville,76,40,Abraham E. Geiger,no outcome recorded,no outcome recorded,1843.0,1.0,16.0,single man,not surveyed,False,False,True,True
+N77,Newnansville,77,40,William D. Grimes,annulled,annulled or cancelled,1842.0,10.0,28.0,unknown,not surveyed,False,True,False,True
+N78,Newnansville,78,40,William D. Bouldin,no outcome recorded,no outcome recorded,1843.0,1.0,16.0,head of family,not surveyed,False,False,True,True
+N79,Newnansville,79,40,Jacob Burgar,no outcome recorded,no outcome recorded,1843.0,1.0,14.0,single man,not surveyed,False,False,True,True
+N80,Newnansville,80,40,Odet Philippe,sold,sold,1842.0,11.0,1.0,head of family,surveyed,False,False,False,False
+N81,Newnansville,81,40,David Whimster,no outcome recorded,no outcome recorded,1842.0,11.0,17.0,head of family,surveyed,False,False,True,True
+N82,Newnansville,82,40,Samuel H. Starr,no outcome recorded,no outcome recorded,1842.0,12.0,20.0,head of family,not surveyed,False,False,True,True
+N83,Newnansville,83,40,William W. Tucker,no outcome recorded,no outcome recorded,1842.0,12.0,6.0,single man,surveyed,False,False,True,True
+N84,Newnansville,84,41,Lewis Bell,no outcome recorded,no outcome recorded,1842.0,11.0,18.0,head of family,not surveyed,False,False,True,True
+N85,Newnansville,85,41,Henry Lindsey,no outcome recorded,no outcome recorded,1842.0,11.0,1.0,head of family,not surveyed,False,False,True,True
+N86,Newnansville,86,41,Mary Ann Garrason,no outcome recorded,no outcome recorded,1842.0,12.0,12.0,head of family,not surveyed,False,False,True,True
+N87,Newnansville,87,41,Joseph N. Garrason,no outcome recorded,no outcome recorded,1842.0,12.0,17.0,single man,surveyed,False,False,True,True
+N88,Newnansville,88,41,Weldon M. Garrason,no outcome recorded,no outcome recorded,1842.0,12.0,3.0,single man,surveyed,False,False,True,True
+N89,Newnansville,89,41,William Cooley,no outcome recorded,no outcome recorded,1842.0,12.0,15.0,head of family,surveyed,False,False,True,True
+N90,Newnansville,90,41,Albie E. Cooley,no outcome recorded,no outcome recorded,1842.0,12.0,17.0,head of family,surveyed,False,False,True,True
+N91,Newnansville,91,41,James Piles,no outcome recorded,no outcome recorded,1842.0,11.0,7.0,head of family,surveyed,False,False,True,True
+N92,Newnansville,92,41,John G. Tiner,no outcome recorded,no outcome recorded,1842.0,11.0,21.0,head of family,surveyed,False,False,True,True
+N93,Newnansville,93,41,Thomas C. Kettles,no outcome recorded,no outcome recorded,1843.0,1.0,21.0,single man,surveyed,False,False,True,True
+N94,Newnansville,94,41,Elizabeth B. Standley,no outcome recorded,no outcome recorded,1843.0,1.0,2.0,head of family,surveyed,False,False,True,True
+N95,Newnansville,95,41,Isaac Conyers,no outcome recorded,no outcome recorded,1843.0,1.0,21.0,head of family,surveyed,False,False,True,True
+N96,Newnansville,96,41,Littleberry Branch,no outcome recorded,no outcome recorded,1842.0,12.0,27.0,head of family,not surveyed,False,False,True,True
+N97,Newnansville,97,41,Richard M. Ratcliffe,rejected,rejected or refused,1842.0,12.0,14.0,unknown,unknown,False,False,False,False
+N98,Newnansville,98,41,William Butler,no outcome recorded,no outcome recorded,1843.0,1.0,23.0,single man,not surveyed,False,False,True,True
+N99,Newnansville,99,41,Leonard B. Tyner,no outcome recorded,no outcome recorded,1843.0,1.0,23.0,head of family,surveyed,False,False,True,True
+N100,Newnansville,100,41,Charles Goodrich,no outcome recorded,no outcome recorded,1842.0,12.0,17.0,head of family,not surveyed,False,False,True,True
+N101,Newnansville,101,41,James McLeod,sold,sold,1842.0,12.0,14.0,head of family,surveyed,False,False,False,False
+N102,Newnansville,102,41,William McKinney,no outcome recorded,no outcome recorded,1842.0,12.0,23.0,head of family,surveyed,False,False,True,True
+N103,Newnansville,103,41,John Boyet,no outcome recorded,no outcome recorded,1843.0,1.0,2.0,head of family,surveyed,False,False,True,True
+N104,Newnansville,104,41,John R. Beggs,no outcome recorded,no outcome recorded,1843.0,1.0,23.0,head of family,surveyed,False,False,True,True
+N105,Newnansville,105,41,Arthur A. Baker,no outcome recorded,no outcome recorded,1842.0,12.0,13.0,single man,not surveyed,False,False,True,True
+N106,Newnansville,106,41,Henry Campbell,no outcome recorded,no outcome recorded,1842.0,12.0,14.0,head of family,surveyed,False,False,True,True
+N107,Newnansville,107,41,Christian M. Brown,no outcome recorded,no outcome recorded,1843.0,1.0,2.0,head of family,not surveyed,False,False,True,True
+N108,Newnansville,108,41,James Hope,no outcome recorded,no outcome recorded,1842.0,12.0,29.0,head of family,surveyed,False,False,True,True
+N109,Newnansville,109,41,Andrew A. Crum,no outcome recorded,no outcome recorded,1842.0,12.0,14.0,head of family,not surveyed,False,False,True,True
+N110,Newnansville,110,41,Nelly Houston,rejected,rejected or refused,1843.0,1.0,21.0,single man,not surveyed,False,False,False,False
+N111,Newnansville,111,41,James A. Boyet,no outcome recorded,no outcome recorded,1843.0,1.0,2.0,head of family,surveyed,False,False,True,True
+N112,Newnansville,112,41,James Robinson,no outcome recorded,no outcome recorded,1843.0,1.0,12.0,single man,not surveyed,False,False,True,True
+N113,Newnansville,113,41,George W. Bair,no outcome recorded,no outcome recorded,1843.0,1.0,2.0,head of family,not surveyed,False,False,True,True
+N114,Newnansville,114,41,Henry W. Bair,no outcome recorded,no outcome recorded,1843.0,1.0,7.0,head of family,not surveyed,False,False,True,True
+N115,Newnansville,115,41,Richard Wiggins,no outcome recorded,no outcome recorded,1843.0,1.0,2.0,head of family,surveyed,False,False,True,True
+N116,Newnansville,116,41,Littleberry Harville,no outcome recorded,no outcome recorded,1843.0,1.0,12.0,single man,not surveyed,False,False,True,True
+N117,Newnansville,117,41,William Davis,no outcome recorded,no outcome recorded,1843.0,1.0,2.0,head of family,not surveyed,False,False,True,True
+N118,Newnansville,118,41,Joseph Carr,no outcome recorded,no outcome recorded,1843.0,1.0,23.0,single man,surveyed,False,False,True,True
+N119,Newnansville,119,41,John H. Cope,no outcome recorded,no outcome recorded,1843.0,1.0,23.0,head of family,not surveyed,False,False,True,True
+N120,Newnansville,120,41,John Wiggins,no outcome recorded,no outcome recorded,1843.0,1.0,3.0,head of family,not surveyed,False,False,True,True
+N121,Newnansville,121,41,Daniel Wiggins,no outcome recorded,no outcome recorded,1843.0,1.0,2.0,head of family,not surveyed,False,False,True,True
+N122,Newnansville,122,41,Etheldred Wiggins,no outcome recorded,no outcome recorded,1843.0,1.0,23.0,head of family,surveyed,False,False,True,True
+N123,Newnansville,123,41,"Edward Boyet, jr.",no outcome recorded,no outcome recorded,1843.0,1.0,23.0,head of family,surveyed,False,False,True,True
+N124,Newnansville,124,41,Stephen P. Hope,no outcome recorded,no outcome recorded,1843.0,1.0,7.0,head of family,not surveyed,False,False,True,True
+N125,Newnansville,125,41,"Edward Boyet, sen.",no outcome recorded,no outcome recorded,1843.0,1.0,4.0,head of family,surveyed,False,False,True,True
+N126,Newnansville,126,41,A. H. Morse,no outcome recorded,no outcome recorded,1842.0,11.0,29.0,head of family,not surveyed,False,False,True,True
+N127,Newnansville,127,41,Nathaniel P. Hunter,no outcome recorded,no outcome recorded,1843.0,1.0,13.0,head of family,not surveyed,False,False,True,True
+N128,Newnansville,128,41,David B. Turner,no outcome recorded,no outcome recorded,1842.0,12.0,5.0,head of family,not surveyed,False,False,True,True
+N129,Newnansville,129,41,William Hope,no outcome recorded,no outcome recorded,1842.0,12.0,7.0,head of family,surveyed,False,False,True,True
+N130,Newnansville,130,41,Richard L. Garrason,no outcome recorded,no outcome recorded,1842.0,12.0,14.0,single man,surveyed,False,False,True,True
+N131,Newnansville,131,41,David D. Crum,no outcome recorded,no outcome recorded,1842.0,12.0,7.0,single man,surveyed,False,False,True,True
+N132,Newnansville,132,41,James Baker,no outcome recorded,no outcome recorded,1842.0,12.0,23.0,head of family,surveyed,False,False,True,True
+N133,Newnansville,133,41,J. W. Riggs,no outcome recorded,no outcome recorded,1842.0,12.0,3.0,single man,surveyed,False,False,True,True
+N134,Newnansville,134,41,John B. Allen,no outcome recorded,no outcome recorded,1842.0,12.0,3.0,single man,surveyed,False,False,True,True
+N135,Newnansville,135,41,George D. Dykes,no outcome recorded,no outcome recorded,1842.0,12.0,6.0,single man,surveyed,False,False,True,True
+N136,Newnansville,136,41,William Taylor,no outcome recorded,no outcome recorded,1842.0,12.0,13.0,head of family,surveyed,False,False,True,True
+N137,Newnansville,137,41,Joseph Eaton,no outcome recorded,no outcome recorded,1842.0,12.0,14.0,single man,not surveyed,False,False,True,True
+N138,Newnansville,138,41,David Russell,no outcome recorded,no outcome recorded,1842.0,11.0,28.0,single man,surveyed,False,False,True,True
+N139,Newnansville,139,41,Francis Matthews,rejected,rejected or refused,1843.0,1.0,13.0,head of family,surveyed,False,False,False,False
+N140,Newnansville,140,41,Patrick McFeeley,no outcome recorded,no outcome recorded,1843.0,1.0,23.0,single man,surveyed,False,False,True,True
+N141,Newnansville,141,41,John A. Beggs,no outcome recorded,no outcome recorded,1843.0,1.0,23.0,single man,not surveyed,False,False,True,True
+N142,Newnansville,142,41,John E. Johnson,annulled,annulled or cancelled,1843.0,1.0,23.0,single man,not surveyed,False,True,False,True
+N143,Newnansville,143,41,Samuel Eiger,no outcome recorded,no outcome recorded,1843.0,1.0,17.0,head of family,surveyed,False,False,True,True
+N144,Newnansville,144,41,Elizabeth Hobkirk,no outcome recorded,no outcome recorded,1843.0,1.0,17.0,head of family,surveyed,False,False,True,True
+N145,Newnansville,145,41,James Long,no outcome recorded,no outcome recorded,1843.0,1.0,23.0,head of family,surveyed,False,False,True,True
+N146,Newnansville,146,41,John J. Branch,no outcome recorded,no outcome recorded,1843.0,1.0,16.0,head of family,not surveyed,False,False,True,True
+N147,Newnansville,147,41,John G. Swan,no outcome recorded,no outcome recorded,1843.0,1.0,21.0,single man,not surveyed,False,False,True,True
+N148,Newnansville,148,41,John E. Harville,no outcome recorded,no outcome recorded,1842.0,11.0,14.0,head of family,surveyed,False,False,True,True
+N149,Newnansville,149,41,Elijah Tucker,no outcome recorded,no outcome recorded,1843.0,1.0,21.0,head of family,not surveyed,False,False,True,True
+N150,Newnansville,150,41,Thomas W. Piles,annulled,annulled or cancelled,1843.0,1.0,24.0,unknown,not surveyed,False,True,False,True
+N151,Newnansville,151,41,John Harrel,no outcome recorded,no outcome recorded,1843.0,1.0,26.0,head of family,surveyed,False,False,True,True
+N152,Newnansville,152,41,Chesley D. Hill,no outcome recorded,no outcome recorded,1843.0,1.0,26.0,head of family,surveyed,False,False,True,True
+N153,Newnansville,153,41,Thomas Brooks,no outcome recorded,no outcome recorded,1842.0,11.0,14.0,head of family,surveyed,False,False,True,True
+N154,Newnansville,154,41,Asaphina Clifton,no outcome recorded,no outcome recorded,1843.0,1.0,21.0,head of family,surveyed,False,False,True,True
+N155,Newnansville,155,41,William M. Stinfeil,sold,sold,1843.0,1.0,10.0,single man,surveyed,False,False,False,False
+N156,Newnansville,156,41,David A. McDavid,no outcome recorded,no outcome recorded,1843.0,1.0,23.0,head of family,not surveyed,False,False,True,True
+N157,Newnansville,157,41,Samuel B. March,no outcome recorded,no outcome recorded,1843.0,1.0,26.0,single man,not surveyed,False,False,True,True
+N158,Newnansville,158,41,Edward Norton,no outcome recorded,no outcome recorded,1843.0,1.0,27.0,head of family,surveyed,False,False,True,True
+N159,Newnansville,159,41,William E. Tyner,no outcome recorded,no outcome recorded,1843.0,1.0,27.0,head of family,surveyed,False,False,True,True
+N160,Newnansville,160,41,Christopher H. Edwards,no outcome recorded,no outcome recorded,1843.0,1.0,25.0,head of family,not surveyed,False,False,True,True
+N161,Newnansville,161,41,John M. Bridgers,annulled,annulled or cancelled,1843.0,1.0,27.0,single man,not surveyed,False,True,False,True
+N162,Newnansville,162,41,James C. Howren,failed to prove settlement in one year,annulled or cancelled,1843.0,1.0,27.0,head of family,unknown,True,False,True,True
+N163,Newnansville,163,41,John Watterson,no outcome recorded,no outcome recorded,1842.0,11.0,11.0,single man,surveyed,False,False,True,True
+N164,Newnansville,164,41,Frederick F.,no outcome recorded,no outcome recorded,1843.0,1.0,2.0,single man,surveyed,False,False,True,True
+N165,Newnansville,165,41,John Craig,no outcome recorded,no outcome recorded,1842.0,11.0,15.0,single man,surveyed,False,False,True,True
+N166,Newnansville,166,41,Thomas Peterson,no outcome recorded,no outcome recorded,1842.0,11.0,28.0,single man,surveyed,False,False,True,True
+N167,Newnansville,167,41,George Morris,no outcome recorded,no outcome recorded,1842.0,11.0,2.0,single man,not surveyed,False,False,True,True
+N168,Newnansville,168,41,Henry Peterson,no outcome recorded,no outcome recorded,1842.0,11.0,28.0,single man,not surveyed,False,False,True,True
+N169,Newnansville,169,41,George Frier,no outcome recorded,no outcome recorded,1843.0,1.0,12.0,head of family,surveyed,False,False,True,True
+N170,Newnansville,170,41,John McNeill,no outcome recorded,no outcome recorded,1843.0,1.0,28.0,head of family,not surveyed,False,False,True,True
+N171,Newnansville,171,41,Levi Collar,no outcome recorded,no outcome recorded,1842.0,11.0,25.0,head of family,not surveyed,False,False,True,True
+N172,Newnansville,172,41,Daniel J. Thomas,no outcome recorded,no outcome recorded,1842.0,11.0,19.0,head of family,surveyed,False,False,True,True
+N173,Newnansville,173,41,Milton J. Buffum,no outcome recorded,no outcome recorded,1843.0,1.0,25.0,single man,surveyed,False,False,True,True
+N174,Newnansville,174,41,Zebulon Rudolph,no outcome recorded,no outcome recorded,1843.0,1.0,25.0,single man,not surveyed,False,False,True,True
+N175,Newnansville,175,41,Wylie L. W. Clarke,no outcome recorded,no outcome recorded,1842.0,12.0,27.0,single man,not surveyed,False,False,True,True
+N176,Newnansville,176,41,Cornelius Barber,no outcome recorded,no outcome recorded,1842.0,12.0,14.0,head of family,surveyed,False,False,True,True
+N177,Newnansville,177,41,John G. Tiner,no outcome recorded,no outcome recorded,1842.0,12.0,20.0,head of family,surveyed,False,False,True,True
+N178,Newnansville,178,41,James Hall,rejected,rejected or refused,1842.0,12.0,30.0,head of family,surveyed,False,False,False,False
+N179,Newnansville,179,41,Thomas Chave,sold,sold,1842.0,12.0,30.0,single man,surveyed,False,False,False,False
+N180,Newnansville,180,41,William H. Bleach,no outcome recorded,no outcome recorded,1842.0,12.0,31.0,head of family,surveyed,False,False,True,True
+N181,Newnansville,181,41,"John Bleach, jr.",no outcome recorded,no outcome recorded,1842.0,12.0,31.0,head of family,surveyed,False,False,True,True
+N182,Newnansville,182,41,"John Bleach, sen.",no outcome recorded,no outcome recorded,1843.0,1.0,24.0,head of family,surveyed,False,False,True,True
+N183,Newnansville,183,41,James Bleach,no outcome recorded,no outcome recorded,1843.0,1.0,30.0,head of family,surveyed,False,False,True,True
+N184,Newnansville,184,41,Willis Bleach,no outcome recorded,no outcome recorded,1843.0,1.0,31.0,head of family,surveyed,False,False,True,True
+N185,Newnansville,185,41,Clement Tiner,no outcome recorded,no outcome recorded,1843.0,1.0,31.0,single man,surveyed,False,False,True,True
+N186,Newnansville,186,41,Warren Harville,no outcome recorded,no outcome recorded,1843.0,1.0,19.0,head of family,surveyed,False,False,True,True
+N187,Newnansville,187,41,Council Stokes,no outcome recorded,no outcome recorded,1843.0,1.0,31.0,head of family,surveyed,False,False,True,True
+N188,Newnansville,188,41,Samuel Johnson,annulled,annulled or cancelled,1843.0,2.0,18.0,single man,not surveyed,False,True,False,True
+N189,Newnansville,189,41,"Lew. Mallet Prevost, jr",annulled,annulled or cancelled,1843.0,3.0,2.0,unknown,not surveyed,False,True,False,True
+N190,Newnansville,190,41,David Cason,failed to prove settlement in one year,annulled or cancelled,1843.0,3.0,7.0,single man,unknown,True,False,True,True
+N191,Newnansville,191,41,"William Curry, sen",no outcome recorded,no outcome recorded,1842.0,11.0,22.0,single man,surveyed,False,False,True,True
+N192,Newnansville,192,42,Jesse D. Dykes.,failed to prove settlement in one year,annulled or cancelled,1842.0,11.0,22.0,head of family,unknown,True,False,True,True
+N193,Newnansville,193,42,James Blitch.,no outcome recorded,no outcome recorded,1842.0,11.0,3.0,head of family,surveyed,False,False,True,True
+N194,Newnansville,194,42,George J. Curry.,no outcome recorded,no outcome recorded,1843.0,2.0,21.0,single man,surveyed,False,False,True,True
+N195,Newnansville,195,42,"William Curry, jr.",failed to prove settlement in one year,annulled or cancelled,1843.0,1.0,17.0,single man,unknown,True,False,True,True
+N196,Newnansville,196,42,George Rawls.,failed to prove settlement in one year,annulled or cancelled,1843.0,2.0,21.0,single man,unknown,True,False,True,True
+N197,Newnansville,197,42,George Tison.,no outcome recorded,no outcome recorded,1842.0,11.0,22.0,head of family,surveyed,False,False,True,True
+N198,Newnansville,198,42,Robert Hendry.,no outcome recorded,no outcome recorded,1843.0,3.0,3.0,head of family,not surveyed,False,False,True,True
+N199,Newnansville,199,42,William H. Hendry.,no outcome recorded,no outcome recorded,1843.0,2.0,20.0,single man,not surveyed,False,False,True,True
+N200,Newnansville,200,42,Nathaniel M. Moody.,no outcome recorded,no outcome recorded,1843.0,2.0,3.0,head of family,not surveyed,False,False,True,True
+N201,Newnansville,201,42,Morgan Mizell.,no outcome recorded,no outcome recorded,1843.0,2.0,3.0,single man,not surveyed,False,False,True,True
+N202,Newnansville,202,42,Henry Goodrich.,annulled,annulled or cancelled,1843.0,2.0,3.0,single man,not surveyed,False,True,False,True
+N203,Newnansville,203,42,John Watterson.,annulled,annulled or cancelled,1843.0,3.0,3.0,single man,not surveyed,False,True,False,True
+N204,Newnansville,204,42,John Mobly.,no outcome recorded,no outcome recorded,1843.0,3.0,2.0,head of family,not surveyed,False,False,True,True
+N205,Newnansville,205,42,John J. Bird.,no outcome recorded,no outcome recorded,1843.0,3.0,4.0,head of family,not surveyed,False,False,True,True
+N206,Newnansville,206,42,Philemon Hall.,no outcome recorded,no outcome recorded,1843.0,1.0,17.0,head of family,not surveyed,False,False,True,True
+N207,Newnansville,207,42,Solomon Hall.,no outcome recorded,no outcome recorded,1843.0,2.0,20.0,head of family,not surveyed,False,False,True,True
+N208,Newnansville,208,42,Esther Weeks.,no outcome recorded,no outcome recorded,1843.0,3.0,4.0,head of family,not surveyed,False,False,True,True
+N209,Newnansville,209,42,Levi Wright.,no outcome recorded,no outcome recorded,1843.0,2.0,8.0,head of family,not surveyed,False,False,True,True
+N210,Newnansville,210,42,Paul Richey.,no outcome recorded,no outcome recorded,1843.0,3.0,1.0,single man,not surveyed,False,False,True,True
+N211,Newnansville,211,42,Philip Helles.,no outcome recorded,no outcome recorded,1843.0,3.0,4.0,single man,not surveyed,False,False,True,True
+N212,Newnansville,212,42,C. E. Luiker.,no outcome recorded,no outcome recorded,1843.0,3.0,4.0,single man,not surveyed,False,False,True,True
+N213,Newnansville,213,42,Herman Lerakes.,no outcome recorded,no outcome recorded,1843.0,3.0,4.0,single man,not surveyed,False,False,True,True
+N214,Newnansville,214,42,Gabriel Reiss.,no outcome recorded,no outcome recorded,1843.0,2.0,24.0,head of family,not surveyed,False,False,True,True
+N215,Newnansville,215,42,Alexander Davis.,no outcome recorded,no outcome recorded,1843.0,2.0,15.0,head of family,not surveyed,False,False,True,True
+N216,Newnansville,216,42,Goulds-b M. Hayman.,no outcome recorded,no outcome recorded,1843.0,1.0,21.0,single man,surveyed,False,False,True,True
+N217,Newnansville,217,42,Seaborn D. Garrison.,no outcome recorded,no outcome recorded,1843.0,2.0,25.0,single man,surveyed,False,False,True,True
+N218,Newnansville,218,42,David Hope.,no outcome recorded,no outcome recorded,1843.0,1.0,18.0,head of family,not surveyed,False,False,True,True
+N219,Newnansville,219,42,Jacob Wells.,no outcome recorded,no outcome recorded,1842.0,12.0,5.0,head of family,surveyed,False,False,True,True
+N220,Newnansville,220,42,George P. Canova.,no outcome recorded,no outcome recorded,1843.0,2.0,28.0,head of family,not surveyed,False,False,True,True
+N221,Newnansville,221,42,John J. Selph.,no outcome recorded,no outcome recorded,1842.0,12.0,8.0,head of family,not surveyed,False,False,True,True
+N222,Newnansville,222,42,James H. Selph.,no outcome recorded,no outcome recorded,1843.0,1.0,27.0,head of family,surveyed,False,False,True,True
+N223,Newnansville,223,42,Thomas Fagan.,no outcome recorded,no outcome recorded,1843.0,2.0,21.0,head of family,not surveyed,False,False,True,True
+N224,Newnansville,224,42,Daniel Fagan.,no outcome recorded,no outcome recorded,1843.0,1.0,14.0,head of family,surveyed,False,False,True,True
+N225,Newnansville,225,42,Robert E. Osmun.,no outcome recorded,no outcome recorded,1843.0,1.0,14.0,single man,surveyed,False,False,True,True
+N226,Newnansville,226,42,John Fagan.,no outcome recorded,no outcome recorded,1843.0,2.0,21.0,single man,not surveyed,False,False,True,True
+N227,Newnansville,227,42,Patrick Hagan.,no outcome recorded,no outcome recorded,1843.0,2.0,9.0,single man,not surveyed,False,False,True,True
+N228,Newnansville,228,42,Robert D. Hagan.,no outcome recorded,no outcome recorded,1843.0,1.0,18.0,single man,not surveyed,False,False,True,True
+N229,Newnansville,229,42,Philip Faust.,no outcome recorded,no outcome recorded,1843.0,2.0,23.0,head of family,not surveyed,False,False,True,True
+N230,Newnansville,230,42,Francis Faust.,no outcome recorded,no outcome recorded,1843.0,2.0,18.0,head of family,not surveyed,False,False,True,True
+N231,Newnansville,231,42,William Nolte.,no outcome recorded,no outcome recorded,1843.0,2.0,23.0,single man,not surveyed,False,False,True,True
+N232,Newnansville,232,42,James H. Lytle.,no outcome recorded,no outcome recorded,1843.0,2.0,27.0,head of family,not surveyed,False,False,True,True
+N233,Newnansville,233,42,David Reinhartt.,sold,sold,1843.0,2.0,6.0,head of family,surveyed,False,False,False,False
+N234,Newnansville,234,42,Ludwig A. Reinhartt.,no outcome recorded,no outcome recorded,1843.0,2.0,6.0,single man,surveyed,False,False,True,True
+N235,Newnansville,235,42,Peter K. Baillie.,no outcome recorded,no outcome recorded,1843.0,2.0,18.0,head of family,not surveyed,False,False,True,True
+N236,Newnansville,236,42,Patrick Magee.,no outcome recorded,no outcome recorded,1843.0,2.0,6.0,head of family,not surveyed,False,False,True,True
+N237,Newnansville,237,42,Matthews Mickler.,no outcome recorded,no outcome recorded,1843.0,2.0,6.0,head of family,not surveyed,False,False,True,True
+N238,Newnansville,238,42,John G. Reardon.,no outcome recorded,no outcome recorded,1843.0,1.0,26.0,single man,surveyed,False,False,True,True
+N239,Newnansville,239,42,Robert Jackson.,no outcome recorded,no outcome recorded,1842.0,12.0,7.0,head of family,not surveyed,False,False,True,True
+N240,Newnansville,240,42,Robert P. Perry.,no outcome recorded,no outcome recorded,1843.0,2.0,24.0,single man,not surveyed,False,False,True,True
+N241,Newnansville,241,42,Samuel Weeks.,no outcome recorded,no outcome recorded,1843.0,2.0,14.0,single man,surveyed,False,False,True,True
+N242,Newnansville,242,42,Daniel Harrell.,no outcome recorded,no outcome recorded,1843.0,2.0,24.0,single man,surveyed,False,False,True,True
+N243,Newnansville,243,42,Benjamin Grantham.,no outcome recorded,no outcome recorded,1843.0,2.0,8.0,single man,surveyed,False,False,True,True
+N244,Newnansville,244,42,Fred. C. Humphreys.,no outcome recorded,no outcome recorded,1843.0,3.0,8.0,single man,not surveyed,False,False,True,True
+N245,Newnansville,245,42,Alexander Warrall.,no outcome recorded,no outcome recorded,1843.0,3.0,6.0,single man,not surveyed,False,False,True,True
+N246,Newnansville,246,42,William Jackson.,no outcome recorded,no outcome recorded,1843.0,3.0,4.0,head of family,not surveyed,False,False,True,True
+N247,Newnansville,247,42,William J. Turner.,annulled,annulled or cancelled,1843.0,3.0,8.0,unknown,surveyed,False,True,False,True
+N248,Newnansville,248,42,John Bassett.,no outcome recorded,no outcome recorded,1843.0,2.0,10.0,head of family,surveyed,False,False,True,True
+N249,Newnansville,249,42,Peter W. Law.,no outcome recorded,no outcome recorded,1843.0,2.0,8.0,head of family,not surveyed,False,False,True,True
+N250,Newnansville,250,42,Sterling McCarty.,no outcome recorded,no outcome recorded,1843.0,2.0,8.0,head of family,not surveyed,False,False,True,True
+N251,Newnansville,251,42,Edward S. Aldrich.,no outcome recorded,no outcome recorded,1843.0,3.0,8.0,head of family,not surveyed,False,False,True,True
+N252,Newnansville,252,42,Levi Pearce.,no outcome recorded,no outcome recorded,1843.0,2.0,17.0,head of family,not surveyed,False,False,True,True
+N253,Newnansville,253,42,Benjamin Moody.,no outcome recorded,no outcome recorded,1843.0,2.0,9.0,head of family,not surveyed,False,False,True,True
+N254,Newnansville,254,42,Benjamin Warren.,no outcome recorded,no outcome recorded,1843.0,2.0,9.0,head of family,not surveyed,False,False,True,True
+N255,Newnansville,255,42,Joshua Stafford.,no outcome recorded,no outcome recorded,1843.0,3.0,1.0,head of family,surveyed,False,False,True,True
+N256,Newnansville,256,42,William E. Jones.,no outcome recorded,no outcome recorded,1843.0,3.0,10.0,head of family,not surveyed,False,False,True,True
+N257,Newnansville,257,42,Thomas B. Jones.,no outcome recorded,no outcome recorded,1843.0,3.0,10.0,head of family,not surveyed,False,False,True,True
+N258,Newnansville,258,42,Lewis Jenkins.,no outcome recorded,no outcome recorded,1843.0,3.0,10.0,head of family,surveyed,False,False,True,True
+N259,Newnansville,259,42,Joseph W. Scott.,no outcome recorded,no outcome recorded,1843.0,1.0,24.0,head of family,not surveyed,False,False,True,True
+N260,Newnansville,260,42,Joseph H. Hull.,no outcome recorded,no outcome recorded,1843.0,3.0,9.0,head of family,not surveyed,False,False,True,True
+N261,Newnansville,261,42,Edmund Bird.,no outcome recorded,no outcome recorded,1843.0,1.0,23.0,head of family,not surveyed,False,False,True,True
+N262,Newnansville,262,42,David Murch.,annulled,annulled or cancelled,1843.0,1.0,26.0,single man,not surveyed,False,True,False,True
+N263,Newnansville,263,42,James C. Ballard.,no outcome recorded,no outcome recorded,1843.0,1.0,25.0,single man,surveyed,False,False,True,True
+N264,Newnansville,264,42,Jaspar Davis.,no outcome recorded,no outcome recorded,1843.0,2.0,15.0,head of family,not surveyed,False,False,True,True
+N265,Newnansville,265,42,Moses Curry.,no outcome recorded,no outcome recorded,1843.0,3.0,7.0,head of family,surveyed,False,False,True,True
+N266,Newnansville,266,42,William Piles.,no outcome recorded,no outcome recorded,1843.0,3.0,10.0,head of family,surveyed,False,False,True,True
+N267,Newnansville,267,42,Henry Hayman.,no outcome recorded,no outcome recorded,1843.0,2.0,23.0,head of family,not surveyed,False,False,True,True
+N268,Newnansville,268,42,John G. Dampcer.,failed to prove settlement in one year,annulled or cancelled,1843.0,3.0,10.0,head of family,not surveyed,True,False,True,True
+N269,Newnansville,269,42,James Bevill.,failed to prove settlement in one year,annulled or cancelled,1843.0,3.0,10.0,head of family,not surveyed,True,False,True,True
+N270,Newnansville,270,42,Theophilus J. Casey.,no outcome recorded,no outcome recorded,1843.0,2.0,15.0,single man,not surveyed,False,False,True,True
+N271,Newnansville,271,42,Daniel M. McLeod.,no outcome recorded,no outcome recorded,1843.0,3.0,7.0,head of family,surveyed,False,False,True,True
+N272,Newnansville,272,42,David Bruton.,no outcome recorded,no outcome recorded,1843.0,2.0,2.0,head of family,surveyed,False,False,True,True
+N273,Newnansville,273,42,Asa M. Perry.,no outcome recorded,no outcome recorded,1843.0,3.0,11.0,head of family,not surveyed,False,False,True,True
+N274,Newnansville,274,42,James Imrie.,no outcome recorded,no outcome recorded,1843.0,3.0,11.0,head of family,not surveyed,False,False,True,True
+N275,Newnansville,275,42,Wiley C. Ballard.,no outcome recorded,no outcome recorded,1843.0,3.0,11.0,head of family,not surveyed,False,False,True,True
+N276,Newnansville,276,42,Lewis Ballard.,no outcome recorded,no outcome recorded,1843.0,3.0,11.0,head of family,surveyed,False,False,True,True
+N277,Newnansville,277,42,Mary Hall.,failed to prove settlement in one year,annulled or cancelled,1843.0,2.0,22.0,head of family,not surveyed,True,False,True,True
+N278,Newnansville,278,42,Warren Hall.,annulled,annulled or cancelled,1843.0,2.0,13.0,head of family,not surveyed,False,True,False,True
+N279,Newnansville,279,42,"East half of northeast quarter, and east half of northeast quarter of section 25, township 10, range 22.",annulled,annulled or cancelled,1843.0,2.0,13.0,unknown,unknown,False,True,False,True
+N280,Newnansville,280,42,William R. Hays.,no outcome recorded,no outcome recorded,1843.0,3.0,11.0,head of family,not surveyed,False,False,True,True
+N281,Newnansville,281,42,Goulds-b. Helvinson.,no outcome recorded,no outcome recorded,1843.0,3.0,14.0,single man,not surveyed,False,False,True,True
+N282,Newnansville,282,42,William T. Brown.,no outcome recorded,no outcome recorded,1843.0,2.0,7.0,head of family,surveyed,False,False,True,True
+N283,Newnansville,283,42,William Sykes.,no outcome recorded,no outcome recorded,1843.0,3.0,15.0,single man,surveyed,False,False,True,True
+N284,Newnansville,284,42,Thomas Donelly.,no outcome recorded,no outcome recorded,1843.0,3.0,17.0,single man,surveyed,False,False,True,True
+N285,Newnansville,285,42,John Scott.,no outcome recorded,no outcome recorded,1843.0,3.0,17.0,head of family,surveyed,False,False,True,True
+N286,Newnansville,286,42,William D. Freeman.,no outcome recorded,no outcome recorded,1843.0,3.0,17.0,head of family,not surveyed,False,False,True,True
+N287,Newnansville,287,42,Lambert Hays.,no outcome recorded,no outcome recorded,1843.0,3.0,17.0,head of family,not surveyed,False,False,True,True
+N288,Newnansville,288,42,Jeremiah B. Pearson.,no outcome recorded,no outcome recorded,1843.0,3.0,18.0,head of family,not surveyed,False,False,True,True
+N289,Newnansville,289,42,John Bates.,no outcome recorded,no outcome recorded,1843.0,3.0,18.0,single man,not surveyed,False,False,True,True
+N290,Newnansville,290,42,Parke Jones.,no outcome recorded,no outcome recorded,1843.0,3.0,18.0,head of family,not surveyed,False,False,True,True
+N291,Newnansville,291,42,Richard Howard.,annulled,annulled or cancelled,1843.0,2.0,9.0,head of family,not surveyed,False,True,False,True
+N292,Newnansville,292,42,William D. Mears.,failed to prove settlement in one year,annulled or cancelled,1843.0,2.0,18.0,head of family,not surveyed,True,False,True,True
+N293,Newnansville,293,42,J. W. Cathey.,failed to prove settlement in one year,annulled or cancelled,1843.0,3.0,15.0,single man,surveyed,True,False,True,True
+N294,Newnansville,294,42,Enoch Hollingsworth.,no outcome recorded,no outcome recorded,1843.0,3.0,24.0,head of family,surveyed,False,False,True,True
+N295,Newnansville,295,42,William B. Hooker.,no outcome recorded,no outcome recorded,1843.0,1.0,28.0,head of family,surveyed,False,False,True,True
+N296,Newnansville,296,42,John J. Hooker.,no outcome recorded,no outcome recorded,1843.0,2.0,17.0,single man,not surveyed,False,False,True,True
+N297,Newnansville,297,42,Joseph M. Suares.,no outcome recorded,no outcome recorded,1843.0,3.0,18.0,single man,not surveyed,False,False,True,True
+N299,Newnansville,299,43,Seth Howard.,no outcome recorded,no outcome recorded,1842.0,11.0,6.0,single man,surveyed,False,False,True,True
+N300,Newnansville,300,43,Hubert H. Brody,no outcome recorded,no outcome recorded,1843.0,1.0,5.0,single man,surveyed,False,False,True,True
+N301,Newnansville,301,43,William H. Shaw,no outcome recorded,no outcome recorded,1843.0,3.0,5.0,head of family,surveyed,False,False,True,True
+N302,Newnansville,302,43,James Glasgow,no outcome recorded,no outcome recorded,1843.0,3.0,6.0,single man,not surveyed,False,False,True,True
+N303,Newnansville,303,43,Maximo Hernandez.,no outcome recorded,no outcome recorded,1843.0,3.0,9.0,single man,not surveyed,False,False,True,True
+N304,Newnansville,304,43,Jane Collins,no outcome recorded,no outcome recorded,1843.0,1.0,6.0,single man,surveyed,False,False,True,True
+N305,Newnansville,305,43,John C. White.,no outcome recorded,no outcome recorded,1842.0,11.0,6.0,head of family,surveyed,False,False,True,True
+N306,Newnansville,306,43,Uriah Jenkner.,no outcome recorded,no outcome recorded,1842.0,11.0,19.0,single man,surveyed,False,False,True,True
+N307,Newnansville,307,43,John Davidson,no outcome recorded,no outcome recorded,1842.0,11.0,1.0,single man,not surveyed,False,False,True,True
+N308,Newnansville,308,43,William Eyles.,no outcome recorded,no outcome recorded,1843.0,2.0,5.0,head of family,surveyed,False,False,True,True
+N309,Newnansville,309,43,James Cundiff.,no outcome recorded,no outcome recorded,1843.0,2.0,25.0,single man,surveyed,False,False,True,True
+N310,Newnansville,310,43,Ezekiel Glazier.,no outcome recorded,no outcome recorded,1843.0,1.0,18.0,head of family,surveyed,False,False,True,True
+N311,Newnansville,311,43,Joseph A. Braden.,no outcome recorded,no outcome recorded,1843.0,3.0,12.0,head of family,surveyed,False,False,True,True
+N312,Newnansville,312,43,Hector W. Braden,no outcome recorded,no outcome recorded,1843.0,2.0,20.0,single man,surveyed,False,False,True,True
+N313,Newnansville,313,43,Henry Troutman.,no outcome recorded,no outcome recorded,1843.0,3.0,7.0,single man,not surveyed,False,False,True,True
+N314,Newnansville,314,43,Josiah Gates,no outcome recorded,no outcome recorded,1843.0,3.0,10.0,head of family,not surveyed,False,False,True,True
+N315,Newnansville,315,43,John Folleson.,no outcome recorded,no outcome recorded,1843.0,1.0,30.0,single man,surveyed,False,False,True,True
+N316,Newnansville,316,43,Samuel Reid.,no outcome recorded,no outcome recorded,1843.0,1.0,18.0,head of family,surveyed,False,False,True,True
+N317,Newnansville,317,43,Lot Gage.,no outcome recorded,no outcome recorded,1842.0,12.0,31.0,single man,not surveyed,False,False,True,True
+N318,Newnansville,318,43,William Delaney.,no outcome recorded,no outcome recorded,1842.0,11.0,18.0,single man,not surveyed,False,False,True,True
+N319,Newnansville,319,43,John Skidmore.,no outcome recorded,no outcome recorded,1843.0,2.0,15.0,head of family,surveyed,False,False,True,True
+N320,Newnansville,320,43,Jonathan Rea,sold,sold,1843.0,2.0,27.0,head of family,surveyed,False,False,False,False
+N321,Newnansville,321,43,Cotesworth L. Carruth.,no outcome recorded,no outcome recorded,1843.0,3.0,18.0,head of family,not surveyed,False,False,True,True
+N322,Newnansville,322,43,James C. Howren,no outcome recorded,no outcome recorded,1843.0,3.0,18.0,head of family,not surveyed,False,False,True,True
+N323,Newnansville,323,43,Samuel Geiger,no outcome recorded,no outcome recorded,1843.0,2.0,27.0,head of family,not surveyed,False,False,True,True
+N324,Newnansville,324,43,Ephraim T. McGehee.,no outcome recorded,no outcome recorded,1843.0,3.0,24.0,head of family,not surveyed,False,False,True,True
+N325,Newnansville,325,43,Edmund Lee.,no outcome recorded,no outcome recorded,1843.0,3.0,13.0,single man,not surveyed,False,False,True,True
+N326,Newnansville,326,43,John B. Allen.,no outcome recorded,no outcome recorded,1843.0,3.0,8.0,single man,surveyed,False,False,True,True
+N327,Newnansville,327,43,Seetwig French.,no outcome recorded,no outcome recorded,1843.0,2.0,14.0,single man,surveyed,False,False,True,True
+N328,Newnansville,328,43,Henry P. C. Wilson.,no outcome recorded,no outcome recorded,1843.0,3.0,23.0,single man,not surveyed,False,False,True,True
+N329,Newnansville,329,43,Elijah W. Carter.,no outcome recorded,no outcome recorded,1843.0,3.0,31.0,single man,not surveyed,False,False,True,True
+N330,Newnansville,330,43,William Carter.,no outcome recorded,no outcome recorded,1843.0,3.0,31.0,single man,not surveyed,False,False,True,True
+N331,Newnansville,331,43,Leodocius M. Neal.,failed to prove settlement in one year,annulled or cancelled,1843.0,4.0,3.0,single man,not surveyed,True,False,True,True
+N332,Newnansville,332,43,Cyprian T. Jenkins.,no outcome recorded,no outcome recorded,1843.0,3.0,11.0,single man,surveyed,False,False,True,True
+N333,Newnansville,333,43,Robert Jones.,no outcome recorded,no outcome recorded,1843.0,3.0,29.0,head of family,not surveyed,False,False,True,True
+N334,Newnansville,334,43,Cyprian T. Jenkins.,sold,sold,1843.0,3.0,18.0,head of family,surveyed,False,False,False,False
+N335,Newnansville,335,43,John Gardiner.,no outcome recorded,no outcome recorded,1843.0,3.0,24.0,head of family,surveyed,False,False,True,True
+N336,Newnansville,336,43,William H. Garrison.,no outcome recorded,no outcome recorded,1843.0,3.0,20.0,head of family,surveyed,False,False,True,True
+N337,Newnansville,337,43,Elijah R. Tucker.,no outcome recorded,no outcome recorded,1842.0,11.0,20.0,single man,not surveyed,False,False,True,True
+N338,Newnansville,338,43,Thomas P. Kelly.,no outcome recorded,no outcome recorded,1843.0,2.0,20.0,single man,surveyed,False,False,True,True
+N339,Newnansville,339,43,Adam Keill.,no outcome recorded,no outcome recorded,1843.0,3.0,17.0,single man,surveyed,False,False,True,True
+N340,Newnansville,340,43,Alexander C. Frihy,no outcome recorded,no outcome recorded,1843.0,3.0,10.0,head of family,surveyed,False,False,True,True
+N341,Newnansville,341,43,Moses Horne.,no outcome recorded,no outcome recorded,1843.0,3.0,11.0,head of family,surveyed,False,False,True,True
+N342,Newnansville,342,43,Samuel Geer.,no outcome recorded,no outcome recorded,1843.0,4.0,11.0,single man,not surveyed,False,False,True,True
+N343,Newnansville,343,43,James Weeks.,no outcome recorded,no outcome recorded,1843.0,3.0,17.0,head of family,not surveyed,False,False,True,True
+N344,Newnansville,344,43,Thomas Cason.,no outcome recorded,no outcome recorded,1843.0,3.0,13.0,head of family,surveyed,False,False,True,True
+N345,Newnansville,345,43,Abraham Knight.,no outcome recorded,no outcome recorded,1843.0,4.0,5.0,head of family,not surveyed,False,False,True,True
+N346,Newnansville,346,43,John Alvaris.,no outcome recorded,no outcome recorded,1843.0,4.0,12.0,single man,not surveyed,False,False,True,True
+N347,Newnansville,347,43,Augustus Steele.,annulled,annulled or cancelled,1843.0,2.0,27.0,unknown,not surveyed,False,True,False,True
+N348,Newnansville,348,43,John Baxter.,no outcome recorded,no outcome recorded,1843.0,3.0,13.0,head of family,surveyed,False,False,True,True
+N349,Newnansville,349,43,John C. Hope.,no outcome recorded,no outcome recorded,1843.0,3.0,15.0,head of family,surveyed,False,False,True,True
+N350,Newnansville,350,43,James Turner.,failed to prove settlement in one year,annulled or cancelled,1843.0,1.0,12.0,head of family,not surveyed,True,False,True,True
+N351,Newnansville,351,43,Wilson D. Turbiville.,no outcome recorded,no outcome recorded,1843.0,4.0,14.0,single man,surveyed,False,False,True,True
+N352,Newnansville,352,43,Charles A. Turbiville.,no outcome recorded,no outcome recorded,1843.0,4.0,17.0,single man,surveyed,False,False,True,True
+N353,Newnansville,353,43,Eugene P. Callet.,no outcome recorded,no outcome recorded,1843.0,3.0,29.0,single man,not surveyed,False,False,True,True
+N354,Newnansville,354,43,William W. Johnson.,no outcome recorded,no outcome recorded,1843.0,4.0,15.0,single man,surveyed,False,False,True,True
+N355,Newnansville,355,43,Absalom M. Joiner.,no outcome recorded,no outcome recorded,1843.0,4.0,17.0,head of family,surveyed,False,False,True,True
+N356,Newnansville,356,43,Simpson Johnson.,annulled,annulled or cancelled,1843.0,4.0,19.0,unknown,surveyed,False,True,False,True
+N357,Newnansville,357,43,Samuel L. Moore.,no outcome recorded,no outcome recorded,1843.0,1.0,1.0,single man,not surveyed,False,False,True,True
+N358,Newnansville,358,43,Joseph Elitz.,no outcome recorded,no outcome recorded,1843.0,3.0,15.0,single man,not surveyed,False,False,True,True
+N359,Newnansville,359,43,James Moore.,no outcome recorded,no outcome recorded,1843.0,3.0,20.0,single man,not surveyed,False,False,True,True
+N360,Newnansville,360,43,James A. Goff.,no outcome recorded,no outcome recorded,1843.0,3.0,30.0,head of family,not surveyed,False,False,True,True
+N361,Newnansville,361,43,Henry E. Purviance.,no outcome recorded,no outcome recorded,1843.0,3.0,7.0,single man,not surveyed,False,False,True,True
+N362,Newnansville,362,43,John S. Purviance.,no outcome recorded,no outcome recorded,1843.0,3.0,17.0,single man,surveyed,False,False,True,True
+N363,Newnansville,363,43,Lewis Audrion.,no outcome recorded,no outcome recorded,1843.0,3.0,18.0,head of family,not surveyed,False,False,True,True
+N364,Newnansville,364,43,David Monroe.,no outcome recorded,no outcome recorded,1843.0,4.0,17.0,head of family,surveyed,False,False,True,True
+N365,Newnansville,365,43,William Caruthers.,no outcome recorded,no outcome recorded,1843.0,4.0,18.0,head of family,surveyed,False,False,True,True
+N366,Newnansville,366,43,John Monroe.,no outcome recorded,no outcome recorded,1843.0,4.0,18.0,head of family,surveyed,False,False,True,True
+N367,Newnansville,367,43,James M. Bates.,no outcome recorded,no outcome recorded,1843.0,4.0,18.0,head of family,surveyed,False,False,True,True
+N368,Newnansville,368,43,Thomas W. Jones.,no outcome recorded,no outcome recorded,1843.0,4.0,18.0,head of family,surveyed,False,False,True,True
+N369,Newnansville,369,43,T. A. Caruthers.,no outcome recorded,no outcome recorded,1843.0,4.0,18.0,head of family,surveyed,False,False,True,True
+N370,Newnansville,370,43,Littleton Albritton.,no outcome recorded,no outcome recorded,1843.0,4.0,18.0,single man,surveyed,False,False,True,True
+N371,Newnansville,371,43,John T. Hull.,no outcome recorded,no outcome recorded,1843.0,4.0,18.0,single man,surveyed,False,False,True,True
+N372,Newnansville,372,43,Archibald Weeks.,no outcome recorded,no outcome recorded,1843.0,2.0,14.0,head of family,surveyed,False,False,True,True
+N373,Newnansville,373,43,James W. Piles.,no outcome recorded,no outcome recorded,1843.0,4.0,21.0,head of family,surveyed,False,False,True,True
+N374,Newnansville,374,43,John Johnson.,no outcome recorded,no outcome recorded,1843.0,4.0,20.0,head of family,surveyed,False,False,True,True
+N375,Newnansville,375,43,Moses Ellis.,no outcome recorded,no outcome recorded,1843.0,4.0,6.0,head of family,not surveyed,False,False,True,True
+N376,Newnansville,376,43,Zachariah Davis.,no outcome recorded,no outcome recorded,1843.0,4.0,22.0,head of family,surveyed,False,False,True,True
+N377,Newnansville,377,43,Rigdon Brown.,no outcome recorded,no outcome recorded,1842.0,12.0,1.0,head of family,surveyed,False,False,True,True
+N378,Newnansville,378,43,Joseph Howell.,no outcome recorded,no outcome recorded,1842.0,11.0,20.0,head of family,not surveyed,False,False,True,True
+N379,Newnansville,379,43,George Fojruth.,no outcome recorded,no outcome recorded,1843.0,2.0,20.0,single man,not surveyed,False,False,True,True
+N380,Newnansville,380,43,Louis Cardcewich.,no outcome recorded,no outcome recorded,1842.0,11.0,19.0,head of family,not surveyed,False,False,True,True
+N381,Newnansville,381,43,Samuel J. Hurlton.,no outcome recorded,no outcome recorded,1842.0,11.0,18.0,single man,not surveyed,False,False,True,True
+N382,Newnansville,382,43,John Alford.,no outcome recorded,no outcome recorded,1843.0,2.0,10.0,head of family,not surveyed,False,False,True,True
+N383,Newnansville,383,43,Wm. Thomas Barnes.,annulled,annulled or cancelled,1843.0,2.0,6.0,single man,surveyed,False,True,False,True
+N384,Newnansville,384,43,Thomas Barnes.,annulled,annulled or cancelled,1843.0,2.0,6.0,single man,surveyed,False,True,False,True
+N385,Newnansville,385,43,Robert F. Davis.,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,1.0,single man,not surveyed,True,False,True,True
+N386,Newnansville,386,43,John Davis.,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,1.0,single man,not surveyed,True,False,True,True
+N387,Newnansville,387,43,John T. Stewart.,no outcome recorded,no outcome recorded,1843.0,3.0,14.0,head of family,surveyed,False,False,True,True
+N388,Newnansville,388,43,John H. Haddock.,no outcome recorded,no outcome recorded,1843.0,3.0,2.0,head of family,not surveyed,False,False,True,True
+N389,Newnansville,389,43,Wm. F. G. Mills.,no outcome recorded,no outcome recorded,1843.0,2.0,20.0,head of family,not surveyed,False,False,True,True
+N390,Newnansville,390,43,Eli Gerdy.,no outcome recorded,no outcome recorded,1843.0,2.0,3.0,single man,not surveyed,False,False,True,True
+N391,Newnansville,391,43,Joseph P. Hale.,no outcome recorded,no outcome recorded,1843.0,3.0,14.0,head of family,surveyed,False,False,True,True
+N392,Newnansville,392,43,James Hall.,no outcome recorded,no outcome recorded,1843.0,3.0,3.0,single man,not surveyed,False,False,True,True
+N393,Newnansville,393,43,John A. Hall.,no outcome recorded,no outcome recorded,1843.0,5.0,4.0,single man,surveyed,False,False,True,True
+N394,Newnansville,394,43,John C. Harris.,no outcome recorded,no outcome recorded,1843.0,2.0,4.0,single man,not surveyed,False,False,True,True
+N395,Newnansville,395,43,Richard T. Harris.,no outcome recorded,no outcome recorded,1843.0,2.0,5.0,single man,not surveyed,False,False,True,True
+N396,Newnansville,396,43,William S. Harris.,no outcome recorded,no outcome recorded,1843.0,2.0,5.0,head of family,not surveyed,False,False,True,True
+N397,Newnansville,397,43,William W. Hall.,no outcome recorded,no outcome recorded,1843.0,1.0,21.0,single man,surveyed,False,False,True,True
+N398,Newnansville,398,43,William H. Mein.,no outcome recorded,no outcome recorded,1843.0,2.0,10.0,single man,surveyed,False,False,True,True
+N399,Newnansville,399,43,Michael Shultz.,no outcome recorded,no outcome recorded,1843.0,2.0,11.0,head of family,surveyed,False,False,True,True
+N400,Newnansville,400,43,Simeon Monroe.,no outcome recorded,no outcome recorded,1843.0,5.0,4.0,head of family,not surveyed,False,False,True,True
+N401,Newnansville,401,43,Anderson Williams.,no outcome recorded,no outcome recorded,1843.0,5.0,6.0,single man,not surveyed,False,False,True,True
+N402,Newnansville,402,43,Willoughby Whitten.,no outcome recorded,no outcome recorded,1843.0,5.0,8.0,head of family,not surveyed,False,False,True,True
+N403,Newnansville,403,43,Noah Whitten.,no outcome recorded,no outcome recorded,1843.0,5.0,8.0,head of family,not surveyed,False,False,True,True
+N404,Newnansville,404,43,David Cannon.,no outcome recorded,no outcome recorded,1843.0,5.0,8.0,head of family,not surveyed,False,False,True,True
+N405,Newnansville,405,43,Maxfield Whitten.,no outcome recorded,no outcome recorded,1843.0,5.0,8.0,head of family,not surveyed,False,False,True,True
+N406,Newnansville,406,43,Richard M. Ratcliffe.,no outcome recorded,no outcome recorded,1843.0,5.0,8.0,head of family,surveyed,False,False,True,True
+N407,Newnansville,407,43,George F. Guyer.,no outcome recorded,no outcome recorded,1842.0,12.0,10.0,head of family,surveyed,False,False,True,True
+N408,Newnansville,408,43,Ann Mangham.,no outcome recorded,no outcome recorded,1843.0,2.0,25.0,head of family,surveyed,False,False,True,True
+N409,Newnansville,409,43,Zigmunt Zacharczcok.,no outcome recorded,no outcome recorded,1843.0,1.0,14.0,single man,surveyed,False,False,True,True
+N410,Newnansville,410,43,Irwin L. Wolfe.,no outcome recorded,no outcome recorded,1843.0,5.0,2.0,single man,surveyed,False,False,True,True
+N411,Newnansville,411,43,Henry Hope.,no outcome recorded,no outcome recorded,1843.0,5.0,8.0,head of family,not surveyed,False,False,True,True
+N412,Newnansville,412,43,Henry Kelly.,annulled,annulled or cancelled,1843.0,2.0,21.0,single man,not surveyed,False,True,False,True
+N413,Newnansville,413,44,James M. Kingsley,annulled,annulled or cancelled,1843.0,5.0,10.0,single man,surveyed,False,True,False,True
+N414,Newnansville,414,44,Alderman Carlton,annulled,annulled or cancelled,1843.0,5.0,10.0,head of family,surveyed,False,True,False,True
+N415,Newnansville,415,44,Turner Hay,no outcome recorded,no outcome recorded,1843.0,5.0,1.0,single man,surveyed,False,False,True,True
+N416,Newnansville,416,44,Isaac Johns,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,12.0,single man,not surveyed,True,False,True,True
+N417,Newnansville,417,44,Joseph Morey,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,12.0,head of family,not surveyed,True,False,True,True
+N418,Newnansville,418,44,Isham Crews,no outcome recorded,no outcome recorded,1843.0,4.0,1.0,head of family,not surveyed,False,False,True,True
+N419,Newnansville,419,44,Bee W. Crews,no outcome recorded,no outcome recorded,1843.0,3.0,28.0,single man,not surveyed,False,False,True,True
+N420,Newnansville,420,44,William Collier,no outcome recorded,no outcome recorded,1843.0,3.0,23.0,single man,not surveyed,False,False,True,True
+N421,Newnansville,421,44,Dempsey D. Crews,no outcome recorded,no outcome recorded,1843.0,4.0,27.0,head of family,not surveyed,False,False,True,True
+N422,Newnansville,422,44,Daniel Conyers,no outcome recorded,no outcome recorded,1843.0,1.0,23.0,head of family,surveyed,False,False,True,True
+N423,Newnansville,423,44,Timothy Alderman,no outcome recorded,no outcome recorded,1843.0,5.0,10.0,head of family,surveyed,False,False,True,True
+N424,Newnansville,424,44,Eber Beal,no outcome recorded,no outcome recorded,1843.0,5.0,10.0,head of family,not surveyed,False,False,True,True
+N425,Newnansville,425,44,Ephraim Manney,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,13.0,single man,not surveyed,True,False,True,True
+N426,Newnansville,426,44,Jacob Manney,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,13.0,single man,not surveyed,True,False,True,True
+N427,Newnansville,427,44,Nelson Sturges,no outcome recorded,no outcome recorded,1843.0,3.0,1.0,head of family,surveyed,False,False,True,True
+N428,Newnansville,428,44,Elizabeth Sturges,no outcome recorded,no outcome recorded,1843.0,3.0,13.0,head of family,surveyed,False,False,True,True
+N429,Newnansville,429,44,William H. Brooks,no outcome recorded,no outcome recorded,1843.0,3.0,11.0,single man,surveyed,False,False,True,True
+N430,Newnansville,430,44,Laughlin Galbraith,no outcome recorded,no outcome recorded,1843.0,5.0,13.0,single man,surveyed,False,False,True,True
+N431,Newnansville,431,44,Neill McNeill,no outcome recorded,no outcome recorded,1843.0,4.0,27.0,head of family,surveyed,False,False,True,True
+N432,Newnansville,432,44,Enoch Daniels,no outcome recorded,no outcome recorded,1843.0,2.0,4.0,head of family,surveyed,False,False,True,True
+N433,Newnansville,433,44,James G. Daniels,no outcome recorded,no outcome recorded,1843.0,2.0,15.0,single man,surveyed,False,False,True,True
+N434,Newnansville,434,44,Jesse Knight,failed to prove settlement in one year,annulled or cancelled,1843.0,3.0,30.0,head of family,not surveyed,True,False,True,True
+N435,Newnansville,435,44,Samuel Knight,failed to prove settlement in one year,annulled or cancelled,1843.0,3.0,15.0,head of family,not surveyed,True,False,True,True
+N436,Newnansville,436,44,Joel Knight,sold,sold,1843.0,3.0,15.0,head of family,surveyed,False,False,False,False
+N437,Newnansville,437,44,Herman Lane,failed to prove settlement in one year,annulled or cancelled,1843.0,3.0,23.0,head of family,not surveyed,True,False,True,True
+N438,Newnansville,438,44,Matthew E. Jones,annulled,annulled or cancelled,1843.0,4.0,26.0,single man,not surveyed,False,True,False,True
+N439,Newnansville,439,44,Enoch Collins,annulled,annulled or cancelled,1843.0,4.0,15.0,head of family,not surveyed,False,True,False,True
+N440,Newnansville,440,44,William Dyches,no outcome recorded,no outcome recorded,1843.0,3.0,23.0,head of family,surveyed,False,False,True,True
+N441,Newnansville,441,44,Jane Knight,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,15.0,head of family,not surveyed,True,False,True,True
+N442,Newnansville,442,44,Alonzo B. Noyes,no outcome recorded,no outcome recorded,1843.0,4.0,20.0,head of family,surveyed,False,False,True,True
+N443,Newnansville,443,44,James R. Tuten,no outcome recorded,no outcome recorded,1843.0,4.0,15.0,head of family,not surveyed,False,False,True,True
+N444,Newnansville,444,44,Hampton Tuten,no outcome recorded,no outcome recorded,1843.0,4.0,15.0,head of family,not surveyed,False,False,True,True
+N445,Newnansville,445,44,Herbert Simmons,no outcome recorded,no outcome recorded,1843.0,3.0,25.0,single man,surveyed,False,False,True,True
+N446,Newnansville,446,44,Daniel Chavers,no outcome recorded,no outcome recorded,1843.0,3.0,23.0,head of family,surveyed,False,False,True,True
+N447,Newnansville,447,44,Ephraim D. Morgan,no outcome recorded,no outcome recorded,1843.0,4.0,12.0,single man,not surveyed,False,False,True,True
+N448,Newnansville,448,44,Daniel A. Morgan,no outcome recorded,no outcome recorded,1843.0,4.0,17.0,single man,not surveyed,False,False,True,True
+N449,Newnansville,449,44,William H. Allen,no outcome recorded,no outcome recorded,1843.0,5.0,12.0,single man,not surveyed,False,False,True,True
+N450,Newnansville,450,44,Joseph H. Vance,no outcome recorded,no outcome recorded,1843.0,5.0,18.0,single man,not surveyed,False,False,True,True
+N451,Newnansville,451,44,Stephen C. Pearce,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,18.0,head of family,not surveyed,True,False,True,True
+N452,Newnansville,452,44,"Granville Bevill, sen",annulled,annulled or cancelled,1843.0,5.0,18.0,head of family,not surveyed,False,True,False,True
+N453,Newnansville,453,44,Claibourn Bevill,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,18.0,single man,not surveyed,True,False,True,True
+N454,Newnansville,454,44,Allen Vance,no outcome recorded,no outcome recorded,1843.0,5.0,19.0,head of family,not surveyed,False,False,True,True
+N455,Newnansville,455,44,Charles W. Sproull,no outcome recorded,no outcome recorded,1843.0,5.0,19.0,single man,not surveyed,False,False,True,True
+N456,Newnansville,456,44,Edward F. Willison,annulled,annulled or cancelled,1843.0,5.0,19.0,single man,not surveyed,False,True,False,True
+N457,Newnansville,457,44,Samuel W. Right,no outcome recorded,no outcome recorded,1843.0,5.0,19.0,head of family,not surveyed,False,False,True,True
+N458,Newnansville,458,44,Thomas B. R. Garey,no outcome recorded,no outcome recorded,1843.0,5.0,19.0,single man,not surveyed,False,False,True,True
+N459,Newnansville,459,44,James Patterson,no outcome recorded,no outcome recorded,1843.0,5.0,19.0,head of family,not surveyed,False,False,True,True
+N460,Newnansville,460,44,Edward J. Nix,no outcome recorded,no outcome recorded,1843.0,5.0,8.0,head of family,surveyed,False,False,True,True
+N461,Newnansville,461,44,George Wingate,no outcome recorded,no outcome recorded,1843.0,5.0,19.0,single man,surveyed,False,False,True,True
+N462,Newnansville,462,44,Ann West,no outcome recorded,no outcome recorded,1843.0,5.0,19.0,head of family,surveyed,False,False,True,True
+N463,Newnansville,463,44,David Land,no outcome recorded,no outcome recorded,1843.0,5.0,19.0,head of family,surveyed,False,False,True,True
+N464,Newnansville,464,44,John C. Green,no outcome recorded,no outcome recorded,1843.0,2.0,4.0,single man,not surveyed,False,False,True,True
+N465,Newnansville,465,44,Garrett Vanzant,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,19.0,single man,not surveyed,True,False,True,True
+N466,Newnansville,466,44,Crawford Parrish,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,19.0,head of family,not surveyed,True,False,True,True
+N467,Newnansville,467,44,William Frink,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,19.0,head of family,not surveyed,True,False,True,True
+N468,Newnansville,468,44,John Cannon,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,19.0,head of family,not surveyed,True,False,True,True
+N469,Newnansville,469,44,John G. Higgins,no outcome recorded,no outcome recorded,1843.0,5.0,6.0,single man,not surveyed,False,False,True,True
+N470,Newnansville,470,44,John R. Wilson,no outcome recorded,no outcome recorded,1842.0,11.0,19.0,head of family,not surveyed,False,False,True,True
+N471,Newnansville,471,44,John M. Palmer,no outcome recorded,no outcome recorded,1842.0,11.0,2.0,head of family,not surveyed,False,False,True,True
+N472,Newnansville,472,44,James Gray,no outcome recorded,no outcome recorded,1843.0,5.0,6.0,single man,not surveyed,False,False,True,True
+N473,Newnansville,473,44,Lawrence Ross,no outcome recorded,no outcome recorded,1843.0,5.0,5.0,head of family,surveyed,False,False,True,True
+N474,Newnansville,474,44,Malcom C. Peterson,no outcome recorded,no outcome recorded,1843.0,2.0,22.0,single man,not surveyed,False,False,True,True
+N475,Newnansville,475,44,Patience Baisden,no outcome recorded,no outcome recorded,1843.0,5.0,5.0,head of family,not surveyed,False,False,True,True
+N476,Newnansville,476,44,William Mobley,no outcome recorded,no outcome recorded,1843.0,5.0,20.0,head of family,not surveyed,False,False,True,True
+N477,Newnansville,477,44,Hopkins M. Wilder,no outcome recorded,no outcome recorded,1843.0,5.0,20.0,head of family,not surveyed,False,False,True,True
+N478,Newnansville,478,44,William W. Means,no outcome recorded,no outcome recorded,1843.0,5.0,17.0,head of family,not surveyed,False,False,True,True
+N479,Newnansville,479,44,John D. Griffin,no outcome recorded,no outcome recorded,1843.0,5.0,22.0,head of family,not surveyed,False,False,True,True
+N480,Newnansville,480,44,Joseph Waters,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,22.0,head of family,not surveyed,True,False,True,True
+N481,Newnansville,481,44,Gabriel Waters,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,22.0,head of family,not surveyed,True,False,True,True
+N482,Newnansville,482,44,William P. Brittain,no outcome recorded,no outcome recorded,1843.0,5.0,22.0,head of family,not surveyed,False,False,True,True
+N483,Newnansville,483,44,Samuel H. Walkup,annulled,annulled or cancelled,1843.0,5.0,22.0,head of family,not surveyed,False,True,False,True
+N484,Newnansville,484,44,Isaac F. Alexander,no outcome recorded,no outcome recorded,1843.0,5.0,22.0,head of family,not surveyed,False,False,True,True
+N485,Newnansville,485,44,Jackson J. Johnson,no outcome recorded,no outcome recorded,1843.0,5.0,22.0,single man,surveyed,False,False,True,True
+N486,Newnansville,486,44,Valentine Manney,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,22.0,single man,not surveyed,True,False,True,True
+N487,Newnansville,487,44,James North,no outcome recorded,no outcome recorded,1843.0,4.0,1.0,head of family,not surveyed,False,False,True,True
+N488,Newnansville,488,44,John Selph,no outcome recorded,no outcome recorded,1843.0,2.0,27.0,head of family,surveyed,False,False,True,True
+N489,Newnansville,489,44,Milo K. Pinkston,no outcome recorded,no outcome recorded,1843.0,3.0,23.0,head of family,surveyed,False,False,True,True
+N490,Newnansville,490,44,Durham Hancock,no outcome recorded,no outcome recorded,1843.0,5.0,22.0,single man,not surveyed,False,False,True,True
+N491,Newnansville,491,44,Seth S. Prevatt,annulled,annulled or cancelled,1843.0,5.0,24.0,head of family,not surveyed,False,True,False,True
+N492,Newnansville,492,44,James G. Prevatt,annulled,annulled or cancelled,1843.0,5.0,23.0,single man,not surveyed,False,True,False,True
+N493,Newnansville,493,44,Amanda M. Blesch,no outcome recorded,no outcome recorded,1842.0,12.0,12.0,head of family,surveyed,False,False,True,True
+N494,Newnansville,494,44,George W. Frazier,no outcome recorded,no outcome recorded,1843.0,5.0,24.0,single man,not surveyed,False,False,True,True
+N495,Newnansville,495,44,Joseph S. Gill,no outcome recorded,no outcome recorded,1843.0,5.0,24.0,head of family,surveyed,False,False,True,True
+N496,Newnansville,496,44,Ashley Ganey,no outcome recorded,no outcome recorded,1843.0,5.0,10.0,single man,surveyed,False,False,True,True
+N497,Newnansville,497,44,Hartwell L. Beuchand,no outcome recorded,no outcome recorded,1843.0,5.0,24.0,head of family,not surveyed,False,False,True,True
+N498,Newnansville,498,44,Samuel Hurlburt,no outcome recorded,no outcome recorded,1843.0,5.0,17.0,single man,not surveyed,False,False,True,True
+N499,Newnansville,499,44,William Koebler,no outcome recorded,no outcome recorded,1843.0,3.0,30.0,single man,not surveyed,False,False,True,True
+N500,Newnansville,500,44,Richard Garrison,no outcome recorded,no outcome recorded,1843.0,2.0,10.0,single man,not surveyed,False,False,True,True
+N501,Newnansville,501,44,Abraham Daniels,no outcome recorded,no outcome recorded,1843.0,2.0,24.0,single man,not surveyed,False,False,True,True
+N502,Newnansville,502,44,James Wood,no outcome recorded,no outcome recorded,1843.0,5.0,17.0,single man,not surveyed,False,False,True,True
+N503,Newnansville,503,44,William L. M. Austin,no outcome recorded,no outcome recorded,1843.0,5.0,24.0,single man,not surveyed,False,False,True,True
+N504,Newnansville,504,44,Isaac Garrison,no outcome recorded,no outcome recorded,1843.0,3.0,30.0,single man,not surveyed,False,False,True,True
+N505,Newnansville,505,44,William H. Scull,no outcome recorded,no outcome recorded,1843.0,5.0,14.0,single man,not surveyed,False,False,True,True
+N506,Newnansville,506,44,Ephraim L. Allen,no outcome recorded,no outcome recorded,1843.0,5.0,12.0,head of family,surveyed,False,False,True,True
+N507,Newnansville,507,44,Nathaniel Pulliman,no outcome recorded,no outcome recorded,1843.0,5.0,17.0,head of family,not surveyed,False,False,True,True
+N508,Newnansville,508,44,William Walker,no outcome recorded,no outcome recorded,1843.0,5.0,15.0,head of family,surveyed,False,False,True,True
+N509,Newnansville,509,44,Zachariah Weilenor,no outcome recorded,no outcome recorded,1843.0,5.0,14.0,head of family,not surveyed,False,False,True,True
+N510,Newnansville,510,44,Isaac Hatcher,no outcome recorded,no outcome recorded,1843.0,5.0,17.0,head of family,not surveyed,False,False,True,True
+N511,Newnansville,511,44,John Moody,no outcome recorded,no outcome recorded,1843.0,5.0,3.0,head of family,not surveyed,False,False,True,True
+N512,Newnansville,512,44,Michael C. Baugh,no outcome recorded,no outcome recorded,1843.0,5.0,15.0,head of family,not surveyed,False,False,True,True
+N513,Newnansville,513,44,Horace Broad,no outcome recorded,no outcome recorded,1843.0,2.0,16.0,head of family,not surveyed,False,False,True,True
+N514,Newnansville,514,44,Albert Clark,no outcome recorded,no outcome recorded,1843.0,2.0,25.0,head of family,not surveyed,False,False,True,True
+N515,Newnansville,515,44,John A. Osteen,no outcome recorded,no outcome recorded,1843.0,5.0,23.0,head of family,surveyed,False,False,True,True
+N516,Newnansville,516,44,William Whiddon,no outcome recorded,no outcome recorded,1843.0,5.0,23.0,single man,not surveyed,False,False,True,True
+N517,Newnansville,517,44,John H. Whiddon,no outcome recorded,no outcome recorded,1843.0,5.0,25.0,single man,not surveyed,False,False,True,True
+N518,Newnansville,518,44,Edward H. Martin,failed to prove settlement in one year,annulled or cancelled,1843.0,2.0,10.0,head of family,not surveyed,True,False,True,True
+N519,Newnansville,519,44,Roddin Turner,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,25.0,single man,not surveyed,True,False,True,True
+N520,Newnansville,520,44,John Pearl,no outcome recorded,no outcome recorded,1843.0,5.0,13.0,single man,surveyed,False,False,True,True
+N521,Newnansville,521,44,James McNeill,sold,sold,1843.0,5.0,22.0,single man,surveyed,False,False,False,False
+N522,Newnansville,522,44,Jesse Pennington,annulled,annulled or cancelled,1843.0,3.0,23.0,single man,surveyed,False,True,False,True
+N523,Newnansville,523,45,John J. Zipperer,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,29.0,head of family,unknown,True,False,True,True
+N524,Newnansville,524,45,James C. Blackburn,no outcome recorded,no outcome recorded,1843.0,5.0,29.0,head of family,surveyed,False,False,True,True
+N525,Newnansville,525,45,Haxton H. Johnson,no outcome recorded,no outcome recorded,1842.0,11.0,19.0,single man,surveyed,False,False,True,True
+N526,Newnansville,526,45,Vinson Johnson,no outcome recorded,no outcome recorded,1842.0,11.0,31.0,single man,surveyed,False,False,True,True
+N527,Newnansville,527,45,Benjamin C. Johnson,no outcome recorded,no outcome recorded,1842.0,11.0,31.0,head of family,surveyed,False,False,True,True
+N528,Newnansville,528,45,Isaac Hayes,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,31.0,head of family,unknown,True,False,True,True
+N529,Newnansville,529,45,George W. Hunter,failed to prove settlement in one year,annulled or cancelled,1843.0,6.0,1.0,head of family,unknown,True,False,True,True
+N530,Newnansville,530,45,John V. Barber,failed to prove settlement in one year,annulled or cancelled,1843.0,3.0,18.0,single man,unknown,True,False,True,True
+N531,Newnansville,531,45,Chandler S. Emery,no outcome recorded,no outcome recorded,1843.0,6.0,5.0,head of family,surveyed,False,False,True,True
+N532,Newnansville,532,45,Harrison Starrat,no outcome recorded,no outcome recorded,1843.0,6.0,5.0,single man,surveyed,False,False,True,True
+N533,Newnansville,533,45,Thomas Starrat,failed to prove settlement in one year,annulled or cancelled,1843.0,6.0,5.0,head of family,unknown,True,False,True,True
+N534,Newnansville,534,45,Archibald Smith,annulled,annulled or cancelled,1843.0,6.0,5.0,head of family,unknown,False,True,False,True
+N535,Newnansville,535,45,William Tucker,no outcome recorded,no outcome recorded,1843.0,2.0,11.0,head of family,surveyed,False,False,True,True
+N536,Newnansville,536,45,Mark Sapp,"forfeited, other",no outcome recorded,1843.0,5.0,11.0,single man,surveyed,True,False,True,True
+N537,Newnansville,537,45,Christopher C. Lynch,annulled,annulled or cancelled,1843.0,5.0,12.0,single man,unknown,False,True,False,True
+N538,Newnansville,538,45,Owen Corrigan,annulled,annulled or cancelled,1843.0,4.0,28.0,head of family,unknown,False,True,False,True
+N539,Newnansville,539,45,Andrew J. Lyon,no outcome recorded,no outcome recorded,1843.0,5.0,1.0,single man,surveyed,False,False,True,True
+N540,Newnansville,540,45,Marcus W. Reinhardt,no outcome recorded,no outcome recorded,1843.0,6.0,6.0,single man,surveyed,False,False,True,True
+N541,Newnansville,541,45,Peter H. Davis,no outcome recorded,no outcome recorded,1843.0,6.0,9.0,single man,surveyed,False,False,True,True
+N542,Newnansville,542,45,Joseph Heather,no outcome recorded,no outcome recorded,1843.0,6.0,10.0,single man,surveyed,False,False,True,True
+N543,Newnansville,543,45,Edward Johnn,no outcome recorded,no outcome recorded,1843.0,6.0,7.0,single man,surveyed,False,False,True,True
+N544,Newnansville,544,45,Henry Heather,no outcome recorded,no outcome recorded,1843.0,6.0,10.0,single man,surveyed,False,False,True,True
+N545,Newnansville,545,45,Augustus Liebeirace,no outcome recorded,no outcome recorded,1843.0,6.0,10.0,single man,surveyed,False,False,True,True
+N546,Newnansville,546,45,John C. Richards,failed to prove settlement in one year,annulled or cancelled,1843.0,6.0,13.0,single man,not surveyed,True,False,True,True
+N547,Newnansville,547,45,James Burk,no outcome recorded,no outcome recorded,1843.0,6.0,13.0,single man,surveyed,False,False,True,True
+N548,Newnansville,548,45,William H. Stafford,no outcome recorded,no outcome recorded,1843.0,6.0,14.0,single man,surveyed,False,False,True,True
+N549,Newnansville,549,45,Samuel Bishop,no outcome recorded,no outcome recorded,1843.0,6.0,17.0,single man,not surveyed,False,False,True,True
+N550,Newnansville,550,45,Richard J. Godwin,failed to prove settlement in one year,annulled or cancelled,1843.0,6.0,17.0,head of family,unknown,True,False,True,True
+N551,Newnansville,551,45,Marcus C. Frier,no outcome recorded,no outcome recorded,1843.0,6.0,16.0,single man,surveyed,False,False,True,True
+N552,Newnansville,552,45,William S. Whitehurst,no outcome recorded,no outcome recorded,1843.0,6.0,13.0,single man,not surveyed,False,False,True,True
+N553,Newnansville,553,45,William S. Cary,no outcome recorded,no outcome recorded,1843.0,6.0,17.0,head of family,surveyed,False,False,True,True
+N554,Newnansville,554,45,Levi S. Whitehurst,no outcome recorded,no outcome recorded,1843.0,3.0,29.0,single man,surveyed,False,False,True,True
+N555,Newnansville,555,45,Jonathan C. Stewart,no outcome recorded,no outcome recorded,1843.0,6.0,13.0,single man,not surveyed,False,False,True,True
+N556,Newnansville,556,45,Daniel S. Stewart,no outcome recorded,no outcome recorded,1843.0,6.0,13.0,single man,surveyed,False,False,True,True
+N557,Newnansville,557,45,Thomas C. Ellis,no outcome recorded,no outcome recorded,1843.0,6.0,19.0,single man,not surveyed,False,False,True,True
+N558,Newnansville,558,45,Patrick McGee,failed to prove settlement in one year,annulled or cancelled,1843.0,6.0,16.0,single man,unknown,True,False,True,True
+N559,Newnansville,559,45,Harman Miller,failed to prove settlement in one year,annulled or cancelled,1843.0,6.0,19.0,head of family,unknown,True,False,True,True
+N560,Newnansville,560,45,James N. Prevatt,failed to prove settlement in one year,annulled or cancelled,1843.0,6.0,19.0,head of family,unknown,True,False,True,True
+N561,Newnansville,561,45,John C. Richards,failed to prove settlement in one year,annulled or cancelled,1843.0,6.0,17.0,head of family,unknown,True,False,True,True
+N562,Newnansville,562,45,Joseph R. Richards,failed to prove settlement in one year,annulled or cancelled,1843.0,6.0,20.0,single man,unknown,True,False,True,True
+N563,Newnansville,563,45,Charles McKay,no outcome recorded,no outcome recorded,1843.0,6.0,21.0,single man,not surveyed,False,False,True,True
+N564,Newnansville,564,45,Alexander McKay,no outcome recorded,no outcome recorded,1843.0,6.0,2.0,single man,not surveyed,False,False,True,True
+N565,Newnansville,565,45,Samuel H. Hope,no outcome recorded,no outcome recorded,1843.0,6.0,20.0,head of family,surveyed,False,False,True,True
+N566,Newnansville,566,45,Daniel A. Hemenway,no outcome recorded,no outcome recorded,1843.0,6.0,14.0,head of family,surveyed,False,False,True,True
+N567,Newnansville,567,45,Robert E. Keil,no outcome recorded,no outcome recorded,1843.0,6.0,16.0,single man,not surveyed,False,False,True,True
+N568,Newnansville,568,45,Patrick Welch,no outcome recorded,no outcome recorded,1843.0,6.0,24.0,single man,not surveyed,False,False,True,True
+N569,Newnansville,569,45,William H. Redding,no outcome recorded,no outcome recorded,1843.0,6.0,26.0,head of family,surveyed,False,False,True,True
+N570,Newnansville,570,45,Joel W. Redding,no outcome recorded,no outcome recorded,1843.0,6.0,26.0,single man,surveyed,False,False,True,True
+N571,Newnansville,571,45,Joseph Taylor,no outcome recorded,no outcome recorded,1843.0,6.0,26.0,head of family,surveyed,False,False,True,True
+N572,Newnansville,572,45,John Brooks,no outcome recorded,no outcome recorded,1843.0,6.0,26.0,head of family,surveyed,False,False,True,True
+N573,Newnansville,573,45,John Tucker,no outcome recorded,no outcome recorded,1843.0,6.0,26.0,head of family,not surveyed,False,False,True,True
+N574,Newnansville,574,45,Pleasant T. Tucker,no outcome recorded,no outcome recorded,1843.0,6.0,26.0,head of family,not surveyed,False,False,True,True
+N575,Newnansville,575,45,Eliza Ann Riley,no outcome recorded,no outcome recorded,1843.0,6.0,26.0,head of family,not surveyed,False,False,True,True
+N576,Newnansville,576,45,Elizabeth Ann Barry,no outcome recorded,no outcome recorded,1843.0,6.0,26.0,head of family,surveyed,False,False,True,True
+N577,Newnansville,577,45,Thomas D. Whittier,no outcome recorded,no outcome recorded,1843.0,6.0,14.0,head of family,surveyed,False,False,True,True
+N578,Newnansville,578,45,William McIntyre,no outcome recorded,no outcome recorded,1843.0,6.0,27.0,head of family,surveyed,False,False,True,True
+N579,Newnansville,579,45,Arthur W. Bell,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,22.0,head of family,unknown,True,False,True,True
+N580,Newnansville,580,45,Solomon F. Halliday,no outcome recorded,no outcome recorded,1843.0,6.0,27.0,head of family,not surveyed,False,False,True,True
+N581,Newnansville,581,45,John A. Smith,no outcome recorded,no outcome recorded,1843.0,6.0,23.0,single man,not surveyed,False,False,True,True
+N582,Newnansville,582,45,R. B. W. Kirksey,no outcome recorded,no outcome recorded,1843.0,6.0,27.0,head of family,not surveyed,False,False,True,True
+N583,Newnansville,583,45,Joel E. Renfore,no outcome recorded,no outcome recorded,1843.0,6.0,30.0,head of family,not surveyed,False,False,True,True
+N584,Newnansville,584,45,Daniel Fulfer,no outcome recorded,no outcome recorded,1843.0,6.0,30.0,head of family,not surveyed,False,False,True,True
+N585,Newnansville,585,45,Lewis Norton,no outcome recorded,no outcome recorded,1843.0,6.0,30.0,head of family,not surveyed,False,False,True,True
+N586,Newnansville,586,45,Solomon Renfore,no outcome recorded,no outcome recorded,1843.0,6.0,30.0,single man,not surveyed,False,False,True,True
+N587,Newnansville,587,45,James Ellis,no outcome recorded,no outcome recorded,1843.0,6.0,23.0,single man,surveyed,False,False,True,True
+N588,Newnansville,588,45,Joseph Silva,no outcome recorded,no outcome recorded,1843.0,5.0,30.0,single man,not surveyed,False,False,True,True
+N589,Newnansville,589,45,John Levick,no outcome recorded,no outcome recorded,1843.0,5.0,30.0,single man,not surveyed,False,False,True,True
+N590,Newnansville,590,45,Joseph Eizmardi,no outcome recorded,no outcome recorded,1843.0,4.0,4.0,single man,not surveyed,False,False,True,True
+N591,Newnansville,591,45,John M. Irwin,no outcome recorded,no outcome recorded,1843.0,6.0,30.0,single man,surveyed,False,False,True,True
+N592,Newnansville,592,45,Madison L. Irwin,no outcome recorded,no outcome recorded,1843.0,4.0,3.0,single man,surveyed,False,False,True,True
+N593,Newnansville,593,45,Edward Rogers,no outcome recorded,no outcome recorded,1843.0,6.0,15.0,single man,surveyed,False,False,True,True
+N594,Newnansville,594,45,Osmond Geiger,no outcome recorded,no outcome recorded,1843.0,6.0,21.0,single man,surveyed,False,False,True,True
+N595,Newnansville,595,45,Daniel McMillan,no outcome recorded,no outcome recorded,1843.0,6.0,29.0,single man,surveyed,False,False,True,True
+N596,Newnansville,596,45,Matthew Naylor,no outcome recorded,no outcome recorded,1843.0,6.0,30.0,single man,surveyed,False,False,True,True
+N597,Newnansville,597,45,Richard Auldridge,no outcome recorded,no outcome recorded,1843.0,6.0,21.0,single man,not surveyed,False,False,True,True
+N598,Newnansville,598,45,Henry S. Clark,no outcome recorded,no outcome recorded,1843.0,6.0,26.0,head of family,not surveyed,False,False,True,True
+N599,Newnansville,599,45,Michael Cralan,annulled,annulled or cancelled,1843.0,6.0,30.0,single man,surveyed,False,True,False,True
+N600,Newnansville,600,45,Philip S. Leaver,sold,sold,1843.0,6.0,19.0,single man,surveyed,False,False,False,False
+N601,Newnansville,601,45,Isaac A. Hupman,no outcome recorded,no outcome recorded,1843.0,6.0,19.0,single man,surveyed,False,False,True,True
+N602,Newnansville,602,45,Alexander Gage,no outcome recorded,no outcome recorded,1843.0,6.0,29.0,single man,not surveyed,False,False,True,True
+N603,Newnansville,603,45,Green H. Warthen,no outcome recorded,no outcome recorded,1843.0,6.0,27.0,head of family,surveyed,False,False,True,True
+N604,Newnansville,604,45,George Sullivan,no outcome recorded,no outcome recorded,1843.0,6.0,24.0,single man,not surveyed,False,False,True,True
+N605,Newnansville,605,45,Ephraim Thompson,no outcome recorded,no outcome recorded,1843.0,6.0,19.0,single man,surveyed,False,False,True,True
+N606,Newnansville,606,45,Ezekiel Glazier,no outcome recorded,no outcome recorded,1843.0,6.0,19.0,single man,surveyed,False,False,True,True
+N607,Newnansville,607,45,James D. Daniels,sold,sold,1843.0,6.0,20.0,head of family,surveyed,False,False,False,False
+N608,Newnansville,608,45,Samuel R. Mattair,no outcome recorded,no outcome recorded,1843.0,7.0,1.0,head of family,surveyed,False,False,True,True
+N609,Newnansville,609,45,Michael Sheridan,no outcome recorded,no outcome recorded,1843.0,4.0,10.0,single man,surveyed,False,False,True,True
+N610,Newnansville,610,45,Emanuel Olivari,no outcome recorded,no outcome recorded,1843.0,6.0,15.0,single man,not surveyed,False,False,True,True
+N611,Newnansville,611,45,John Hughes,annulled,annulled or cancelled,1843.0,7.0,1.0,head of family,unknown,False,True,False,True
+N612,Newnansville,612,45,Wiley Holleman,annulled,annulled or cancelled,1843.0,7.0,1.0,single man,surveyed,False,True,False,True
+N613,Newnansville,613,45,Tyne J. Parrish,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,1.0,single man,unknown,True,False,True,True
+N614,Newnansville,614,45,Foster F. Snipes,no outcome recorded,no outcome recorded,1843.0,7.0,1.0,head of family,surveyed,False,False,True,True
+N615,Newnansville,615,45,William Pennington,no outcome recorded,no outcome recorded,1843.0,7.0,3.0,single man,surveyed,False,False,True,True
+N616,Newnansville,616,45,Francis S. Dancy,no outcome recorded,no outcome recorded,1843.0,6.0,23.0,single man,not surveyed,False,False,True,True
+N617,Newnansville,617,45,Charles L. Beeltz,no outcome recorded,no outcome recorded,1843.0,6.0,1.0,single man,not surveyed,False,False,True,True
+N618,Newnansville,618,45,Calvin D. Stewart,no outcome recorded,no outcome recorded,1843.0,7.0,3.0,head of family,surveyed,False,False,True,True
+N619,Newnansville,619,45,Henry Beal,no outcome recorded,no outcome recorded,1843.0,7.0,3.0,head of family,surveyed,False,False,True,True
+N620,Newnansville,620,45,Gabriel Priest,annulled,annulled or cancelled,1843.0,7.0,3.0,single man,surveyed,False,True,False,True
+N621,Newnansville,621,45,Daniel McIntosh,annulled,annulled or cancelled,1843.0,7.0,3.0,single man,surveyed,False,True,False,True
+N622,Newnansville,622,45,Simeon L. Sparkman,rejected,rejected or refused,1843.0,7.0,1.0,head of family,surveyed,False,False,False,False
+N623,Newnansville,623,45,Joseph Mizell,no outcome recorded,no outcome recorded,1843.0,7.0,3.0,head of family,surveyed,False,False,True,True
+N624,Newnansville,624,45,Daniel Gillet,no outcome recorded,no outcome recorded,1843.0,7.0,3.0,head of family,surveyed,False,False,True,True
+N625,Newnansville,625,45,John Rulaught,no outcome recorded,no outcome recorded,1843.0,2.0,21.0,single man,surveyed,False,False,True,True
+N626,Newnansville,626,45,Richard Ridanht,no outcome recorded,no outcome recorded,1843.0,2.0,6.0,head of family,surveyed,False,False,True,True
+N627,Newnansville,627,45,J. H. Dagenhardt,no outcome recorded,no outcome recorded,1843.0,6.0,7.0,single man,surveyed,False,False,True,True
+N628,Newnansville,628,45,William B. Hart,failed to prove settlement in one year,annulled or cancelled,1843.0,2.0,27.0,head of family,not surveyed,True,False,True,True
+N629,Newnansville,629,45,Alfred Mooney,no outcome recorded,no outcome recorded,1843.0,5.0,17.0,head of family,not surveyed,False,False,True,True
+N630,Newnansville,630,45,George McKay,no outcome recorded,no outcome recorded,1843.0,6.0,2.0,single man,not surveyed,False,False,True,True
+N631,Newnansville,631,45,William S. Spencer,no outcome recorded,no outcome recorded,1843.0,7.0,8.0,head of family,surveyed,False,False,True,True
+N632,Newnansville,632,45,Edward T. Kendrick,no outcome recorded,no outcome recorded,1843.0,7.0,8.0,single man,not surveyed,False,False,True,True
+N633,Newnansville,633,45,George Rawls,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,16.0,head of family,not surveyed,True,False,True,True
+N634,Newnansville,634,45,William Whitten,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,10.0,head of family,not surveyed,True,False,True,True
+N635,Newnansville,635,46,Pleasant N. Block,no outcome recorded,no outcome recorded,1843.0,7.0,10.0,single man,surveyed,False,False,True,True
+N636,Newnansville,636,46,William L. Ballard,no outcome recorded,no outcome recorded,1843.0,7.0,10.0,single man,surveyed,False,False,True,True
+N637,Newnansville,637,46,Nathaniel Furr,no outcome recorded,no outcome recorded,1843.0,7.0,10.0,head of family,surveyed,False,False,True,True
+N638,Newnansville,638,46,Samuel Gardner,annulled,annulled or cancelled,1843.0,7.0,10.0,head of family,surveyed,False,True,False,True
+N639,Newnansville,639,46,James W. Sanders,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,10.0,single man,unknown,True,False,True,True
+N640,Newnansville,640,46,Ephraim Sanders,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,10.0,head of family,unknown,True,False,True,True
+N641,Newnansville,641,46,John Sanders,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,10.0,head of family,unknown,True,False,True,True
+N642,Newnansville,642,46,John W. Barnes,no outcome recorded,no outcome recorded,1843.0,7.0,10.0,single man,surveyed,False,False,True,True
+N643,Newnansville,643,46,John G. Rawls,no outcome recorded,no outcome recorded,1843.0,7.0,10.0,single man,surveyed,False,False,True,True
+N644,Newnansville,644,46,Henry Pellenwider,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,15.0,single man,unknown,True,False,True,True
+N645,Newnansville,645,46,James Bird,no outcome recorded,no outcome recorded,1843.0,7.0,10.0,single man,not surveyed,False,False,True,True
+N646,Newnansville,646,46,Frances Hiddleson,no outcome recorded,no outcome recorded,1843.0,7.0,11.0,head of family,not surveyed,False,False,True,True
+N647,Newnansville,647,46,John S. Stewart,no outcome recorded,no outcome recorded,1843.0,7.0,11.0,head of family,not surveyed,False,False,True,True
+N648,Newnansville,648,46,Matthew A. Stewart,no outcome recorded,no outcome recorded,1843.0,7.0,11.0,head of family,not surveyed,False,False,True,True
+N649,Newnansville,649,46,Stacey B. Hill,no outcome recorded,no outcome recorded,1842.0,12.0,29.0,head of family,unknown,False,False,True,True
+N650,Newnansville,650,46,Daniel Willis,no outcome recorded,no outcome recorded,1843.0,4.0,26.0,head of family,unknown,False,False,True,True
+N651,Newnansville,651,46,John Parker,no outcome recorded,no outcome recorded,1843.0,6.0,30.0,head of family,surveyed,False,False,True,True
+N652,Newnansville,652,46,Thomas Hollingsworth,no outcome recorded,no outcome recorded,1843.0,2.0,18.0,head of family,surveyed,False,False,True,True
+N653,Newnansville,653,46,Joseph F. Prevatt,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,3.0,single man,unknown,True,False,True,True
+N654,Newnansville,654,46,Samuel E. Swilley,no outcome recorded,no outcome recorded,1843.0,7.0,12.0,head of family,surveyed,False,False,True,True
+N655,Newnansville,655,46,Robert Rogers,no outcome recorded,no outcome recorded,1843.0,7.0,12.0,head of family,surveyed,False,False,True,True
+N656,Newnansville,656,46,William P. Rogers,sold,sold,1843.0,7.0,12.0,single man,surveyed,False,False,False,False
+N657,Newnansville,657,46,Nathaniel K. Sparkman,no outcome recorded,no outcome recorded,1843.0,5.0,9.0,head of family,not surveyed,False,False,True,True
+N658,Newnansville,658,46,James C. Pearce,no outcome recorded,no outcome recorded,1843.0,5.0,14.0,head of family,not surveyed,False,False,True,True
+N659,Newnansville,659,46,John Carroll,no outcome recorded,no outcome recorded,1843.0,5.0,17.0,head of family,surveyed,False,False,True,True
+N660,Newnansville,660,46,Wiley Black,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,11.0,head of family,unknown,True,False,True,True
+N661,Newnansville,661,46,John Neil,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,14.0,head of family,unknown,True,False,True,True
+N662,Newnansville,662,46,Neil Ferguson,no outcome recorded,no outcome recorded,1843.0,7.0,14.0,single man,unknown,False,False,True,True
+N663,Newnansville,663,46,Simon Baker,no outcome recorded,no outcome recorded,1843.0,7.0,8.0,single man,unknown,False,False,True,True
+N664,Newnansville,664,46,Thomas Baker,no outcome recorded,no outcome recorded,1843.0,7.0,10.0,single man,unknown,False,False,True,True
+N665,Newnansville,665,46,James D. Canagan,no outcome recorded,no outcome recorded,1843.0,7.0,14.0,single man,unknown,False,False,True,True
+N666,Newnansville,666,46,Neil Ferguson,sold,sold,1843.0,6.0,3.0,single man,surveyed,False,False,False,False
+N667,Newnansville,667,46,John P. Burwell,no outcome recorded,no outcome recorded,1843.0,6.0,29.0,head of family,surveyed,False,False,True,True
+N668,Newnansville,668,46,Nathaniel Sparkman,no outcome recorded,no outcome recorded,1843.0,6.0,14.0,head of family,unknown,False,False,True,True
+N669,Newnansville,669,46,Nathaniel Denton,no outcome recorded,no outcome recorded,1843.0,2.0,16.0,head of family,unknown,False,False,True,True
+N670,Newnansville,670,46,John Prevatt,no outcome recorded,no outcome recorded,1843.0,5.0,9.0,single man,surveyed,False,False,True,True
+N671,Newnansville,671,46,Hope H. Colson,no outcome recorded,no outcome recorded,1843.0,7.0,15.0,head of family,surveyed,False,False,True,True
+N672,Newnansville,672,46,Thomas C. Colson,no outcome recorded,no outcome recorded,1843.0,7.0,15.0,single man,surveyed,False,False,True,True
+N673,Newnansville,673,46,Edward Cochran,no outcome recorded,no outcome recorded,1847.0,4.0,27.0,single man,not surveyed,False,False,True,True
+N674,Newnansville,674,46,Cornelius Taylor,no outcome recorded,no outcome recorded,1843.0,5.0,8.0,single man,surveyed,False,False,True,True
+N675,Newnansville,675,46,Robert J. Addison,no outcome recorded,no outcome recorded,1843.0,5.0,15.0,single man,unknown,False,False,True,True
+N676,Newnansville,676,46,Enoch Daniels,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,15.0,single man,unknown,True,False,True,True
+N677,Newnansville,677,46,"John M. Zipperere, jr.",failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,15.0,head of family,unknown,True,False,True,True
+N678,Newnansville,678,46,Thomas J. Zipperere,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,15.0,single man,unknown,True,False,True,True
+N679,Newnansville,679,46,Joseph E. Zippererer,failed to prove settlement in one year,annulled or cancelled,1843.0,3.0,30.0,single man,unknown,True,False,True,True
+N680,Newnansville,680,46,"John M. Zipperere, sen.",failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,15.0,head of family,unknown,True,False,True,True
+N681,Newnansville,681,46,William J. Hart,no outcome recorded,no outcome recorded,1843.0,3.0,22.0,head of family,surveyed,False,False,True,True
+N682,Newnansville,682,46,William D. Andrews,no outcome recorded,no outcome recorded,1843.0,6.0,16.0,single man,surveyed,False,False,True,True
+N683,Newnansville,683,46,Francis W. Durrence,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,15.0,single man,surveyed,True,False,True,True
+N684,Newnansville,684,46,Arthur W. Jones,no outcome recorded,no outcome recorded,1843.0,7.0,12.0,single man,unknown,False,False,True,True
+N685,Newnansville,685,46,Liberty F. Rawleson,no outcome recorded,no outcome recorded,1843.0,5.0,9.0,head of family,unknown,False,False,True,True
+N686,Newnansville,686,46,Seaborn J. Standly,no outcome recorded,no outcome recorded,1843.0,1.0,19.0,single man,surveyed,False,False,True,True
+N687,Newnansville,687,46,Delia D. Gibbons,no outcome recorded,no outcome recorded,1843.0,3.0,30.0,head of family,not surveyed,False,False,True,True
+N688,Newnansville,688,46,Allred Hagan,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,20.0,single man,unknown,True,False,True,True
+N689,Newnansville,689,46,Elizabeth Hagan,no outcome recorded,no outcome recorded,1843.0,5.0,15.0,head of family,surveyed,False,False,True,True
+N690,Newnansville,690,46,Daniel S. Hagan,no outcome recorded,no outcome recorded,1843.0,5.0,8.0,single man,surveyed,False,False,True,True
+N691,Newnansville,691,46,William J. Turner,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,15.0,head of family,unknown,True,False,True,True
+N692,Newnansville,692,46,Charles Russell,no outcome recorded,no outcome recorded,1843.0,5.0,15.0,single man,surveyed,False,False,True,True
+N693,Newnansville,693,46,Robert Dndis,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,17.0,head of family,unknown,True,False,True,True
+N694,Newnansville,694,46,Thomas C. Benning,no outcome recorded,no outcome recorded,1843.0,4.0,24.0,head of family,surveyed,False,False,True,True
+N695,Newnansville,695,46,Jane C. Demarest,no outcome recorded,no outcome recorded,1843.0,5.0,12.0,head of family,surveyed,False,False,True,True
+N696,Newnansville,696,46,Henry A. Wickwire,annulled,annulled or cancelled,1843.0,4.0,17.0,head of family,surveyed,False,True,False,True
+N697,Newnansville,697,46,William H. Scott,no outcome recorded,no outcome recorded,1843.0,6.0,19.0,head of family,not surveyed,False,False,True,True
+N698,Newnansville,698,46,Andrew J. Deavours,no outcome recorded,no outcome recorded,1843.0,6.0,19.0,head of family,not surveyed,False,False,True,True
+N699,Newnansville,699,46,John Deas,no outcome recorded,no outcome recorded,1843.0,6.0,26.0,head of family,not surveyed,False,False,True,True
+N700,Newnansville,700,46,Ezekiel L. Selph,no outcome recorded,no outcome recorded,1843.0,6.0,4.0,head of family,not surveyed,False,False,True,True
+N701,Newnansville,701,46,Alexander Stewart,no outcome recorded,no outcome recorded,1843.0,7.0,12.0,head of family,not surveyed,False,False,True,True
+N702,Newnansville,702,46,William J. Lewis,no outcome recorded,no outcome recorded,1843.0,7.0,17.0,head of family,not surveyed,False,False,True,True
+N703,Newnansville,703,46,Jonathan T. Lewis,no outcome recorded,no outcome recorded,1843.0,7.0,17.0,single man,not surveyed,False,False,True,True
+N704,Newnansville,704,46,Lucien Lewis,no outcome recorded,no outcome recorded,1843.0,7.0,17.0,single man,not surveyed,False,False,True,True
+N705,Newnansville,705,46,John Lewis,no outcome recorded,no outcome recorded,1843.0,7.0,17.0,head of family,surveyed,False,False,True,True
+N706,Newnansville,706,46,Elzy Lewis,no outcome recorded,no outcome recorded,1843.0,7.0,17.0,head of family,not surveyed,False,False,True,True
+N707,Newnansville,707,46,Thos. Manning,no outcome recorded,no outcome recorded,1843.0,7.0,18.0,single man,unknown,False,False,True,True
+N708,Newnansville,708,46,James Gough,no outcome recorded,no outcome recorded,1843.0,7.0,18.0,head of family,unknown,False,False,True,True
+N709,Newnansville,709,46,John H. Heck,annulled,annulled or cancelled,1843.0,7.0,17.0,head of family,unknown,False,True,False,True
+N710,Newnansville,710,46,Jacob Miller,no outcome recorded,no outcome recorded,1843.0,7.0,15.0,head of family,surveyed,False,False,True,True
+N711,Newnansville,711,46,Amos Albritton,1844 act case,1844 act case,1843.0,7.0,18.0,head of family,unknown,False,False,False,False
+N712,Newnansville,712,46,Wilson Bates,no outcome recorded,no outcome recorded,1843.0,2.0,5.0,head of family,surveyed,False,False,True,True
+N713,Newnansville,713,46,William C. Wyatt,no outcome recorded,no outcome recorded,1843.0,6.0,27.0,single man,surveyed,False,False,True,True
+N714,Newnansville,714,46,William Wyatt,no outcome recorded,no outcome recorded,1843.0,6.0,27.0,head of family,surveyed,False,False,True,True
+N715,Newnansville,715,46,Thomas Campbel,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,19.0,head of family,unknown,True,False,True,True
+N716,Newnansville,716,46,James Chism,no outcome recorded,no outcome recorded,1843.0,7.0,3.0,head of family,surveyed,False,False,True,True
+N717,Newnansville,717,46,David Hazzard,no outcome recorded,no outcome recorded,1843.0,7.0,15.0,head of family,surveyed,False,False,True,True
+N718,Newnansville,718,46,Charles C. Tracy,no outcome recorded,no outcome recorded,1843.0,6.0,13.0,single man,surveyed,False,False,True,True
+N719,Newnansville,719,46,James Johnson,no outcome recorded,no outcome recorded,1843.0,7.0,17.0,head of family,surveyed,False,False,True,True
+N720,Newnansville,720,46,Dennis M. Patrick,no outcome recorded,no outcome recorded,1843.0,7.0,19.0,single man,surveyed,False,False,True,True
+N721,Newnansville,721,46,Andrew J. Patrick,no outcome recorded,no outcome recorded,1843.0,5.0,13.0,single man,not surveyed,False,False,True,True
+N722,Newnansville,722,46,Charles Sweet,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,20.0,head of family,unknown,True,False,True,True
+N723,Newnansville,723,46,Henry M. Nix,no outcome recorded,no outcome recorded,1843.0,7.0,12.0,single man,surveyed,False,False,True,True
+N724,Newnansville,724,46,Robert Hodges,no outcome recorded,no outcome recorded,1843.0,7.0,21.0,single man,not surveyed,False,False,True,True
+N725,Newnansville,725,46,Stephen Weeks,1844 act case,1844 act case,1843.0,7.0,17.0,head of family,unknown,False,False,False,False
+N726,Newnansville,726,46,Johann Stephan,no outcome recorded,no outcome recorded,1843.0,7.0,18.0,single man,surveyed,False,False,True,True
+N727,Newnansville,727,46,Anthony F. Stephan,annulled,annulled or cancelled,1843.0,7.0,21.0,head of family,unknown,False,True,False,True
+N728,Newnansville,728,46,William Crofford,annulled,annulled or cancelled,1843.0,6.0,9.0,single man,unknown,False,True,False,True
+N729,Newnansville,729,46,Neil Purnell,no outcome recorded,no outcome recorded,1843.0,6.0,24.0,head of family,unknown,False,False,True,True
+N730,Newnansville,730,46,Neill Monroe,no outcome recorded,no outcome recorded,1843.0,7.0,15.0,single man,not surveyed,False,False,True,True
+N731,Newnansville,731,46,Cornelius K. Stribling,annulled,annulled or cancelled,1843.0,7.0,22.0,head of family,unknown,False,True,False,True
+N732,Newnansville,732,46,Benjamin A. Eneby,annulled,annulled or cancelled,1843.0,7.0,22.0,head of family,unknown,False,True,False,True
+N733,Newnansville,733,46,John Perry,1844 act case,1844 act case,1843.0,7.0,22.0,single man,surveyed,False,False,False,False
+N734,Newnansville,734,46,Francis M. Miller,annulled,annulled or cancelled,1843.0,7.0,17.0,single man,not surveyed,False,True,False,True
+N735,Newnansville,735,46,Andrew J. Stokes,no outcome recorded,no outcome recorded,1843.0,7.0,22.0,single man,surveyed,False,False,True,True
+N736,Newnansville,736,46,Joshua Stokes,no outcome recorded,no outcome recorded,1843.0,7.0,22.0,single man,surveyed,False,False,True,True
+N737,Newnansville,737,46,James T. Thomas,1844 act case,1844 act case,1843.0,7.0,22.0,head of family,unknown,False,False,False,False
+N738,Newnansville,738,46,Peter Sparkman,1844 act case,1844 act case,1843.0,7.0,22.0,single man,unknown,False,False,False,False
+N739,Newnansville,739,46,Michael Severy,no outcome recorded,no outcome recorded,1843.0,7.0,10.0,head of family,surveyed,False,False,True,True
+N740,Newnansville,740,46,John H. Phillips,no outcome recorded,no outcome recorded,1843.0,7.0,22.0,single man,surveyed,False,False,True,True
+N741,Newnansville,741,46,Archibald McLeod,no outcome recorded,no outcome recorded,1843.0,7.0,22.0,head of family,surveyed,False,False,True,True
+N742,Newnansville,742,46,Norman L. McLeod,no outcome recorded,no outcome recorded,1843.0,7.0,22.0,single man,surveyed,False,False,True,True
+N743,Newnansville,743,46,James A. McLeod,no outcome recorded,no outcome recorded,1843.0,7.0,22.0,single man,surveyed,False,False,True,True
+N744,Newnansville,744,46,Matthew Chesser,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,22.0,single man,unknown,True,False,True,True
+N745,Newnansville,745,46,Daniel Lynn,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,22.0,single man,unknown,True,False,True,True
+N746,Newnansville,746,46,John Chesser,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,22.0,single man,unknown,True,False,True,True
+N747,Newnansville,747,47,William Scott,annulled,annulled or cancelled,1843.0,7.0,22.0,head of family,unknown,False,True,False,True
+N748,Newnansville,748,47,William O. Thomas,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,22.0,head of family,unknown,True,False,True,True
+N749,Newnansville,749,47,Isaac E. Bower,no outcome recorded,no outcome recorded,1843.0,7.0,22.0,single man,unknown,False,False,True,True
+N750,Newnansville,750,47,James J. O'Neill,annulled,annulled or cancelled,1843.0,7.0,21.0,head of family,surveyed,False,True,False,True
+N751,Newnansville,751,47,George Houston,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,22.0,head of family,unknown,True,False,True,True
+N752,Newnansville,752,47,Newel Turner,no outcome recorded,no outcome recorded,1843.0,7.0,21.0,single man,surveyed,False,False,True,True
+N753,Newnansville,753,47,William Hall,no outcome recorded,no outcome recorded,1843.0,7.0,16.0,single man,not surveyed,False,False,True,True
+N754,Newnansville,754,47,William H. Cohen,failed to prove settlement in one year,annulled or cancelled,1843.0,6.0,26.0,single man,not surveyed,True,False,True,True
+N755,Newnansville,755,47,John Bacon,annulled,annulled or cancelled,1843.0,7.0,12.0,single man,surveyed,False,True,False,True
+N756,Newnansville,756,47,Curtis Carroll,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,24.0,head of family,unknown,True,False,True,True
+N757,Newnansville,757,47,Richard D. Prine,no outcome recorded,no outcome recorded,1843.0,7.0,19.0,head of family,surveyed,False,False,True,True
+N758,Newnansville,758,47,Allen Roddenberry,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,24.0,single man,unknown,True,False,True,True
+N759,Newnansville,759,47,William J. Bevan,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,24.0,head of family,unknown,True,False,True,True
+N760,Newnansville,760,47,Francis Brunell,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,24.0,single man,unknown,True,False,True,True
+N761,Newnansville,761,47,John Kates,no outcome recorded,no outcome recorded,1843.0,7.0,12.0,single man,unknown,False,False,True,True
+N762,Newnansville,762,47,Charles Matthews,no outcome recorded,no outcome recorded,1843.0,7.0,24.0,single man,not surveyed,False,False,True,True
+N763,Newnansville,763,47,John O. Conner,no outcome recorded,no outcome recorded,1843.0,7.0,24.0,head of family,not surveyed,False,False,True,True
+N764,Newnansville,764,47,William Galbreath,no outcome recorded,no outcome recorded,1843.0,7.0,24.0,single man,not surveyed,False,False,True,True
+N765,Newnansville,765,47,Leander G. Moore,no outcome recorded,no outcome recorded,1843.0,7.0,24.0,single man,not surveyed,False,False,True,True
+N766,Newnansville,766,47,George Bell,no outcome recorded,no outcome recorded,1843.0,7.0,24.0,head of family,not surveyed,False,False,True,True
+N767,Newnansville,767,47,Joseph Brunell,no outcome recorded,no outcome recorded,1843.0,7.0,24.0,head of family,not surveyed,False,False,True,True
+N768,Newnansville,768,47,Alexander Frasier,no outcome recorded,no outcome recorded,1843.0,7.0,12.0,head of family,not surveyed,False,False,True,True
+N769,Newnansville,769,47,Henry C. Wilson,annulled,annulled or cancelled,1843.0,7.0,24.0,head of family,unknown,False,True,False,True
+N770,Newnansville,770,47,Samuel S. Hurlburt,no outcome recorded,no outcome recorded,1843.0,7.0,24.0,head of family,surveyed,False,False,True,True
+N771,Newnansville,771,47,William W. Scott,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,24.0,single man,unknown,True,False,True,True
+N772,Newnansville,772,47,John B. Cason,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,16.0,single man,unknown,True,False,True,True
+N773,Newnansville,773,47,Nicholas Thomas,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,24.0,single man,unknown,True,False,True,True
+N774,Newnansville,774,47,Alexander Hurlburt,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,24.0,head of family,unknown,True,False,True,True
+N775,Newnansville,775,47,Samuel Snider,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,24.0,single man,unknown,True,False,True,True
+N776,Newnansville,776,47,Cornelius Snider,no outcome recorded,no outcome recorded,1843.0,7.0,14.0,single man,not surveyed,False,False,True,True
+N777,Newnansville,777,47,Hezekiah R. Alford,no outcome recorded,no outcome recorded,1843.0,7.0,24.0,head of family,not surveyed,False,False,True,True
+N778,Newnansville,778,47,B. R. Hiers,no outcome recorded,no outcome recorded,1843.0,7.0,24.0,single man,not surveyed,False,False,True,True
+N779,Newnansville,779,47,Henry B. Fitts,no outcome recorded,no outcome recorded,1843.0,7.0,24.0,single man,unknown,False,False,True,True
+N780,Newnansville,780,47,John J. Sanchez,annulled,annulled or cancelled,1843.0,7.0,24.0,head of family,unknown,False,True,False,True
+N781,Newnansville,781,47,Matthew R. Ridout,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,24.0,head of family,unknown,True,False,True,True
+N782,Newnansville,782,47,Ethelbert Hagan,no outcome recorded,no outcome recorded,1843.0,7.0,24.0,head of family,surveyed,False,False,True,True
+N783,Newnansville,783,47,Nelson Pellam,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,12.0,head of family,unknown,True,False,True,True
+N784,Newnansville,784,47,Peter Hall,rejected,rejected or refused,1843.0,6.0,27.0,single man,surveyed,False,False,False,False
+N785,Newnansville,785,47,James C. Connell,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,12.0,head of family,unknown,True,False,True,True
+N786,Newnansville,786,47,A. H. Foster,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,25.0,head of family,unknown,True,False,True,True
+N787,Newnansville,787,47,Charles Newton,annulled,annulled or cancelled,1843.0,7.0,16.0,single man,unknown,False,True,False,True
+N788,Newnansville,788,47,Robert G. Livingston,no outcome recorded,no outcome recorded,1843.0,7.0,24.0,single man,surveyed,False,False,True,True
+N789,Newnansville,789,47,Joseph Hall,no outcome recorded,no outcome recorded,1843.0,4.0,1.0,head of family,surveyed,False,False,True,True
+N790,Newnansville,790,47,Louis Hill,annulled,annulled or cancelled,1843.0,6.0,17.0,single man,unknown,False,True,False,True
+N791,Newnansville,791,47,John Coopers,no outcome recorded,no outcome recorded,1843.0,3.0,11.0,single man,not surveyed,False,False,True,True
+N792,Newnansville,792,47,William Usmer,no outcome recorded,no outcome recorded,1843.0,3.0,14.0,single man,not surveyed,False,False,True,True
+N793,Newnansville,793,47,James Harvey,no outcome recorded,no outcome recorded,1843.0,2.0,16.0,single man,not surveyed,False,False,True,True
+N794,Newnansville,794,47,J. C. Picket,no outcome recorded,no outcome recorded,1843.0,6.0,12.0,single man,not surveyed,False,False,True,True
+N795,Newnansville,795,47,James Burges,no outcome recorded,no outcome recorded,1843.0,6.0,13.0,single man,not surveyed,False,False,True,True
+N796,Newnansville,796,47,Peter Peterson,no outcome recorded,no outcome recorded,1843.0,6.0,14.0,single man,not surveyed,False,False,True,True
+N797,Newnansville,797,47,Isaac Crum,no outcome recorded,no outcome recorded,1843.0,2.0,9.0,single man,not surveyed,False,False,True,True
+N798,Newnansville,798,47,Henry Conway,no outcome recorded,no outcome recorded,1843.0,6.0,13.0,head of family,not surveyed,False,False,True,True
+N799,Newnansville,799,47,,rejected,rejected or refused,1843.0,4.0,28.0,unknown,not surveyed,False,False,False,False
+N800,Newnansville,800,47,James Conway,no outcome recorded,no outcome recorded,1843.0,6.0,13.0,single man,not surveyed,False,False,True,True
+N801,Newnansville,801,47,,no outcome recorded,no outcome recorded,1843.0,4.0,6.0,unknown,not surveyed,False,False,True,True
+N802,Newnansville,802,47,Clatus Sherouse,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,25.0,single man,unknown,True,False,True,True
+N803,Newnansville,803,47,Israel Sherouse,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,25.0,single man,unknown,True,False,True,True
+N804,Newnansville,804,47,Thomas P. Jordon,no outcome recorded,no outcome recorded,1843.0,5.0,16.0,head of family,not surveyed,False,False,True,True
+N805,Newnansville,805,47,John Davis,no outcome recorded,no outcome recorded,1843.0,7.0,26.0,single man,unknown,False,False,True,True
+N806,Newnansville,806,47,James Davis,no outcome recorded,no outcome recorded,1843.0,7.0,24.0,head of family,not surveyed,False,False,True,True
+N807,Newnansville,807,47,Ephraim Conway,no outcome recorded,no outcome recorded,1843.0,7.0,15.0,head of family,not surveyed,False,False,True,True
+N808,Newnansville,808,47,John E. Townsend,annulled,annulled or cancelled,1843.0,7.0,25.0,single man,unknown,False,True,False,True
+N809,Newnansville,809,47,James J. Higginbottom,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,24.0,single man,unknown,True,False,True,True
+N810,Newnansville,810,47,George Ellis,no outcome recorded,no outcome recorded,1843.0,3.0,28.0,single man,not surveyed,False,False,True,True
+N811,Newnansville,811,47,Almira Dixon,no outcome recorded,no outcome recorded,1843.0,3.0,26.0,head of family,not surveyed,False,False,True,True
+N812,Newnansville,812,47,James R. Dyall,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,24.0,single man,unknown,True,False,True,True
+N813,Newnansville,813,47,Andrew McClelland,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,26.0,head of family,unknown,True,False,True,True
+N814,Newnansville,814,47,John D. Lee,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,26.0,single man,unknown,True,False,True,True
+N815,Newnansville,815,47,Arthur Dillard,no outcome recorded,no outcome recorded,1843.0,7.0,26.0,head of family,unknown,False,False,True,True
+N816,Newnansville,816,47,Ebert H. Tydings,no outcome recorded,no outcome recorded,1843.0,7.0,26.0,head of family,surveyed,False,False,True,True
+N817,Newnansville,817,47,Robert W. Cawley,no outcome recorded,no outcome recorded,1843.0,7.0,26.0,head of family,surveyed,False,False,True,True
+N818,Newnansville,818,47,John Thompson,no outcome recorded,no outcome recorded,1843.0,7.0,26.0,head of family,surveyed,False,False,True,True
+N819,Newnansville,819,47,Thomas W. Sweet,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,25.0,head of family,unknown,True,False,True,True
+N820,Newnansville,820,47,J. C. Hemming,no outcome recorded,no outcome recorded,1843.0,7.0,22.0,head of family,surveyed,False,False,True,True
+N821,Newnansville,821,47,John Tilman,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,16.0,single man,unknown,True,False,True,True
+N822,Newnansville,822,47,James D. Tilman,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,17.0,head of family,unknown,True,False,True,True
+N823,Newnansville,823,47,James Davis,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,24.0,single man,unknown,True,False,True,True
+N824,Newnansville,824,47,George Haud,no outcome recorded,no outcome recorded,1843.0,7.0,26.0,single man,surveyed,False,False,True,True
+N825,Newnansville,825,47,Cebern Rogers,no outcome recorded,no outcome recorded,1843.0,7.0,21.0,single man,surveyed,False,False,True,True
+N826,Newnansville,826,47,John Daugharty,sold,sold,1843.0,7.0,24.0,single man,surveyed,False,False,False,False
+N827,Newnansville,827,47,Jesse Hinkley,no outcome recorded,no outcome recorded,1843.0,7.0,25.0,single man,surveyed,False,False,True,True
+N828,Newnansville,828,47,Henry Y. Price,sold,sold,1843.0,6.0,26.0,single man,surveyed,False,False,False,False
+N829,Newnansville,829,47,Elias Dyall,no outcome recorded,no outcome recorded,1843.0,6.0,26.0,single man,surveyed,False,False,True,True
+N830,Newnansville,830,47,Harrison Cronk,failed to prove settlement in one year,annulled or cancelled,1843.0,6.0,26.0,single man,unknown,True,False,True,True
+N831,Newnansville,831,47,William Allen,no outcome recorded,no outcome recorded,1843.0,7.0,22.0,head of family,surveyed,False,False,True,True
+N832,Newnansville,832,47,Eliza S. Crews,annulled,annulled or cancelled,1843.0,7.0,5.0,head of family,not surveyed,False,True,False,True
+N833,Newnansville,833,47,Charles Weeks,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,26.0,head of family,unknown,True,False,True,True
+N834,Newnansville,834,47,Augustus E. Noyes,no outcome recorded,no outcome recorded,1843.0,7.0,26.0,single man,surveyed,False,False,True,True
+N835,Newnansville,835,47,Gideon A. Cason,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,27.0,head of family,unknown,True,False,True,True
+N836,Newnansville,836,47,Willis Chamberlain,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,27.0,head of family,unknown,True,False,True,True
+N837,Newnansville,837,47,Henry Cason,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,27.0,single man,unknown,True,False,True,True
+N838,Newnansville,838,47,Thomas Weeks,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,27.0,head of family,unknown,True,False,True,True
+N839,Newnansville,839,47,Matthew R. Cason,annulled,annulled or cancelled,1843.0,7.0,27.0,head of family,unknown,False,True,False,True
+N840,Newnansville,840,47,Charles M. Lang,no outcome recorded,no outcome recorded,1843.0,7.0,27.0,head of family,not surveyed,False,False,True,True
+N841,Newnansville,841,47,James Miller,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,27.0,head of family,unknown,True,False,True,True
+N842,Newnansville,842,47,Benjamin Mills,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,27.0,head of family,unknown,True,False,True,True
+N843,Newnansville,843,47,Thomas Robertson,no outcome recorded,no outcome recorded,1843.0,7.0,27.0,head of family,unknown,False,False,True,True
+N844,Newnansville,844,47,Thomas E. Robertson,no outcome recorded,no outcome recorded,1843.0,5.0,16.0,head of family,not surveyed,False,False,True,True
+N845,Newnansville,845,47,John E. C. Robertson,no outcome recorded,no outcome recorded,1843.0,5.0,27.0,head of family,not surveyed,False,False,True,True
+N846,Newnansville,846,47,William P. Brooker,no outcome recorded,no outcome recorded,1843.0,3.0,17.0,head of family,surveyed,False,False,True,True
+N847,Newnansville,847,47,Thomas Coverly,annulled,annulled or cancelled,1843.0,1.0,20.0,head of family,unknown,False,True,False,True
+N848,Newnansville,848,47,Wytche Fulford,no outcome recorded,no outcome recorded,1843.0,3.0,15.0,head of family,not surveyed,False,False,True,True
+N849,Newnansville,849,47,Guiton Fulford,no outcome recorded,no outcome recorded,1843.0,2.0,18.0,single man,not surveyed,False,False,True,True
+N850,Newnansville,850,47,James Whitton,no outcome recorded,no outcome recorded,1843.0,5.0,17.0,head of family,not surveyed,False,False,True,True
+N851,Newnansville,851,47,John H. Hollingsworth,no outcome recorded,no outcome recorded,1843.0,2.0,25.0,head of family,surveyed,False,False,True,True
+N852,Newnansville,852,47,Samuel Rogers,no outcome recorded,no outcome recorded,1843.0,2.0,18.0,head of family,surveyed,False,False,True,True
+N853,Newnansville,853,47,Alexander Stringer,no outcome recorded,no outcome recorded,1843.0,2.0,14.0,single man,surveyed,False,False,True,True
+N854,Newnansville,854,47,F. W. Sams,annulled,annulled or cancelled,1843.0,7.0,15.0,head of family,unknown,False,True,False,True
+N855,Newnansville,855,47,John Townsend,failed to prove settlement in one year,annulled or cancelled,1843.0,3.0,18.0,head of family,unknown,True,False,True,True
+N856,Newnansville,856,47,William Weeks,no outcome recorded,no outcome recorded,1843.0,4.0,20.0,head of family,surveyed,False,False,True,True
+N857,Newnansville,857,47,Gedliff Sherouse,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,5.0,head of family,unknown,True,False,True,True
+N858,Newnansville,858,47,Jacob Halbrook,annulled,annulled or cancelled,1843.0,3.0,9.0,head of family,not surveyed,False,True,False,True
+N913,Newnansville,913,48,Tules H. Englesman,no outcome recorded,no outcome recorded,1843.0,5.0,2.0,head of family,not surveyed,False,False,True,True
+N914,Newnansville,914,48,Robert Waterston,no outcome recorded,no outcome recorded,1843.0,6.0,19.0,single man,unknown,False,False,True,True
+N915,Newnansville,915,48,Wm. Hanby,no outcome recorded,no outcome recorded,1843.0,4.0,1.0,single man,unknown,False,False,True,True
+N916,Newnansville,916,48,John Dixon,no outcome recorded,no outcome recorded,1843.0,5.0,1.0,single man,unknown,False,False,True,True
+N917,Newnansville,917,48,John Jackson,no outcome recorded,no outcome recorded,1843.0,7.0,21.0,single man,surveyed,False,False,True,True
+N918,Newnansville,918,48,John Schrader,no outcome recorded,no outcome recorded,1843.0,7.0,17.0,single man,surveyed,False,False,True,True
+N919,Newnansville,919,48,Charles C. Macy,sold,sold,1843.0,4.0,24.0,single man,surveyed,False,False,False,False
+N920,Newnansville,920,48,Dennis McCaffrey,no outcome recorded,no outcome recorded,1843.0,7.0,20.0,single man,surveyed,False,False,True,True
+N921,Newnansville,921,48,Simon Turman,no outcome recorded,no outcome recorded,1843.0,7.0,16.0,single man,surveyed,False,False,True,True
+N922,Newnansville,922,48,Thomas J. Kenny,annulled,annulled or cancelled,1843.0,7.0,20.0,unknown,unknown,False,True,False,True
+N923,Newnansville,923,48,Samuel Caeby,annulled,annulled or cancelled,1843.0,7.0,4.0,head of family,unknown,False,True,False,True
+N924,Newnansville,924,48,Mortimer Bright,sold,sold,1843.0,7.0,4.0,head of family,surveyed,False,False,False,False
+N925,Newnansville,925,48,Asa J. Goddard,no outcome recorded,no outcome recorded,1843.0,7.0,18.0,head of family,surveyed,False,False,True,True
+N926,Newnansville,926,48,Wiley Howard,no outcome recorded,no outcome recorded,1843.0,7.0,4.0,single man,unknown,False,False,True,True
+N927,Newnansville,927,48,Jesse M. Durrence,no outcome recorded,no outcome recorded,1843.0,7.0,28.0,single man,not surveyed,False,False,True,True
+N928,Newnansville,928,48,Willoughby Tillis,no outcome recorded,no outcome recorded,1843.0,7.0,4.0,head of family,not surveyed,False,False,True,True
+N929,Newnansville,929,48,Samuel Clarey,no outcome recorded,no outcome recorded,1843.0,7.0,21.0,single man,not surveyed,False,False,True,True
+N930,Newnansville,930,48,Joseph L. Pinkston,no outcome recorded,no outcome recorded,1843.0,7.0,24.0,single man,not surveyed,False,False,True,True
+N931,Newnansville,931,48,James T. Pinkston,no outcome recorded,no outcome recorded,1843.0,7.0,4.0,single man,unknown,False,False,True,True
+N932,Newnansville,932,48,Daniel McCaffrey,no outcome recorded,no outcome recorded,1843.0,7.0,4.0,head of family,not surveyed,False,False,True,True
+N933,Newnansville,933,48,John M. Robertson,no outcome recorded,no outcome recorded,1843.0,7.0,27.0,head of family,unknown,False,False,True,True
+N934,Newnansville,934,48,Theodore Tyner,annulled,annulled or cancelled,1843.0,7.0,22.0,head of family,unknown,False,True,False,True
+N935,Newnansville,935,48,Lemuel Dexter,annulled,annulled or cancelled,1843.0,5.0,14.0,head of family,unknown,False,True,False,True
+N936,Newnansville,936,48,John Simpson,annulled,annulled or cancelled,1843.0,7.0,21.0,head of family,unknown,False,True,False,True
+N937,Newnansville,937,48,William Nelson,no outcome recorded,no outcome recorded,1843.0,2.0,21.0,single man,not surveyed,False,False,True,True
+N938,Newnansville,938,48,John Hilliard,no outcome recorded,no outcome recorded,1843.0,7.0,28.0,single man,unknown,False,False,True,True
+N939,Newnansville,939,48,Joseph Jones,no outcome recorded,no outcome recorded,1843.0,7.0,28.0,head of family,unknown,False,False,True,True
+N940,Newnansville,940,48,James Hilliard,no outcome recorded,no outcome recorded,1843.0,7.0,31.0,head of family,unknown,False,False,True,True
+N941,Newnansville,941,48,Jeremiah Smith,no outcome recorded,no outcome recorded,1843.0,7.0,11.0,head of family,unknown,False,False,True,True
+N942,Newnansville,942,48,John Harrison,no outcome recorded,no outcome recorded,1843.0,7.0,28.0,head of family,unknown,False,False,True,True
+N943,Newnansville,943,48,Wm. Henry Shepperd,no outcome recorded,no outcome recorded,1843.0,7.0,22.0,single man,unknown,False,False,True,True
+N944,Newnansville,944,48,John Tammage,no outcome recorded,no outcome recorded,1843.0,7.0,24.0,head of family,surveyed,False,False,True,True
+N945,Newnansville,945,48,Thomas Zimmer,no outcome recorded,no outcome recorded,1843.0,7.0,30.0,head of family,surveyed,False,False,True,True
+N946,Newnansville,946,48,William Roberts,no outcome recorded,no outcome recorded,1843.0,7.0,1.0,head of family,unknown,False,False,True,True
+N947,Newnansville,947,48,Isaac Bruney,sold,sold,1843.0,7.0,4.0,head of family,unknown,False,False,False,False
+N948,Newnansville,948,48,John M. Bridges,no outcome recorded,no outcome recorded,1843.0,8.0,14.0,single man,surveyed,False,False,True,True
+N949,Newnansville,949,48,,no outcome recorded,no outcome recorded,,,,unknown,unknown,False,False,True,True
+N950,Newnansville,950,48,Francis Matthews,sold,sold,1846.0,1.0,16.0,single man,surveyed,False,False,False,False
+N951,Newnansville,951,48,Simeon L. Sparkman,no outcome recorded,no outcome recorded,1846.0,2.0,24.0,single man,surveyed,False,False,True,True
+N952,Newnansville,952,48,Ashley H. Brooks,no outcome recorded,no outcome recorded,1846.0,4.0,6.0,single man,surveyed,False,False,True,True
+N953,Newnansville,953,48,Thomas J. Kenney,no outcome recorded,no outcome recorded,1846.0,2.0,8.0,single man,surveyed,False,False,True,True
+N859,Newnansville,859,48,Robert Bevan,no outcome recorded,no outcome recorded,1843.0,3.0,25.0,head of family,surveyed,False,False,True,True
+N860,Newnansville,860,48,James S. Harvey,sold,sold,1843.0,7.0,24.0,single man,surveyed,False,False,False,False
+N861,Newnansville,861,48,John S. Parish,failed to prove settlement in one year,annulled or cancelled,1843.0,2.0,20.0,head of family,unknown,True,False,True,True
+N862,Newnansville,862,48,Benjamin P. Fuller,no outcome recorded,no outcome recorded,1843.0,7.0,28.0,head of family,not surveyed,False,False,True,True
+N863,Newnansville,863,48,Lewis Daniels,failed to prove settlement in one year,annulled or cancelled,1843.0,4.0,15.0,head of family,unknown,True,False,True,True
+N864,Newnansville,864,48,Samuel Hodson,failed to prove settlement in one year,annulled or cancelled,1843.0,4.0,29.0,head of family,unknown,True,False,True,True
+N865,Newnansville,865,48,Ezekiel Smith,no outcome recorded,no outcome recorded,1843.0,7.0,6.0,single man,not surveyed,False,False,True,True
+N866,Newnansville,866,48,Rebecca Jenkins,no outcome recorded,no outcome recorded,1843.0,7.0,29.0,head of family,not surveyed,False,False,True,True
+N867,Newnansville,867,48,John Severy,no outcome recorded,no outcome recorded,1843.0,7.0,22.0,single man,surveyed,False,False,True,True
+N868,Newnansville,868,48,Lemuel Wilson,no outcome recorded,no outcome recorded,1843.0,3.0,11.0,single man,unknown,False,False,True,True
+N869,Newnansville,869,48,James T. Bevill,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,29.0,head of family,unknown,True,False,True,True
+N870,Newnansville,870,48,Carrol E. H. Robertson,no outcome recorded,no outcome recorded,1843.0,6.0,9.0,head of family,surveyed,False,False,True,True
+N871,Newnansville,871,48,Murdock Morrison,no outcome recorded,no outcome recorded,1843.0,5.0,16.0,head of family,surveyed,False,False,True,True
+N872,Newnansville,872,48,Wm. D. Branch,no outcome recorded,no outcome recorded,1843.0,5.0,25.0,head of family,surveyed,False,False,True,True
+N873,Newnansville,873,48,Simeon Harvey,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,24.0,head of family,unknown,True,False,True,True
+N874,Newnansville,874,48,John C. Mink,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,29.0,head of family,unknown,True,False,True,True
+N875,Newnansville,875,48,Stephen Dampcer,failed to prove settlement in one year,annulled or cancelled,1843.0,3.0,21.0,head of family,unknown,True,False,True,True
+N876,Newnansville,876,48,Charles Hollinghed,no outcome recorded,no outcome recorded,1843.0,5.0,19.0,head of family,not surveyed,False,False,True,True
+N877,Newnansville,877,48,John Conrad Dalwig,no outcome recorded,no outcome recorded,1843.0,6.0,7.0,head of family,not surveyed,False,False,True,True
+N878,Newnansville,878,48,John H. Hicks,no outcome recorded,no outcome recorded,1843.0,7.0,14.0,single man,surveyed,False,False,True,True
+N879,Newnansville,879,48,John Weeks,no outcome recorded,no outcome recorded,1843.0,7.0,19.0,single man,surveyed,False,False,True,True
+N880,Newnansville,880,48,Joseph Moore,no outcome recorded,no outcome recorded,1843.0,7.0,19.0,head of family,surveyed,False,False,True,True
+N881,Newnansville,881,48,John Brooks,no outcome recorded,no outcome recorded,1843.0,7.0,20.0,single man,unknown,False,False,True,True
+N882,Newnansville,882,48,Thomas Weeks,rejected,rejected or refused,1843.0,7.0,31.0,single man,not surveyed,False,False,False,False
+N883,Newnansville,883,48,"John Weeks, jr",no outcome recorded,no outcome recorded,1843.0,7.0,31.0,head of family,surveyed,False,False,True,True
+N884,Newnansville,884,48,Ezekiel Glazier,no outcome recorded,no outcome recorded,1843.0,7.0,12.0,single man,not surveyed,False,False,True,True
+N885,Newnansville,885,48,Thomas Piper,no outcome recorded,no outcome recorded,1843.0,7.0,16.0,single man,not surveyed,False,False,True,True
+N886,Newnansville,886,48,John Curry,annulled,annulled or cancelled,1843.0,7.0,31.0,single man,surveyed,False,True,False,True
+N887,Newnansville,887,48,Stephen Fagan,failed to prove settlement in one year,annulled or cancelled,1843.0,1.0,14.0,head of family,unknown,True,False,True,True
+N888,Newnansville,888,48,James M. Bates,failed to prove settlement in one year,annulled or cancelled,1843.0,5.0,17.0,single man,unknown,True,False,True,True
+N889,Newnansville,889,48,Francis M. Durrence,no outcome recorded,no outcome recorded,1843.0,3.0,18.0,single man,not surveyed,False,False,True,True
+N890,Newnansville,890,48,John Knight,no outcome recorded,no outcome recorded,1843.0,7.0,21.0,head of family,not surveyed,False,False,True,True
+N891,Newnansville,891,48,Antonio Gaptiso,no outcome recorded,no outcome recorded,1843.0,4.0,25.0,head of family,unknown,False,False,True,True
+N892,Newnansville,892,48,Manuel Chevis,no outcome recorded,no outcome recorded,1843.0,5.0,25.0,head of family,unknown,False,False,True,True
+N893,Newnansville,893,48,Asa Whitehurst,no outcome recorded,no outcome recorded,1843.0,7.0,12.0,single man,unknown,False,False,True,True
+N894,Newnansville,894,48,Israel M. Stewart,no outcome recorded,no outcome recorded,1843.0,2.0,11.0,head of family,unknown,False,False,True,True
+N895,Newnansville,895,48,Nehemiah Hall,no outcome recorded,no outcome recorded,1843.0,7.0,12.0,head of family,unknown,False,False,True,True
+N896,Newnansville,896,48,John W. Stewart,no outcome recorded,no outcome recorded,1843.0,2.0,11.0,head of family,surveyed,False,False,True,True
+N897,Newnansville,897,48,Shadrack Handcock,no outcome recorded,no outcome recorded,1843.0,5.0,22.0,head of family,not surveyed,False,False,True,True
+N898,Newnansville,898,48,Wm. H. Handcock,no outcome recorded,no outcome recorded,1843.0,5.0,2.0,head of family,not surveyed,False,False,True,True
+N899,Newnansville,899,48,Henry W. Handcock,no outcome recorded,no outcome recorded,1843.0,3.0,14.0,head of family,unknown,False,False,True,True
+N900,Newnansville,900,48,Cullen D. Spencer,no outcome recorded,no outcome recorded,1843.0,7.0,1.0,single man,not surveyed,False,False,True,True
+N901,Newnansville,901,48,Wm. H. C. Hendrick,no outcome recorded,no outcome recorded,1843.0,6.0,22.0,single man,unknown,False,False,True,True
+N902,Newnansville,902,48,Alfred H. Jones,annulled,annulled or cancelled,1843.0,7.0,12.0,single man,unknown,False,True,False,True
+N903,Newnansville,903,48,Benjamin Moody,annulled,annulled or cancelled,1843.0,7.0,24.0,single man,unknown,False,True,False,True
+N904,Newnansville,904,48,Joseph J. Knight,no outcome recorded,no outcome recorded,1843.0,7.0,17.0,head of family,not surveyed,False,False,True,True
+N905,Newnansville,905,48,Elisha Carter,no outcome recorded,no outcome recorded,1842.0,12.0,17.0,head of family,not surveyed,False,False,True,True
+N906,Newnansville,906,48,John Newson,no outcome recorded,no outcome recorded,1843.0,4.0,4.0,head of family,not surveyed,False,False,True,True
+N907,Newnansville,907,48,Joseph Robles,no outcome recorded,no outcome recorded,1843.0,3.0,21.0,head of family,surveyed,False,False,True,True
+N908,Newnansville,908,48,Aaron M. Geiger,no outcome recorded,no outcome recorded,1843.0,6.0,30.0,single man,unknown,False,False,True,True
+N909,Newnansville,909,48,Christ'r M. Vaught,no outcome recorded,no outcome recorded,1843.0,4.0,24.0,head of family,surveyed,False,False,True,True
+N910,Newnansville,910,48,John Talmadge,no outcome recorded,no outcome recorded,1843.0,1.0,30.0,head of family,not surveyed,False,False,True,True
+N911,Newnansville,911,48,James W. Gill,no outcome recorded,no outcome recorded,1843.0,4.0,17.0,head of family,not surveyed,False,False,True,True
+N912,Newnansville,912,48,Wm. P. Allen,no outcome recorded,no outcome recorded,1843.0,4.0,19.0,head of family,surveyed,False,False,True,True
+S111,St. Augustine,111,62,Eliza Glenn,no outcome recorded,no outcome recorded,,5.0,16.0,head of family,not surveyed,False,False,True,True
+S112,St. Augustine,112,62,George Houston,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S113,St. Augustine,113,62,Augustus J. Vaughn,no outcome recorded,no outcome recorded,,,,single man,surveyed,False,False,True,True
+S114,St. Augustine,114,62,William J. Morgan,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S115,St. Augustine,115,62,Louis H. Rossignol,no outcome recorded,no outcome recorded,,,,single man,surveyed,False,False,True,True
+S116,St. Augustine,116,62,Ezekiel Brown,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S117,St. Augustine,117,62,William Wilkie,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
+S118,St. Augustine,118,62,John D. Sheldon,no outcome recorded,no outcome recorded,,6.0,1.0,head of family,not surveyed,False,False,True,True
+S119,St. Augustine,119,62,Ambrose Cooper,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S120,St. Augustine,120,62,William H. Williams,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S121,St. Augustine,121,62,John A. Stoatz,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S122,St. Augustine,122,62,Jacob Bailer,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
+S123,St. Augustine,123,62,Jacob Smith,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S124,St. Augustine,124,62,John Zierman,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S125,St. Augustine,125,62,John Irwin,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S126,St. Augustine,126,62,Thomas Rock,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S127,St. Augustine,127,62,Henry Geiger,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S128,St. Augustine,128,62,William B. Davis,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S129,St. Augustine,129,62,John S. Harmans,no outcome recorded,no outcome recorded,,,,head of family,surveyed,False,False,True,True
+S130,St. Augustine,130,62,N. T. Merrill,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S131,St. Augustine,131,62,"George Petty, sen",no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S132,St. Augustine,132,62,Walter Howe,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S133,St. Augustine,133,62,Owen Quigley,no outcome recorded,no outcome recorded,,,,head of family,surveyed,False,False,True,True
+S134,St. Augustine,134,62,Patrick Quigley,no outcome recorded,no outcome recorded,,,,head of family,surveyed,False,False,True,True
+S135,St. Augustine,135,62,Susannah Brown,no outcome recorded,no outcome recorded,,,,head of family,surveyed,False,False,True,True
+S136,St. Augustine,136,62,Philip C. Sneden,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S137,St. Augustine,137,62,William Lowe,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S138,St. Augustine,138,62,Thomas Lowe,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S139,St. Augustine,139,62,John Lowe,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S140,St. Augustine,140,62,William B. Michell,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S141,St. Augustine,141,62,Samuel Kemp,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S142,St. Augustine,142,62,George Curry,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S143,St. Augustine,143,62,John Curry,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S144,St. Augustine,144,62,H. Albury,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S145,St. Augustine,145,62,Ebahart Wienges,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S146,St. Augustine,146,62,Loring D. Hall,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S147,St. Augustine,147,62,Michael Rudler,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S148,St. Augustine,148,62,Samuel Russell,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S149,St. Augustine,149,62,S. W. Cunningham,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S150,St. Augustine,150,62,Edward Bush,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S151,St. Augustine,151,62,"J. P. Boyd, jr",no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S152,St. Augustine,152,62,E. W. Kocker,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S153,St. Augustine,153,62,William Proctor,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S154,St. Augustine,154,62,William Russell,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S155,St. Augustine,155,62,Isaac Russell,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S156,St. Augustine,156,62,C. C. Hill,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S157,St. Augustine,157,62,John W. Hutchinson,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S158,St. Augustine,158,62,J. P. Belknap,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S159,St. Augustine,159,62,Algerson S. Speer,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S160,St. Augustine,160,62,Samuel B. Barkley,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S161,St. Augustine,161,62,James H. McRory,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S162,St. Augustine,162,62,John Broward,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S163,St. Augustine,163,62,Jesse Gardner,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
+S164,St. Augustine,164,62,Samuel Taylor,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S165,St. Augustine,165,62,Charles Shultz,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S166,St. Augustine,166,62,James B. Caywood,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S167,St. Augustine,167,62,R. B. Taylor,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S168,St. Augustine,168,62,John Basford,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S169,St. Augustine,169,62,Jacob G. Soule,annulled,annulled or cancelled,,6.0,29.0,head of family,not surveyed,False,True,False,True
+S170,St. Augustine,170,62,Charles S. Gorman,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S171,St. Augustine,171,62,O. Baxter,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S172,St. Augustine,172,62,John Moore,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S173,St. Augustine,173,62,William H. Vernon,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S174,St. Augustine,174,62,Thomas C. Mitchell,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S175,St. Augustine,175,62,William Capers,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S176,St. Augustine,176,62,James D. Mason,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S177,St. Augustine,177,62,James Kennedy,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S178,St. Augustine,178,62,Charles W. Henderson,no outcome recorded,no outcome recorded,,7.0,3.0,head of family,not surveyed,False,False,True,True
+S179,St. Augustine,179,62,Charles Scobie,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S180,St. Augustine,180,62,William Heath,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S181,St. Augustine,181,62,James A. Boyd,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S182,St. Augustine,182,62,William Perry,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S183,St. Augustine,183,62,George Marshall,no outcome recorded,no outcome recorded,,,,head of family,surveyed,False,False,True,True
+S184,St. Augustine,184,62,Thomas Marshall,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S185,St. Augustine,185,62,John R. Mitchell,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S186,St. Augustine,186,62,James Hardenbrook,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S187,St. Augustine,187,62,William A. Andrews,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S188,St. Augustine,188,62,William P. Rose,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S189,St. Augustine,189,62,Thomas Hall,no outcome recorded,no outcome recorded,,,,unknown,not surveyed,False,False,True,True
+S190,St. Augustine,190,62,John M. Palin,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
+S191,St. Augustine,191,62,Arthur Magee,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S192,St. Augustine,192,62,George Center,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S193,St. Augustine,193,62,Robert R. Reid,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S194,St. Augustine,194,62,Lewis Coxetter,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S195,St. Augustine,195,62,William Burnham,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S196,St. Augustine,196,62,Alexander R. Rose,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S197,St. Augustine,197,62,John L. Knapp,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S198,St. Augustine,198,62,A. F. Woods,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S199,St. Augustine,199,62,John E. Garey,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S200,St. Augustine,200,62,Joseph Sanchez,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S201,St. Augustine,201,62,Walter D. Evertson,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S202,St. Augustine,202,62,Gilbert S. Herbert,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S203,St. Augustine,203,62,John Caldwell,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S204,St. Augustine,204,62,Robert Roberts,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S205,St. Augustine,205,62,Gabriel Seely,abandoned or never occupied,annulled or cancelled,,,,single man,not surveyed,True,False,True,True
+S206,St. Augustine,206,62,D. Richards,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S207,St. Augustine,207,62,L. H. Hearn,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S208,St. Augustine,208,62,M. H. Bell,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S209,St. Augustine,209,62,S. C. Benjamin,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S210,St. Augustine,210,62,Chauncey L. Hatch,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S211,St. Augustine,211,62,William C. Cobb,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S212,St. Augustine,212,62,William A. Cobb,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S213,St. Augustine,213,62,Wm. F. Jackson,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S214,St. Augustine,214,62,D. F. Trammell,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S215,St. Augustine,215,62,Robert Trayler,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S216,St. Augustine,216,62,Samuel Gibson,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S217,St. Augustine,217,62,Thomas Oxlade,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S218,St. Augustine,218,62,Theodore F. Kinney,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S219,St. Augustine,219,62,E. F. Barnard,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S220,St. Augustine,220,62,John R. Tillon,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S221,St. Augustine,221,62,Joseph Lyon,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S222,St. Augustine,222,62,Diogenes McKay,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S223,St. Augustine,223,62,John L. Houston,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S224,St. Augustine,224,62,Sebastian Rudler,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S225,St. Augustine,225,62,Edward Campbell,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S226,St. Augustine,226,62,Thomas E. Hitt,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S227,St. Augustine,227,63,Richard J. Browne,no outcome recorded,no outcome recorded,,7.0,16.0,head of family,not surveyed,False,False,True,True
+S228,St. Augustine,228,63,Jacob R. Davis,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S229,St. Augustine,229,63,Henry J. Denekla,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S230,St. Augustine,230,63,William Fritts,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S231,St. Augustine,231,63,George H. Brinker,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S232,St. Augustine,232,63,Peter Jansen,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S233,St. Augustine,233,63,Daniel H. Hite,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S234,St. Augustine,234,63,George Gorton,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S235,St. Augustine,235,63,William G. Green,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S236,St. Augustine,236,63,C. L. Brayton,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S237,St. Augustine,237,63,Edmund D. Howse,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S238,St. Augustine,238,63,Daniel F. Hitt,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S239,St. Augustine,239,63,Uriah Hitt,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S240,St. Augustine,240,63,Thomas F. Kinney,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S241,St. Augustine,241,63,John P. Gallagher,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S242,St. Augustine,242,63,James D. McVane,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S243,St. Augustine,243,63,Charles H. Neimeyer,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S244,St. Augustine,244,63,James A. Pool,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S245,St. Augustine,245,63,James Price,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S246,St. Augustine,246,63,Emanuel Gomez,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S247,St. Augustine,247,63,Peter Worthington,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S248,St. Augustine,248,63,Gibbons M. Taylor,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S249,St. Augustine,249,63,John Smith,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S250,St. Augustine,250,63,Littleton Godwin,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S251,St. Augustine,251,63,Samuel D. Houston,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S252,St. Augustine,252,63,Daniel McLees,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S253,St. Augustine,253,63,Robert Davis,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S254,St. Augustine,254,63,John Lauderdale,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S255,St. Augustine,255,63,Henry R. Doolittle,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
+S256,St. Augustine,256,63,Frederick Wilkie,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S257,St. Augustine,257,63,Hammon Hazzard,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S258,St. Augustine,258,63,James R. Woodland,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S259,St. Augustine,259,63,Robert Prentiss,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S260,St. Augustine,260,63,William Gould,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S261,St. Augustine,261,63,Lewis Golder,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
+S262,St. Augustine,262,63,John Williams,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S263,St. Augustine,263,63,Enoch D. Collins,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S264,St. Augustine,264,63,Henry King,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S265,St. Augustine,265,63,Theodore C. Hearn,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S266,St. Augustine,266,63,"Michael Hearn, sen.",no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S267,St. Augustine,267,63,"Michael Hearn, jun.",no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S268,St. Augustine,268,63,Richard Y. Hall,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
+S269,St. Augustine,269,63,A. H. Delancey,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S270,St. Augustine,270,63,Francis A. Mabrity,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S271,St. Augustine,271,63,Stephen Hull,no outcome recorded,no outcome recorded,,,,single man,surveyed,False,False,True,True
+S272,St. Augustine,272,63,Aaron Jernigan,no outcome recorded,no outcome recorded,,,,single man,surveyed,False,False,True,True
+S273,St. Augustine,273,63,Isaac Jernigan,no outcome recorded,no outcome recorded,,,,single man,surveyed,False,False,True,True
+S274,St. Augustine,274,63,Ora Carpenter,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S275,St. Augustine,275,63,James Moore,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S276,St. Augustine,276,63,Jonathan Lyon,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S277,St. Augustine,277,63,"B. F. Witner, jr.",no outcome recorded,no outcome recorded,,,,head of family,surveyed,False,False,True,True
+S278,St. Augustine,278,63,James M. Palin,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S279,St. Augustine,279,63,Allan R. McCall,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S280,St. Augustine,280,63,John B. McCall,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S281,St. Augustine,281,63,R. R. Fletcher,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
+S282,St. Augustine,282,63,Santiago R. Sanchez,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S283,St. Augustine,283,63,Joseph Delespine,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S284,St. Augustine,284,63,David R. Edwards,abandoned or never occupied,annulled or cancelled,,,,single man,not surveyed,True,False,True,True
+S285,St. Augustine,285,63,James Johnson,no outcome recorded,no outcome recorded,,7.0,22.0,head of family,not surveyed,False,False,True,True
+S286,St. Augustine,286,63,Samuel H. Williams,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S287,St. Augustine,287,63,Salisbury Haley,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S288,St. Augustine,288,63,Hammond Libby,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S289,St. Augustine,289,63,Andrew Floyd,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S290,St. Augustine,290,63,J. W. Herbert,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S291,St. Augustine,291,63,Henry Arnold,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S292,St. Augustine,292,63,John B. Evans,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
+S293,St. Augustine,293,63,Francis Holden,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S294,St. Augustine,294,63,John Walters,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S295,St. Augustine,295,63,Cornelius Dupont,no outcome recorded,no outcome recorded,,,,single man,surveyed,False,False,True,True
+S296,St. Augustine,296,63,Ezra Harris,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S297,St. Augustine,297,63,A. G. Hurlburt,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S298,St. Augustine,298,63,Thomas H. Weightman,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
+S299,St. Augustine,299,63,Clara Snair,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
+S300,St. Augustine,300,63,"H. E. Vincent, jr.",annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
+S301,St. Augustine,301,63,H. E. Vincent,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
+S302,St. Augustine,302,63,H. E. Vincent,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
+S303,St. Augustine,303,63,T. D. Box,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S304,St. Augustine,304,63,Peter G. Hearne,annulled,annulled or cancelled,,,,single man,surveyed,False,True,False,True
+S305,St. Augustine,305,63,James Garrow,annulled,annulled or cancelled,,,,head of family,surveyed,False,True,False,True
+S306,St. Augustine,306,63,Augustin Frederick,annulled,annulled or cancelled,,8.0,1.0,head of family,not surveyed,False,True,False,True
+S307,St. Augustine,307,63,James Manahan,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
+S308,St. Augustine,308,63,Josephine Walter,no outcome recorded,no outcome recorded,,,,unknown,not surveyed,False,False,True,True
+S309,St. Augustine,309,63,T. Douglass,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
+S310,St. Augustine,310,63,F. J. Rudler,abandoned or never occupied,annulled or cancelled,,,,head of family,not surveyed,True,False,True,True
+S311,St. Augustine,311,63,J. T. Berry,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S312,St. Augustine,312,63,William M. Frazer,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
+S313,St. Augustine,313,63,Anthony Burdell,abandoned or never occupied,annulled or cancelled,,,,unknown,not surveyed,True,False,True,True
+S314,St. Augustine,314,63,Isadore Bartow,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
+S315,St. Augustine,315,63,George H. Frazer,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
+S316,St. Augustine,316,63,J. L. Frazer,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
+S317,St. Augustine,317,63,Diana Thompson,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
+S318,St. Augustine,318,63,R. C. Thompson,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
+S319,St. Augustine,319,63,William Bell,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
+S320,St. Augustine,320,63,John C. Leitner,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
+S321,St. Augustine,321,63,Norman C. Cady,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
+S322,St. Augustine,322,63,Michael Gallaher,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
+S323,St. Augustine,323,63,William A. Read,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
+S324,St. Augustine,324,63,Charles Kaple,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
+S325,St. Augustine,325,63,A. P. Rudler,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
+S326,St. Augustine,326,63,J. S. M. Baldwin,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
+S327,St. Augustine,327,63,Theodore G. Hearn,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
+S328,St. Augustine,328,63,John B. Stow,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
+S329,St. Augustine,329,63,Frederick Loring,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
+S330,St. Augustine,330,63,George Robinson,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
+S331,St. Augustine,331,63,B. S. Newcomb,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
+S332,St. Augustine,332,63,Henrietta Pool,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
+S333,St. Augustine,333,63,Hiliard Burnham,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
+S334,St. Augustine,334,63,Enos Withington,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
+S335,St. Augustine,335,63,Evelina T. Pool,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
+S336,St. Augustine,336,63,C. A. M. Mitchell,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
+S337,St. Augustine,337,63,Abraham Cato,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
+S338,St. Augustine,338,63,Alexander Scranton,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
+S339,St. Augustine,339,63,Francis Richard,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
+S340,St. Augustine,340,63,John B. Murphy,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
+S341,St. Augustine,341,64,B. C. Dimick,annulled,annulled or cancelled,,8.0,2.0,single man,unknown,False,True,False,True
+S342,St. Augustine,342,64,William M. Hight,no outcome recorded,no outcome recorded,,,,head of family,unknown,False,False,True,True
+S343,St. Augustine,343,64,Francis Midlam,annulled,annulled or cancelled,,,,head of family,unknown,False,True,False,True
+S344,St. Augustine,344,64,Sebron Richardson,abandoned or never occupied,annulled or cancelled,,,,unknown,unknown,True,False,True,True
+S345,St. Augustine,345,64,George W. Ashby,annulled,annulled or cancelled,,,,single man,unknown,False,True,False,True
+S346,St. Augustine,346,64,Charles D. Young,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
+S347,St. Augustine,347,64,Lawrence N. James,abandoned or never occupied,annulled or cancelled,,,,unknown,unknown,True,False,True,True
+S348,St. Augustine,348,64,Thaddeus S. Stoy,annulled,annulled or cancelled,,,,head of family,unknown,False,True,False,True
+S349,St. Augustine,349,64,Benjamin Douglass,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
+S350,St. Augustine,350,64,J. W. Weightman,annulled,annulled or cancelled,,,,single man,unknown,False,True,False,True
+S351,St. Augustine,351,64,Anna Winter,annulled,annulled or cancelled,,,,head of family,unknown,False,True,False,True
+S352,St. Augustine,352,64,William S. Alexander,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
+S353,St. Augustine,353,64,Eliza Attaway,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
+S354,St. Augustine,354,64,John P. Neyland,annulled,annulled or cancelled,,,,single man,unknown,False,True,False,True
+S355,St. Augustine,355,64,Paul Pritchard,annulled,annulled or cancelled,,,,head of family,unknown,False,True,False,True
+S356,St. Augustine,356,64,James H. Gardner,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
+S357,St. Augustine,357,64,James W. Lamkin,annulled,annulled or cancelled,,,,single man,unknown,False,True,False,True
+S358,St. Augustine,358,64,James Higginbotham,annulled,annulled or cancelled,,,,head of family,unknown,False,True,False,True
+S359,St. Augustine,359,64,Anthony G. Richards,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
+S360,St. Augustine,360,64,John R. Evertson,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
+S361,St. Augustine,361,64,Obadiah Stoddard,annulled,annulled or cancelled,,,,single man,unknown,False,True,False,True
+S362,St. Augustine,362,64,Rafael A. De la Torre,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
+S363,St. Augustine,363,64,Charles E. Sullivan,annulled,annulled or cancelled,,,,head of family,unknown,False,True,False,True
+S364,St. Augustine,364,64,Theodore J. Flotard,annulled,annulled or cancelled,,,,single man,unknown,False,True,False,True
+S365,St. Augustine,365,64,Adele Flotard,annulled,annulled or cancelled,,,,head of family,unknown,False,True,False,True
+S366,St. Augustine,366,64,Seymour Halliday,annulled,annulled or cancelled,,,,single man,unknown,False,True,False,True
+S367,St. Augustine,367,64,William Benson,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
+S368,St. Augustine,368,64,John G. McGillvary,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
+S1,St. Augustine,1,65,Frederick Weedon,no outcome recorded,no outcome recorded,1842.0,10.0,11.0,head of family,not surveyed,False,False,True,True
+S2,St. Augustine,2,65,Jesse A. Brush,annulled,annulled or cancelled,1842.0,11.0,25.0,head of family,unknown,False,True,False,True
+S3,St. Augustine,3,65,John Simpson,no outcome recorded,no outcome recorded,1842.0,12.0,7.0,head of family,surveyed,False,False,True,True
+S4,St. Augustine,4,65,Peter Hale,no outcome recorded,no outcome recorded,1842.0,12.0,7.0,single man,unknown,False,False,True,True
+S5,St. Augustine,5,65,Nicholas Shepherd,no outcome recorded,no outcome recorded,1842.0,12.0,7.0,unknown,surveyed,False,False,True,True
+S6,St. Augustine,6,65,John Townsend,no outcome recorded,no outcome recorded,1842.0,12.0,7.0,unknown,unknown,False,False,True,True
+S7,St. Augustine,7,65,John C. Houston,no outcome recorded,no outcome recorded,1842.0,12.0,7.0,head of family,surveyed,False,False,True,True
+S8,St. Augustine,8,65,Henry C. De Masters,no outcome recorded,no outcome recorded,1842.0,12.0,7.0,head of family,surveyed,False,False,True,True
+S9,St. Augustine,9,65,William B. Kelly,no outcome recorded,no outcome recorded,1842.0,12.0,7.0,single man,unknown,False,False,True,True
+S10,St. Augustine,10,65,H. A. Crane,no outcome recorded,no outcome recorded,1842.0,12.0,7.0,head of family,surveyed,False,False,True,True
+S11,St. Augustine,11,65,Dudley B. Comstock,no outcome recorded,no outcome recorded,1843.0,1.0,11.0,single man,unknown,False,False,True,True
+S12,St. Augustine,12,65,George Patten,no outcome recorded,no outcome recorded,1843.0,1.0,12.0,head of family,not surveyed,False,False,True,True
+S13,St. Augustine,13,65,Charles Sutton,no outcome recorded,no outcome recorded,1843.0,1.0,13.0,head of family,not surveyed,False,False,True,True
+S14,St. Augustine,14,65,Peter York,no outcome recorded,no outcome recorded,1843.0,1.0,18.0,single man,unknown,False,False,True,True
+S15,St. Augustine,15,65,Malvina York,no outcome recorded,no outcome recorded,1843.0,1.0,18.0,head of family,unknown,False,False,True,True
+S16,St. Augustine,16,65,James H. Russell,no outcome recorded,no outcome recorded,1843.0,1.0,18.0,head of family,unknown,False,False,True,True
+S17,St. Augustine,17,65,John S. Hutchinson,no outcome recorded,no outcome recorded,1843.0,1.0,19.0,head of family,unknown,False,False,True,True
+S18,St. Augustine,18,65,Charles Loring,no outcome recorded,no outcome recorded,1843.0,1.0,23.0,single man,unknown,False,False,True,True
+S19,St. Augustine,19,65,Reuben H. Pinkham,no outcome recorded,no outcome recorded,1843.0,1.0,27.0,head of family,unknown,False,False,True,True
+S20,St. Augustine,20,65,"Frederick Weedon, jr",no outcome recorded,no outcome recorded,1843.0,2.0,7.0,single man,unknown,False,False,True,True
+S21,St. Augustine,21,65,Cornelius Taylor,sold,sold,1843.0,2.0,8.0,head of family,surveyed,False,False,False,False
+S22,St. Augustine,22,65,Daniel Hall,annulled,annulled or cancelled,1843.0,2.0,8.0,head of family,unknown,False,True,False,True
+S23,St. Augustine,23,65,John Ivers,failed to prove settlement in one year,annulled or cancelled,1843.0,2.0,17.0,head of family,not surveyed,True,False,True,True
+S24,St. Augustine,24,65,Thomas Cosby,failed to prove settlement in one year,annulled or cancelled,1843.0,2.0,17.0,head of family,unknown,True,False,True,True
+S25,St. Augustine,25,65,Patrick Fogarty,annulled,annulled or cancelled,1843.0,2.0,17.0,head of family,unknown,False,True,False,True
+S26,St. Augustine,26,65,Cornelius Rogers,annulled,annulled or cancelled,1843.0,2.0,17.0,head of family,unknown,False,True,False,True
+S27,St. Augustine,27,65,R. R. Fletcher,annulled,annulled or cancelled,1843.0,3.0,1.0,head of family,not surveyed,False,True,False,True
+S28,St. Augustine,28,65,John T. Williams,annulled,annulled or cancelled,1843.0,3.0,4.0,single man,unknown,False,True,False,True
+S29,St. Augustine,29,65,Walter D. Evertson,annulled,annulled or cancelled,1843.0,3.0,10.0,single man,unknown,False,True,False,True
+S30,St. Augustine,30,65,Samuel A. Turner,no outcome recorded,no outcome recorded,1843.0,3.0,10.0,single man,unknown,False,False,True,True
+S31,St. Augustine,31,65,John B. Hutchins,annulled,annulled or cancelled,1843.0,3.0,14.0,head of family,unknown,False,True,False,True
+S32,St. Augustine,32,65,William Edwards,no outcome recorded,no outcome recorded,1843.0,3.0,14.0,single man,not surveyed,False,False,True,True
+S33,St. Augustine,33,65,Thomas T. Russell,annulled,annulled or cancelled,1843.0,3.0,15.0,head of family,unknown,False,True,False,True
+S34,St. Augustine,34,65,Edward De Cottes,annulled,annulled or cancelled,1843.0,3.0,15.0,head of family,unknown,False,True,False,True
+S35,St. Augustine,35,65,John Carreras,annulled,annulled or cancelled,1843.0,3.0,15.0,unknown,unknown,False,True,False,True
+S36,St. Augustine,36,65,Stephen Carreras,annulled,annulled or cancelled,1843.0,3.0,15.0,single man,unknown,False,True,False,True
+S37,St. Augustine,37,65,Richard Carreras,annulled,annulled or cancelled,1843.0,3.0,15.0,unknown,unknown,False,True,False,True
+S38,St. Augustine,38,65,Jacob Zylstra,annulled,annulled or cancelled,1843.0,3.0,15.0,head of family,unknown,False,True,False,True
+S39,St. Augustine,39,65,John P. Zylstra,no outcome recorded,no outcome recorded,1843.0,3.0,15.0,single man,not surveyed,False,False,True,True
+S40,St. Augustine,40,65,Benjamin J. Zylstra,no outcome recorded,no outcome recorded,1843.0,3.0,15.0,head of family,not surveyed,False,False,True,True
+S41,St. Augustine,41,65,Peter C. Zylstra,no outcome recorded,no outcome recorded,1843.0,3.0,15.0,head of family,not surveyed,False,False,True,True
+S42,St. Augustine,42,65,Douglass Dummett,no outcome recorded,no outcome recorded,1843.0,3.0,16.0,head of family,not surveyed,False,False,True,True
+S43,St. Augustine,43,65,Vento T. Aguian,annulled,annulled or cancelled,1843.0,3.0,18.0,single man,unknown,False,True,False,True
+S44,St. Augustine,44,65,Andrew J. Hedrick,no outcome recorded,no outcome recorded,1843.0,3.0,22.0,single man,unknown,False,False,True,True
+S45,St. Augustine,45,65,William W. Loring,no outcome recorded,no outcome recorded,1843.0,3.0,23.0,single man,unknown,False,False,True,True
+S46,St. Augustine,46,65,James M. Janney,no outcome recorded,no outcome recorded,1843.0,3.0,23.0,head of family,unknown,False,False,True,True
+S47,St. Augustine,47,65,John Baker,no outcome recorded,no outcome recorded,1843.0,3.0,30.0,single man,unknown,False,False,True,True
+S48,St. Augustine,48,65,William B. Fail,no outcome recorded,no outcome recorded,1843.0,3.0,30.0,head of family,unknown,False,False,True,True
+S49,St. Augustine,49,65,William Hunton,no outcome recorded,no outcome recorded,1843.0,3.0,30.0,single man,unknown,False,False,True,True
+S50,St. Augustine,50,65,John O. Bethell,no outcome recorded,no outcome recorded,1843.0,3.0,30.0,head of family,unknown,False,False,True,True
+S51,St. Augustine,51,65,Cornelius Dupont,annulled,annulled or cancelled,1843.0,3.0,31.0,single man,unknown,False,True,False,True
+S52,St. Augustine,52,65,James Stevens,annulled,annulled or cancelled,1843.0,4.0,14.0,head of family,unknown,False,True,False,True
+S53,St. Augustine,53,65,John Dick,annulled,annulled or cancelled,1843.0,4.0,14.0,single man,unknown,False,True,False,True
+S54,St. Augustine,54,65,Tobias Martin,annulled,annulled or cancelled,1843.0,4.0,14.0,single man,unknown,False,True,False,True
+S55,St. Augustine,55,65,Vincent Lee,no outcome recorded,no outcome recorded,1843.0,4.0,15.0,head of family,surveyed,False,False,True,True
+S56,St. Augustine,56,65,Merrit Halstead,no outcome recorded,no outcome recorded,1843.0,4.0,16.0,head of family,not surveyed,False,False,True,True
+S57,St. Augustine,57,65,William D. Ward,no outcome recorded,no outcome recorded,1843.0,4.0,16.0,head of family,surveyed,False,False,True,True
+S58,St. Augustine,58,65,Charles G. Graham,no outcome recorded,no outcome recorded,1843.0,4.0,16.0,single man,not surveyed,False,False,True,True
+S59,St. Augustine,59,65,Mills O. Burnham,no outcome recorded,no outcome recorded,1843.0,4.0,16.0,single man,not surveyed,False,False,True,True
+S60,St. Augustine,60,65,Archibald Simpson,no outcome recorded,no outcome recorded,1843.0,4.0,16.0,head of family,not surveyed,False,False,True,True
+S61,St. Augustine,61,65,Aaron Langfair,no outcome recorded,no outcome recorded,1843.0,4.0,16.0,head of family,not surveyed,False,False,True,True
+S62,St. Augustine,62,65,Ossian B. Hart,no outcome recorded,no outcome recorded,1843.0,4.0,17.0,single man,not surveyed,False,False,True,True
+S63,St. Augustine,63,65,Samuel H. Peck,no outcome recorded,no outcome recorded,1843.0,4.0,17.0,head of family,not surveyed,False,False,True,True
+S64,St. Augustine,64,65,George Rex,no outcome recorded,no outcome recorded,1843.0,4.0,17.0,head of family,not surveyed,False,False,True,True
+S65,St. Augustine,65,65,Edward J. Stow,no outcome recorded,no outcome recorded,1843.0,4.0,17.0,single man,not surveyed,False,False,True,True
+S66,St. Augustine,66,65,Hiram C. Stow,no outcome recorded,no outcome recorded,1843.0,4.0,17.0,single man,not surveyed,False,False,True,True
+S67,St. Augustine,67,65,Stephen H. Beceroft,no outcome recorded,no outcome recorded,1843.0,4.0,17.0,single man,not surveyed,False,False,True,True
+S68,St. Augustine,68,65,Paul McCormick,no outcome recorded,no outcome recorded,1843.0,4.0,18.0,single man,not surveyed,False,False,True,True
+S69,St. Augustine,69,65,John Barker,no outcome recorded,no outcome recorded,1843.0,4.0,19.0,single man,surveyed,False,False,True,True
+S70,St. Augustine,70,65,George W. Cole,no outcome recorded,no outcome recorded,1843.0,4.0,19.0,single man,not surveyed,False,False,True,True
+S71,St. Augustine,71,65,Alfred A. Willis,no outcome recorded,no outcome recorded,1843.0,4.0,19.0,head of family,unknown,False,False,True,True
+S72,St. Augustine,72,65,William H. Fountleroy,no outcome recorded,no outcome recorded,1843.0,4.0,20.0,single man,not surveyed,False,False,True,True
+S73,St. Augustine,73,65,Richard H. Barrett,annulled,annulled or cancelled,1843.0,4.0,22.0,head of family,not surveyed,False,True,False,True
+S74,St. Augustine,74,65,Patrick O'Connor,annulled,annulled or cancelled,1843.0,4.0,22.0,single man,unknown,False,True,False,True
+S75,St. Augustine,75,65,Luke Johns,annulled,annulled or cancelled,1843.0,4.0,22.0,head of family,not surveyed,False,True,False,True
+S76,St. Augustine,76,65,John George,no outcome recorded,no outcome recorded,1843.0,4.0,22.0,single man,unknown,False,False,True,True
+S77,St. Augustine,77,65,Patrick Fry,annulled,annulled or cancelled,1843.0,4.0,22.0,single man,unknown,False,True,False,True
+S78,St. Augustine,78,65,James S. Turner,no outcome recorded,no outcome recorded,1843.0,4.0,24.0,single man,not surveyed,False,False,True,True
+S79,St. Augustine,79,65,Arnold H. Stevens,no outcome recorded,no outcome recorded,1843.0,4.0,24.0,head of family,not surveyed,False,False,True,True
+S80,St. Augustine,80,65,John A. Calloway,no outcome recorded,no outcome recorded,1843.0,4.0,24.0,head of family,not surveyed,False,False,True,True
+S81,St. Augustine,81,65,Thomas Morrison,no outcome recorded,no outcome recorded,1843.0,4.0,24.0,head of family,not surveyed,False,False,True,True
+S82,St. Augustine,82,65,William Russell,no outcome recorded,no outcome recorded,1843.0,4.0,25.0,single man,not surveyed,False,False,True,True
+S83,St. Augustine,83,65,George W. Rackliff,no outcome recorded,no outcome recorded,1843.0,4.0,25.0,single man,not surveyed,False,False,True,True
+S84,St. Augustine,84,65,Paul B. Loring,no outcome recorded,no outcome recorded,1843.0,4.0,25.0,single man,not surveyed,False,False,True,True
+S85,St. Augustine,85,65,Platt A. Willis,abandoned or never occupied,annulled or cancelled,1843.0,4.0,26.0,single man,not surveyed,True,False,True,True
+S86,St. Augustine,86,65,William E. Town,no outcome recorded,no outcome recorded,1843.0,5.0,1.0,head of family,not surveyed,False,False,True,True
+S87,St. Augustine,87,65,Eli Richmond,no outcome recorded,no outcome recorded,1843.0,5.0,1.0,head of family,not surveyed,False,False,True,True
+S88,St. Augustine,88,65,Reuben Y. Mercer,no outcome recorded,no outcome recorded,1843.0,5.0,1.0,single man,not surveyed,False,False,True,True
+S89,St. Augustine,89,65,James Keogh,no outcome recorded,no outcome recorded,1843.0,5.0,2.0,head of family,not surveyed,False,False,True,True
+S90,St. Augustine,90,65,Robert Vance,no outcome recorded,no outcome recorded,1843.0,5.0,2.0,single man,unknown,False,False,True,True
+S91,St. Augustine,91,65,William M. Gilman,no outcome recorded,no outcome recorded,1843.0,5.0,2.0,single man,unknown,False,False,True,True
+S92,St. Augustine,92,65,Joel M. Smith,no outcome recorded,no outcome recorded,1843.0,5.0,5.0,head of family,not surveyed,False,False,True,True
+S93,St. Augustine,93,65,John L. Hamilton,no outcome recorded,no outcome recorded,1843.0,5.0,8.0,head of family,unknown,False,False,True,True
+S94,St. Augustine,94,65,Churchill Foster,no outcome recorded,no outcome recorded,1843.0,5.0,8.0,single man,surveyed,False,False,True,True
+S95,St. Augustine,95,65,James Burroughs,no outcome recorded,no outcome recorded,1843.0,5.0,14.0,head of family,not surveyed,False,False,True,True
+S96,St. Augustine,96,65,Eneas Burroughs,no outcome recorded,no outcome recorded,1843.0,5.0,14.0,head of family,not surveyed,False,False,True,True
+S97,St. Augustine,97,65,James W. Burnside,no outcome recorded,no outcome recorded,1843.0,5.0,14.0,single man,not surveyed,False,False,True,True
+S98,St. Augustine,98,65,E. C. Burroughs,no outcome recorded,no outcome recorded,1843.0,5.0,14.0,single man,not surveyed,False,False,True,True
+S99,St. Augustine,99,65,Arba Washburn,no outcome recorded,no outcome recorded,1843.0,5.0,14.0,head of family,not surveyed,False,False,True,True
+S100,St. Augustine,100,65,Simon P. Hopkins,no outcome recorded,no outcome recorded,1843.0,5.0,14.0,head of family,not surveyed,False,False,True,True
+S101,St. Augustine,101,65,William S. Porter,no outcome recorded,no outcome recorded,1843.0,5.0,14.0,head of family,not surveyed,False,False,True,True
+S102,St. Augustine,102,65,Henry Jessup,no outcome recorded,no outcome recorded,1843.0,5.0,14.0,single man,not surveyed,False,False,True,True
+S103,St. Augustine,103,65,Simeon Keen,no outcome recorded,no outcome recorded,1843.0,5.0,14.0,single man,not surveyed,False,False,True,True
+S104,St. Augustine,104,65,Thomas W. Hutchinson,no outcome recorded,no outcome recorded,1843.0,5.0,14.0,single man,not surveyed,False,False,True,True
+S105,St. Augustine,105,65,Henry Otterstaller,no outcome recorded,no outcome recorded,1843.0,5.0,14.0,single man,not surveyed,False,False,True,True
+S106,St. Augustine,106,65,Henry Henderson,no outcome recorded,no outcome recorded,1843.0,5.0,16.0,head of family,unknown,False,False,True,True
+S107,St. Augustine,107,65,"John Pellicier, jr",annulled,annulled or cancelled,1843.0,5.0,16.0,single man,unknown,False,True,False,True
+S108,St. Augustine,108,65,Andrew J. Pellicier,annulled,annulled or cancelled,1843.0,5.0,16.0,single man,unknown,False,True,False,True
+S109,St. Augustine,109,65,Francis Pellicier,annulled,annulled or cancelled,1843.0,5.0,16.0,single man,unknown,False,True,False,True
+S110,St. Augustine,110,65,Charlotte Ayeres,no outcome recorded,no outcome recorded,1843.0,5.0,16.0,head of family,not surveyed,False,False,True,True
+"N747,",Newnansville,"747,",60,William Scott,failed to prove settlement in one year,annulled or cancelled,,,,unknown,unknown,True,False,True,True

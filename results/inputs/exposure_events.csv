@@ -1,0 +1,6 @@
+id,date,year,month,type,status,radius_km
+E1,1843-06,1843,6,attack,reported,8.0
+E2,1844-02,1844,2,murder report,"reported, place uncertain",25.0
+E3,1844-08,1844,8,rumor,"rumor, attributed to Levy's supporters",30.0
+E4,1845-07,1845,7,rumor,fabricated (Worth),50.0
+E6,1847-07,1847,7,mistreatment report,reported,15.0
