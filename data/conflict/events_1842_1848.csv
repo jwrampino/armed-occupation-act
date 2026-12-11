@@ -1,10 +1,92 @@
-id,date,date_precision,place,lat,lon,radius_km,type,status,source,note,township_range,township_range_is_nearest,n_townships_in_radius,in_window_1848
-E1,1843-06,month,"Hague house near San Felasco Hammock, Alachua Co.",29.76,-82.47,8.0,attack,reported,"Knetsch 2018, Sunland Tribune vol. 26, art. 10, fn 3 (Tallahassee Sentinel, 13 Jun 1843)",Two Indians attacked Mrs. Hague at home; reported from Newnansville.,008S 018E,False,6.0,yes
-E2,1844-02,month,"12 miles west of St. Andrews Bay, near Choctawhatchee Bay, Panhandle",30.2,-85.95,25.0,murder report,"reported, place uncertain","Knetsch 2018, Sunland Tribune vol. 26, art. 10, fn 4 (Tallahassee Sentinel, 6 Feb 1844)","Murder of one man and a negro woman by renegade Creeks. Report date, not event date.",003S 017W,True,18.0,yes
-E3,1844-08,month,"Settlements east of Tampa (Alafia, Simmons Hammock, Thonotosassa)",27.93,-82.35,30.0,rumor,"rumor, attributed to Levy's supporters","Knetsch 2018, Sunland Tribune vol. 26, art. 10, fn 9-10 (Worth to Montgomery, 5 Aug 1844)",Rumors of renewed war; Sprague called them fabricated.,029S 020E,False,45.0,yes
-E4,1845-07,month,Tampa / Fort Brooke,27.95,-82.46,50.0,rumor,fabricated (Worth),"Knetsch 2018, Sunland Tribune vol. 26, art. 10, fn 16 (Worth to Belknap, 7 Jul 1845)",Indian story brought by a member of the surveyor's party; Worth said it was false in every particular.,029S 018E,False,98.0,yes
-E5,1856-03,range (Mar-May 1856),Sarasota and Bradenton areas,27.4,-82.55,30.0,attacks,outside window (Third Seminole War),"Ah-Tah-Thi-Ki Museum, War Timeline (entry 1856, MAR - MAY)",Earlier version of this row used 1845-03. That date belongs to the neighbouring entry (Florida becomes a state).,035S 017E,False,32.0,no
-E6,1847-07,month,"Lake Istokpoga, Highlands Co.",27.38,-81.28,15.0,mistreatment report,reported,"Knetsch 2018, Sunland Tribune vol. 26, art. 10, fn 23 (Office of Indian Affairs letter, 19 Jul 1847)",Indians camped at the lake reportedly mistreated Mr. Hancock's slave.,036S 030E,True,16.0,yes
-E7,1856,"year (spring, inferred from text order)","Whitaker home (Whittaker/Snell premises), Sarasota Bay",27.33,-82.55,10.0,attack,outside window (Third Seminole War),Lesley 1967 (Manatee County Historical Society address); Bradenton Times 2015,"Home burned, hired hand Owen killed. After the 31 Mar 1856 Braden Castle attack.",036S 017E,True,7.0,no
-E8,1856-03-31,day,"Braden Castle (Dr. Braden's residence), Manatee River",27.49,-82.55,5.0,raid,outside window (Third Seminole War),Lesley 1967; Bradenton Times 2015,Raid on Braden's house; people and mules taken. House not burned.,034S 017E,False,4.0,no
-E9,1846-1847,range,"Not located (wagon masters, mail riders)",,,,attack reports,"reported, no place","Knetsch 2018, Sunland Tribune vol. 26, art. 10, text before fn 23 (1846-47 passage)",General reports of attacks on wagon masters and mail riders. No place given.,,,,yes
+id,date,date_precision,date_stated,place,location_stated,lat,lon,radius_km,township_range,township_range_is_nearest,n_townships_in_radius,in_window_1848,type,status,status_stated,note,verbatim_description,missing,source,source_detail,bibtex
+E1,1843-06,month,"June 1843 (report in *Tallahassee Sentinel*, 13 Jun 1843; attack ""On Monday"")","Hague house near San Felasco Hammock, Alachua Co.","""near San Felasco Hammock,"" Alachua County; reported from Newnansville",29.76,-82.47,8.0,008S 018E,False,6.0,yes,attack,reported,Reported attack,Two Indians attacked Mrs. Hague at home; reported from Newnansville.,"""On June 13, 1843, for example, the Tallahassee Sentinel reported that in Alachua County: ""Another Indian Outrage . . . We are all in arms again on account of the Indians."" Wrote a correspondent from Newnansville, ""On Monday, two Indians entered the house of Mr. Gideon Hague, situated near San Felasco Hammock, and, attacking his wife, left her for dead. Herself, child and a small negro girl were the only persons at home. The girl escaped with the child and gave the alarm to the family of Reuben Hague, residing about a half mile distant . . . """"","Exact event date (only ""Monday"" before 13 Jun). Coordinates.","Knetsch 2018, Sunland Tribune vol. 26, art. 10, fn 3 (Tallahassee Sentinel, 13 Jun 1843)","Knetsch, text at endnote 3; endnote 3 cites *Tallahassee Sentinel*, June 13, 1843, p. 3","@article{knetsch2018army,
+  author  = {Knetsch, Joe},
+  title   = {The Army Vs. The Indians Vs. The Settlers: The South Florida Frontier Between the Seminole Wars},
+  journal = {Sunland Tribune},
+  year    = {2018},
+  volume  = {26},
+  note    = {Article 10. The repository's recommended citation gives 2018; its record dates volume 26 as 1 Jan 2000},
+  url     = {https://digitalcommons.usf.edu/sunlandtribune/vol26/iss1/10}
+}"
+E2,1844-02,month,"February 1844 (report in *Tallahassee Sentinel*, 6 Feb 1844)","12 miles west of St. Andrews Bay, near Choctawhatchee Bay, Panhandle","""on the waters of the Choctawhatchee Bay in the Florida Panhandle""; endnote: ""twelve miles west of St. Andrews Bay""",30.2,-85.95,25.0,003S 017W,True,18.0,yes,murder report,"reported, place uncertain",Reported murders; place uncertain,"Murder of one man and a negro woman by renegade Creeks. Report date, not event date.","Text: ""Further afield, early the next year, on the waters of the Choctawhatchee Bay in the Florida Panhandle, the reports of further Indian massacres could not have set well with those concerned with the security of the exposed settlements further south."" Endnote 4: ""Tallahassee Sentinel, February 6, 1844, Discusses the murder of one man and a negro woman by renegade Creeks twelve miles west of St. Andrews Bay, which makes the description nearer to Choctawhatchee Bay. These Creeks remained on the run until mid-1847.""","Exact event date. Names of victims. Exact place (two different places are named). Coordinates. The perpetrators are described as Creeks, not Seminoles.","Knetsch 2018, Sunland Tribune vol. 26, art. 10, fn 4 (Tallahassee Sentinel, 6 Feb 1844)","Knetsch, text and endnote 4","@article{knetsch2018army,
+  author  = {Knetsch, Joe},
+  title   = {The Army Vs. The Indians Vs. The Settlers: The South Florida Frontier Between the Seminole Wars},
+  journal = {Sunland Tribune},
+  year    = {2018},
+  volume  = {26},
+  note    = {Article 10. The repository's recommended citation gives 2018; its record dates volume 26 as 1 Jan 2000},
+  url     = {https://digitalcommons.usf.edu/sunlandtribune/vol26/iss1/10}
+}"
+E3,1844-08,month,"August 1844 (Worth to Montgomery, 5 Aug 1844; Sprague to Montgomery, 6 Aug 1844)","Settlements east of Tampa (Alafia, Simmons Hammock, Thonotosassa)","Settlers ""on the Alafia, Simmons Hammock, Thlonotossassa"" near Tampa",27.93,-82.35,30.0,029S 020E,False,45.0,yes,rumor,"rumor, attributed to Levy's supporters","Rumor of renewed war, attributed to supporters of David Levy",Rumors of renewed war; Sprague called them fabricated.,"Worth: ""I have further to desire that Mr. Kennedy, the Trader, and the Deputy Marshall, Mr. Ferris, may be sent to the residence of each settler on the Alafia, Simmons Hammock, Thlonotossassa, indeed all in the vicinity with a view to information on the following points . . . Have you in any instance been molested in person or property or in any way inconvenienced by the Indians since your residence'?"" Knetsch: ""The reason for the urgent dispatches was an attempt by supporters of David Levy, then Delegate to Congress, to stir up rumors of a renewed Indian war."" Sprague: ""Should it be known to citizens the object of this information was to disparage infamous reports to renew the war, fabricated by the Delegates friends, the information sought would in many instances be given with reluctance.""",No specific incident or place of the rumored attacks. Coordinates (the settler area is a stand-in for where the rumor circulated).,"Knetsch 2018, Sunland Tribune vol. 26, art. 10, fn 9-10 (Worth to Montgomery, 5 Aug 1844)","Knetsch, endnotes 9 and 10 (Belknap Papers; letters of 5 Aug 1844 and 6 Aug 1844)","@article{knetsch2018army,
+  author  = {Knetsch, Joe},
+  title   = {The Army Vs. The Indians Vs. The Settlers: The South Florida Frontier Between the Seminole Wars},
+  journal = {Sunland Tribune},
+  year    = {2018},
+  volume  = {26},
+  note    = {Article 10. The repository's recommended citation gives 2018; its record dates volume 26 as 1 Jan 2000},
+  url     = {https://digitalcommons.usf.edu/sunlandtribune/vol26/iss1/10}
+}"
+E4,1845-07,month,"July 1845 (Worth to Belknap, 7 Jul 1845)",Tampa / Fort Brooke,"Not stated. Letter is addressed to Belknap, who was at Tampa",27.95,-82.46,50.0,029S 018E,False,98.0,yes,rumor,fabricated (Worth),"Rumor, called fabricated by General Worth",Indian story brought by a member of the surveyor's party; Worth said it was false in every particular.,"""The year 1845 also saw, again, renewed efforts by certain, unnamed individuals to spread the rumors of Indian troubles. Again, Worth wrote to Belknap; ""The Indian story which you refer to & which I suppose you saw in the News was known to be false in every particular. Colo. Washing'n the Surveyor has just returned & denies every syllable of it - a drunken scoundrel of his party had come in and, as previously directed brought an 'Indian Story.' What a set of villains!""""",Place of the alleged incident. Content of the story. Date of the story (letter date used). Coordinates (Tampa is a stand-in).,"Knetsch 2018, Sunland Tribune vol. 26, art. 10, fn 16 (Worth to Belknap, 7 Jul 1845)","Knetsch, endnote 16 (Belknap Papers, letter of 7 Jul 1845, Worth to Belknap)","@article{knetsch2018army,
+  author  = {Knetsch, Joe},
+  title   = {The Army Vs. The Indians Vs. The Settlers: The South Florida Frontier Between the Seminole Wars},
+  journal = {Sunland Tribune},
+  year    = {2018},
+  volume  = {26},
+  note    = {Article 10. The repository's recommended citation gives 2018; its record dates volume 26 as 1 Jan 2000},
+  url     = {https://digitalcommons.usf.edu/sunlandtribune/vol26/iss1/10}
+}"
+E5,1856-03,range (Mar-May 1856),March to May 1856,Sarasota and Bradenton areas,"""several locations around the Sarasota and Bradenton areas""",27.4,-82.55,30.0,035S 017E,False,32.0,no,attacks,outside window (Third Seminole War),Outside window (Third Seminole War),,"""Seminole warriors attack several locations around the Sarasota and Bradenton areas."" dated ""1856, MAR - MAY""",Specific places. Victims. Exact dates. Coordinates.,"Ah-Tah-Thi-Ki Museum, War Timeline (entry 1856, MAR - MAY)","Ah-Tah-Thi-Ki Museum, War Timeline (BibTeX below)","@misc{ahtahthiki_timeline,
+  author       = {{Ah-Tah-Thi-Ki Museum}},
+  title        = {War Timeline},
+  howpublished = {One-page PDF (Seminole-War-Timeline.pdf)},
+  url          = {https://www.ahtahthiki.com/downloads/Seminole-War-Timeline.pdf},
+  note         = {Year not given on the page. Used for E5}
+}"
+E6,1847-07,month,"July 1847 (Office of Indian Affairs letter, 19 Jul 1847). The article places it in a passage on 1846","Lake Istokpoga, Highlands Co.","""Lake Istokpoga (Highlands County)""",27.38,-81.28,15.0,036S 030E,True,16.0,yes,mistreatment report,reported,"Reported mistreatment, not a documented attack",Indians camped at the lake reportedly mistreated Mr. Hancock's slave.,"""Indians, it was reported, who had camped on Lake Istokpoga (Highlands County) had badly mistreated the negro of a Mr. Hancock.""",Event date (only the letter date). Details of the mistreatment. Hancock's first name. Coordinates. The assignment of endnote 23's date to this sentence comes from the PDF text order and should be checked against the PDF.,"Knetsch 2018, Sunland Tribune vol. 26, art. 10, fn 23 (Office of Indian Affairs letter, 19 Jul 1847)","Knetsch, endnote 23 (Letters Received by the Office of Indian Affairs, 1824-81, Seminole Agency, letter of July 19, 1847)","@article{knetsch2018army,
+  author  = {Knetsch, Joe},
+  title   = {The Army Vs. The Indians Vs. The Settlers: The South Florida Frontier Between the Seminole Wars},
+  journal = {Sunland Tribune},
+  year    = {2018},
+  volume  = {26},
+  note    = {Article 10. The repository's recommended citation gives 2018; its record dates volume 26 as 1 Jan 2000},
+  url     = {https://digitalcommons.usf.edu/sunlandtribune/vol26/iss1/10}
+}"
+E7,1856,"year (spring, inferred from text order)","1856, spring (Lesley places it after the 31 March 1856 Braden Castle attack: ""About this time"")","Whitaker home (Whittaker/Snell premises), Sarasota Bay","""the Whitaker home on Sarasota Bay""; Bradenton Times: ""the Whittaker/Snell premises on Sarasota Bay""",27.33,-82.55,10.0,036S 017E,True,7.0,no,attack,outside window (Third Seminole War),Outside window (Third Seminole War),"Home burned, hired hand Owen killed. After the 31 Mar 1856 Braden Castle attack.","Lesley: ""About this time the Whitaker home on Sarasota Bay was burned and a man named Owen lost his life there."" Bradenton Times: ""Snell's meeting with Tresca saved him from the brutal fate of his hired hand, Owen, an Irishman who refused to leave the Whittaker/Snell premises on Sarasota Bay. A few burnt bones and the muscles of a heart were the only remains of Owen that were found among the charred homestead.""",Exact date. Owen's full name. Coordinates.,Lesley 1967 (Manatee County Historical Society address); Bradenton Times 2015,Lesley 1967; Bradenton Times 2015 (BibTeX below),"@unpublished{lesley1967seminole,
+  author = {Lesley, Theodore},
+  title  = {The {S}eminole {W}ars in {M}anatee {C}ounty},
+  year   = {1967},
+  note   = {Address to the Manatee County Historical Society, 23 March 1967. Manatee County Public Library Digital Collection, collection p16681coll2, item 12515. The title page spells the name Theodore and the running head Theodora. Used for E7 and E8}
+}
+
+@online{bradentontimes2015seminole3,
+  author  = {{Merab-Michal Favorite}},
+  title   = {Sunday Favorites: Seminole Wars Part 3},
+  organization = {The Bradenton Times},
+  year    = {2015},
+  note    = {Posted 18 June 2015. The byline reads as printed on the page and should be checked. Used for E7 and E8},
+  url     = {https://thebradentontimes.com/stories/sunday-favorites-seminole-wars-part-3,11818}
+}"
+E8,1856-03-31,day,31 March 1856,"Braden Castle (Dr. Braden's residence), Manatee River","""Dr. Braden's residence on the Manatee river"" (Braden Castle)",27.49,-82.55,5.0,034S 017E,False,4.0,no,raid,outside window (Third Seminole War),Outside window (Third Seminole War),Raid on Braden's house; people and mules taken. House not burned.,"Lesley: ""On the night of March 31, 1856, a band of Indians numbering less than twelve, although only four were seen, attacked Dr. Braden's residence on the Manatee river, and unable to fire the mansion built of a compound of lime and shell, made off with eight negroes and all farm appliances they could carry."" Bradenton Times: ""On the night of March 31, 1856 a band of 12 natives, although only four were seen, attacked Braden Castle, but the thick walls prevented them from injuring any of the residents. They stole approximately 10 slaves and three mules.""",Coordinates. The two sources differ on the number of people taken (eight; about 10).,Lesley 1967; Bradenton Times 2015,Lesley 1967; Bradenton Times 2015 (BibTeX below),"@unpublished{lesley1967seminole,
+  author = {Lesley, Theodore},
+  title  = {The {S}eminole {W}ars in {M}anatee {C}ounty},
+  year   = {1967},
+  note   = {Address to the Manatee County Historical Society, 23 March 1967. Manatee County Public Library Digital Collection, collection p16681coll2, item 12515. The title page spells the name Theodore and the running head Theodora. Used for E7 and E8}
+}
+
+@online{bradentontimes2015seminole3,
+  author  = {{Merab-Michal Favorite}},
+  title   = {Sunday Favorites: Seminole Wars Part 3},
+  organization = {The Bradenton Times},
+  year    = {2015},
+  note    = {Posted 18 June 2015. The byline reads as printed on the page and should be checked. Used for E7 and E8},
+  url     = {https://thebradentontimes.com/stories/sunday-favorites-seminole-wars-part-3,11818}
+}"
+E9,1846-1847,range,1846-1847 (passage on 1846; same passage ends with the July 1847 letter),"Not located (wagon masters, mail riders)",Not stated,,,,,,,yes,attack reports,"reported, no place","Reported, no place",General reports of attacks on wagon masters and mail riders. No place given.,"""After constant reports of Indian depredations, various attacks on wagon masters, mail riders, etc., the general state of affairs continued to decline.""",Place. Date. Number of attacks. Victims. Coordinates and township and range.,"Knetsch 2018, Sunland Tribune vol. 26, art. 10, text before fn 23 (1846-47 passage)","Knetsch, text before endnote 23","@article{knetsch2018army,
+  author  = {Knetsch, Joe},
+  title   = {The Army Vs. The Indians Vs. The Settlers: The South Florida Frontier Between the Seminole Wars},
+  journal = {Sunland Tribune},
+  year    = {2018},
+  volume  = {26},
+  note    = {Article 10. The repository's recommended citation gives 2018; its record dates volume 26 as 1 Jan 2000},
+  url     = {https://digitalcommons.usf.edu/sunlandtribune/vol26/iss1/10}
+}"
