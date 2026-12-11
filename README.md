@@ -40,7 +40,7 @@ armed-occupation-act/
 ├── data/                                           # Primary sources and extracted features
 │   ├── congress-abstract/                           # 1848 Abstract and OCR outputs
 │   ├── labins/                                      # LABINS data
-│   │   ├── diagram-detections/                       # CV outputs for diagrams
+│   │   ├── diagram-pilot/                            # CV outputs for pilot diagram pipeline
 │   │   ├── fieldnotes/                               # CV outputs for fieldnotes
 │   │   ├── index-ocr/                                # OCR outputs for indexes
 │   │   ├── index-ocr-check/                          # OCR heuristic confidence charts
