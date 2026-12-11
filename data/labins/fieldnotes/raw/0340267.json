@@ -1,0 +1,23 @@
+{
+  "page_type": "other",
+  "header": null,
+  "page_number": "267",
+  "lines": [
+    "4 4 4 4",
+    "3 3 3. 3",
+    "2. 2 2 2",
+    "1. 1 Parallel 1",
+    "Base",
+    "1 1 1 1",
+    "2 2 2 2",
+    "3 3 3. 13",
+    "4 4 4 13 43",
+    "Base: Meridian 14 14"
+  ],
+  "uncertain": [
+    "Parallel",
+    "13",
+    "43",
+    "Base: Meridian"
+  ]
+}

@@ -1,0 +1,339 @@
+kind,dim,nearest_value,sim,count,text,file
+phrase,human,road,0.628,4,to the south west corner,0180057
+phrase,human,road,0.587,2,th mile north on e bndy t24 r18,1090465
+phrase,human,road,0.585,2,d mile west on n bn t 24 r 18,1090467
+phrase,human,road,0.562,2,to intersection with north,1200219
+phrase,human,road,0.56,37,from n w corner east,1200190
+phrase,human,road,0.559,2,th mile west on n bndy t 24 r 18,1090468
+phrase,human,road,0.559,67,from s w corner north,1200193
+phrase,human,trail,0.559,2,traverse in sec n 35,1220038
+phrase,human,road,0.558,3,th mile north on e bnd t 23 r 19,1090443
+phrase,human,road,0.558,3,from s w corner ran north,1120017
+phrase,human,road,0.557,2,from nw corner ran east,1200352
+phrase,human,road,0.556,2,t 19 r 24 s & e 5th mile south on east,1370138
+phrase,human,road,0.553,2,from n w corner ran east,1200289
+phrase,human,road,0.552,2,from s.w corner north,1200213
+phrase,human,road,0.551,13,from sw corner north,1200191
+phrase,human,road,0.551,2,run south from n w c,131A0312
+phrase,human,road,0.548,2,from n e corner west,1200312
+phrase,human,road,0.547,2,st line north,1770016
+phrase,human,road,0.546,2,d mile east on north boundy,1230077
+phrase,human,road,0.545,3,from s w. corner north,1200206
+phrase,human,road,0.545,23,run south from n.w.c,131A0112
+phrase,human,road,0.545,17,run south from n.w. c,131A0121
+phrase,human,road,0.545,16,run south from n. w. c,131A0123
+phrase,human,road,0.544,5,th mile north on west boundy,1120020
+phrase,human,road,0.541,2,th mile west on north boundy,1120038
+phrase,human,road,0.541,2,east bound. sec. 17. ran north,1190021
+phrase,human,road,0.538,2,"to the sw, corner",0180115
+phrase,human,road,0.537,11,th mile on east boundary,1200016
+phrase,human,road,0.537,11,from nw corner east,1200192
+phrase,human,road,0.537,4,"run east from s, w, c",1490154
+phrase,land_type,hammock,0.677,5,ham,0160175
+phrase,land_type,hammock,0.661,4,hammk,1830286
+phrase,land_type,saw grass,0.645,36,to sawgrass,1300076
+phrase,land_type,hammock,0.642,2,do to hamk,1750399
+phrase,land_type,hammock,0.641,38,to hamk,0160169
+phrase,land_type,hammock,0.641,39,hamk,0160175
+phrase,land_type,hammock,0.639,2,00 to hamk,0160207
+phrase,land_type,sand hills,0.636,2,sand mound,1190040
+phrase,land_type,saw grass,0.622,8,do to sawgrass,1300115
+phrase,land_type,saw grass,0.62,8,l in sawgrass,1300111
+phrase,land_type,hammock,0.611,2,+ to hamk,1220356
+phrase,land_type,saw grass,0.596,2,3100 x do to sawgrass,1300126
+phrase,land_type,sand hills,0.595,3,land hilly,0160081
+phrase,land_type,hammock,0.589,2,to point of hamk,1200190
+phrase,land_type,hammock,0.588,4,hamock,1530220
+phrase,land_type,saw grass,0.578,10,from l in sawgrass,1300097
+phrase,land_type,hammock,0.574,2,to hamk growth,1200242
+phrase,land_type,hammock,0.566,2,st quality ham,1530223
+phrase,land_type,black jack,0.553,5,jack land,1360017
+phrase,land_type,black jack,0.551,2,blk jack ridge,1090261
+phrase,land_type,black jack,0.537,8,jack,0180054
+phrase,land_type,sand hills,0.531,2,land very hilly,0160079
+phrase,land_type,swamp,0.526,8,in mangrove,2090739
+phrase,land_type,pine land,0.507,2,mock land,1120030
+phrase,land_type,hammock,0.501,3,cabbage hamk,1280327
+phrase,land_type,pine land,0.497,8,pin land,1640092
+phrase,land_type,swamp,0.485,2,"links distant, a mangrove",2090737
+phrase,land_type,pond,0.482,2,from depth of water,1640098
+phrase,land_type,prairie,0.478,5,ridge,1090557
+phrase,land_type,pine land,0.469,4,land do as before,0190221
+phrase,relief,rolling,0.443,2,no bearing trees convenient,1190073
+phrase,relief,rolling,0.415,2,no bearing trees to be had,1120113
+phrase,relief,low,0.4,6,range 20,1020243
+phrase,relief,rolling,0.397,2,marked bearing trees for corner,1170051
+phrase,relief,rolling,0.387,2,no trees for bearings,2090743
+phrase,relief,low,0.379,3,range 30,1280183
+phrase,relief,low,0.374,3,variation 4° 30,1530413
+phrase,relief,low,0.34,3,range 30. s. & e,1280187
+phrase,relief,low,0.336,2,variation 4.30,1530411
+phrase,relief,level,0.329,2,country 3d quality,1530191
+phrase,relief,level,0.278,2,fractional section no 15,0180073
+phrase,relief,level,0.277,2,fractional section no 5,0180062
+phrase,relief,level,0.255,3,"set 3d m, p",1800427
+phrase,soil,barren,0.604,3,set 1/2 mile post on the ridge,1090261
+phrase,soil,barren,0.59,45,placed 1/2 mile post mound,1200212
+phrase,soil,shell,0.587,3,raised mound,0160057
+phrase,soil,barren,0.586,133,to 1/2 mile post mound,1120018
+phrase,soil,barren,0.582,2,placed 1/2 mile post +mound,1200401
+phrase,soil,barren,0.58,4,set the four mile post,0180054
+phrase,soil,poor,0.58,2,worthless land,1780137
+phrase,soil,barren,0.577,2,set 1/2 mile post on a ridge,1090553
+phrase,soil,barren,0.576,2,placed 1/2 mile post in mound,1200262
+phrase,soil,barren,0.573,2,placed ½ mile post mound,1200350
+phrase,soil,barren,0.571,13,placed 1/2 mile post & mound,1200199-.2
+phrase,soil,barren,0.569,3,to 1/2 mile post + mound,1120099
+phrase,soil,barren,0.566,24,to 1/2 mile post & mound,1120043
+phrase,soil,barren,0.565,3,to 2d mile post mound,1120018
+phrase,soil,barren,0.562,3,set 1/2 mile post '4 s,0190223
+phrase,soil,barren,0.562,6,to ½ mile post mound,1120017
+phrase,soil,barren,0.555,7,to 4th mile post mound,1120020
+phrase,soil,barren,0.545,4,to 2d mile post & mound,1120104
+phrase,soil,barren,0.545,3,set up 1/2 mile post,1200001
+phrase,soil,barren,0.541,4,to 5th mile post mound,1120021
+phrase,soil,barren,0.539,2,set 1/2 mile post in b,0190230
+phrase,soil,barren,0.534,2,of 2d mile post,0160076
+phrase,soil,barren,0.528,21,1/2 mile post,1020243
+phrase,soil,barren,0.526,2,to 1st mile post mound,1120017
+phrase,soil,shell,0.517,3,a mound made at the l,1300075
+phrase,soil,barren,0.517,2,boundy - commencing at 1/2 mile post,1370138
+phrase,soil,poor,0.513,33,land,1120114
+phrase,soil,barren,0.504,7,½ mile post,1020252
+phrase,soil,barren,0.497,9,set 2d mile post,1200008
+phrase,soil,barren,0.496,3,to 1st mile post & mound,1120041
+phrase,timber,lightwood,0.734,2,ironwood 1/2 mile post,1530174
+phrase,timber,lightwood,0.672,2,set lightd. 1/2 mile post,1190003
+phrase,timber,lightwood,0.666,5,set lightd 1/2 mile post,1190008
+phrase,timber,lightwood,0.662,8,set lightwd 1/2 mile post,1190007
+phrase,timber,lightwood,0.648,2,set lightwd mile post,1190020
+phrase,timber,lightwood,0.642,2,set lightd mile post,1190016
+phrase,timber,lightwood,0.592,8,set ½ mile post,1200006
+phrase,timber,lightwood,0.588,2,set ligh.wd 1/2 mile post,1190019
+phrase,timber,lightwood,0.584,2,set 1/4 mile post,1250652
+phrase,timber,lightwood,0.58,360,set 1/2 mile post,0160057
+phrase,timber,lightwood,0.576,2,set ½ mile post in s,0190224
+phrase,timber,lightwood,0.556,2,set 4th mile post do,0190230
+phrase,timber,lightwood,0.556,4,placed 1/2 mile post on mound,1200207
+phrase,timber,lightwood,0.554,17,south 40.00 set 1/4 post,1130129
+phrase,timber,lightwood,0.554,2,south 40 00 set 1/4 post,1130140
+phrase,timber,lightwood,0.553,7,set 4th mile post,0160058
+phrase,timber,lightwood,0.553,3,set ½ mile post ¼ s,0190222
+phrase,timber,lightwood,0.548,2,set half mile post,1190021
+phrase,timber,lightwood,0.547,3,set 5th mile post do,0190222
+phrase,timber,lightwood,0.547,11,set 5th mile post,1130029
+phrase,timber,lightwood,0.546,150,set the half mile post,0180057
+phrase,timber,lightwood,0.545,3,set lighwd 1/2 mile post,1190006
+phrase,timber,lightwood,0.544,3,set ½ mile post to s,0190229
+phrase,timber,lightwood,0.541,3,set the one mile post,0180053
+phrase,timber,lightwood,0.539,12,set mile post,1220031
+phrase,timber,lightwood,0.538,3,set the two mile post,0180103
+phrase,timber,lightwood,0.538,3,set 1/2 mile post to s,0190231
+phrase,timber,lightwood,0.537,3,set 1st mile post do,0190221
+phrase,timber,lightwood,0.535,2,set the three mile post,0180440
+phrase,timber,lightwood,0.534,2,set 3rd mile post do,0190221
+phrase,undergrowth,saw palmetto,0.499,3,no timber,1190123
+phrase,undergrowth,saw palmetto,0.49,2,no timber near,0160249
+phrase,undergrowth,briar,0.481,11,& briers,0180087
+phrase,undergrowth,briar,0.48,2,briers,0180464
+phrase,undergrowth,briar,0.431,8,and briers,0180080
+phrase,undergrowth,briar,0.42,2,or bearing trees,131A0319
+phrase,undergrowth,titi,0.219,2,run w in open,1640092
+phrase,undergrowth,briar,0.209,4,acrofs do,1170009
+phrase,water,branch,0.524,2,traverse of sec 7. on right bank,1280249
+phrase,water,stream,0.495,2,to channel,1420072
+phrase,water,river,0.495,2,left and east bank of the,2090737
+phrase,water,spring,0.48,2,south 80,1620598
+phrase,water,spring,0.473,2,south boundy sec 15,1220368
+phrase,water,river,0.47,5,township line,1530164
+phrase,water,lake,0.47,2,to the atlantic beach,2090748
+phrase,water,spring,0.467,2,south bounday sec 22,1220036
+phrase,water,lake,0.467,2,to the atlantic beach. set,2090741
+phrase,water,creek,0.466,2,deep ditch,0160249
+phrase,water,branch,0.465,2,west boundary sec 17,1020248
+phrase,water,branch,0.459,2,south boundary section no 22,131A0148
+phrase,water,branch,0.458,2,west boundary sec 29,1020246
+phrase,water,spring,0.451,88,south,0160069
+phrase,water,branch,0.451,2,south boundary sec 27,1220035
+phrase,water,branch,0.451,2,south boundary section no 6,131A0120
+phrase,water,branch,0.451,2,south boundary section no 8,131A0130
+phrase,water,branch,0.45,2,south boundary section no 5,131A0119
+phrase,water,branch,0.448,2,south boundary section no 12,131A0122
+phrase,water,branch,0.446,2,west boundary sec 8,1020249
+phrase,water,branch,0.444,2,south boundary section no 16,131A0139
+phrase,water,branch,0.441,3,south boundary section no 25,131A0155
+phrase,water,creek,0.44,2,sink,1200443
+phrase,water,river,0.44,2,bank. from post 15&16 at east m,1280246
+phrase,water,river,0.439,2,township line between,1020244
+phrase,water,stream,0.436,7,to l,1020256
+phrase,water,branch,0.436,3,south boundary section no 23,131A0146
+phrase,water,branch,0.436,2,south boundary section no 21,131A0150
+phrase,water,river,0.434,4,to post on west line of township,2230078
+phrase,water,branch,0.433,2,west line of sect 36 t 24 r 18,1090548
+phrase,wetness,wet,0.539,4,water,1230075
+phrase,wetness,wet,0.511,4,deep water,1450324
+phrase,wetness,wet,0.504,2,of water,1450336
+phrase,wetness,inundated,0.462,5,account of deep water,1450322
+phrase,wetness,inundated,0.453,4,+ a drain,1090238
+phrase,wetness,wet,0.443,2,a drain,1090440
+phrase,wetness,wet,0.35,2,tempy stake,1200194
+phrase,wetness,inundated,0.337,2,to clump of cyprus,1250626
+phrase,wetness,inundated,0.28,2,continued,1780197
+phrase,wetness,inundated,0.267,4,corrected back & at,1200192
+phrase,wetness,inundated,0.262,2,corrected back and at,1200234
+phrase,wetness,inundated,0.253,14,corrected & at,1200199-.2
+phrase,wetness,inundated,0.226,3,corrected back to,1090265
+phrase,wetness,inundated,0.225,2,to [illegible],1020255
+phrase,wetness,inundated,0.202,3,impracticable for,1450324
+phrase,wetness,inundated,0.195,47,corrected back,1090584
+phrase,wetness,inundated,0.189,70,[illegible],0160081
+term,human,trail,0.535,278,traverse,0160203
+term,human,house,0.509,33,place,1170128
+term,human,cultivation,0.499,15,acres,0160169
+term,human,cultivation,0.472,12,growth,1200242
+term,human,clearing,0.469,5,clear,1120035
+term,human,house,0.463,34,town,0160215
+term,human,house,0.462,13,dwelling,1090247
+term,human,clearing,0.44,1057,boundary,0160057
+term,human,road,0.41,11,across,1170006
+term,human,road,0.407,237,distance,0160057
+term,human,house,0.399,6,under,1190047
+term,human,house,0.392,29,station,1170129
+term,human,road,0.383,7,further,1220400
+term,human,road,0.382,12,townp,1190004
+term,human,road,0.38,231,intersection,0160176
+term,human,cultivation,0.38,10,corn,0160217
+term,human,clearing,0.377,56,intersected,1020244
+term,human,road,0.377,8,distc,1220035
+term,human,road,0.37,15,distant,1450477
+term,human,cultivation,0.366,21,establish,1090565
+term,human,road,0.364,20,meridian,1190024
+term,human,trail,0.362,9,runing,1360237
+term,human,road,0.36,8,townsp,1190013
+term,human,field,0.36,5,mills,1830288
+term,human,clearing,0.357,156,intersect,1040443
+term,human,field,0.356,39,sections,0160088
+term,human,house,0.355,10,washington,0180055
+term,human,road,0.354,6,distances,0180076
+term,human,road,0.35,7,went,1530416
+term,human,road,0.347,21,through,1090243
+term,land_type,hammock,0.661,9,hammk,1220035
+term,land_type,sand hills,0.656,6,sand,0160194
+term,land_type,hammock,0.641,123,hamk,0160169
+term,land_type,saw grass,0.637,84,sawgrass,1190011
+term,land_type,sand hills,0.63,8,hill,0160194
+term,land_type,hammock,0.588,6,hamock,1280380
+term,land_type,sand hills,0.565,19,beach,1220036
+term,land_type,sand hills,0.553,20,hilly,0160079
+term,land_type,swamp,0.55,50,mangrove,1420057
+term,land_type,black jack,0.537,44,jack,0180054
+term,land_type,prairie,0.478,31,ridge,1090251
+term,land_type,hammock,0.453,6,hummock,1090243
+term,land_type,swamp,0.444,15,drain,1090238
+term,land_type,prairie,0.442,7,garrison,131A0092
+term,land_type,prairie,0.438,5,garrisons,1420061
+term,land_type,sand hills,0.406,5,rock,131A0325
+term,land_type,marsh,0.384,5,willow,1280200
+term,land_type,savanna,0.366,16,clarkes,0160187
+term,land_type,sand hills,0.366,5,rocky,1170002
+term,land_type,black jack,0.359,13,blackjack,1040483
+term,land_type,black jack,0.352,7,black,1090572
+term,land_type,savanna,0.335,22,clarke,0160173
+term,land_type,scrub,0.309,9,closd,1200331
+term,land_type,prairie,0.297,9,corne,1170036
+term,land_type,pond,0.297,5,table,1450359
+term,land_type,prairie,0.291,35,johns,0160172
+term,land_type,bay gall,0.284,6,pellicers,1830278
+term,land_type,prairie,0.27,15,cornr,1170029
+term,land_type,bay gall,0.262,5,quallity,1530192
+term,land_type,scrub,0.261,5,selects,1200449
+term,rate,rate,0.229,34,fractional,0180059
+term,relief,high,0.364,19,raised,0160057
+term,relief,low,0.311,40,small,1090243
+term,soil,shell,0.532,419,mound,0160057
+term,soil,soil,0.441,5,ground,1190123
+term,soil,shell,0.388,5,depth,1370113
+term,soil,shell,0.366,5,triangulate,1280215
+term,soil,poor,0.348,20,quality,1250481
+term,soil,rich,0.33,137,grant,0160172
+term,soil,poor,0.322,5,little,1090266
+term,soil,thin,0.32,6,thick,1090262
+term,soil,sandy,0.294,5,liveoak,1300098
+term,soil,barren,0.292,7,poste,1300119
+term,soil,poor,0.287,37,deep,0160249
+term,soil,rich,0.283,26,common,1250550
+term,soil,sandy,0.278,17,mchardys,1840243
+term,soil,poor,0.275,71,claim,0160169
+term,soil,rich,0.275,7,heirs,1750199
+term,soil,sandy,0.274,169,half,0180057
+term,soil,poor,0.273,9,country,131A0362
+term,soil,sandy,0.269,5,reasonable,0160057
+term,soil,poor,0.255,34,point,0160241
+term,soil,poor,0.254,9,very,0160079
+term,soil,poor,0.253,12,good,1120030
+term,soil,rich,0.251,5,cyprus,0160173
+term,soil,poor,0.25,19,impracticable,1190060
+term,soil,rich,0.233,7,willo,1300104
+term,soil,poor,0.222,320,illegible,0160081
+term,soil,poor,0.219,82,true,1040447
+term,soil,poor,0.19,9,again,1120102
+term,soil,rich,0.153,12,confirmed,1770008
+term,timber,oak,0.569,16,wood,1170009
+term,timber,hickory,0.558,23,timber,0160249
+term,timber,elm,0.542,5,ironwood,1300103
+term,timber,elm,0.524,5,dogwood,1190060
+term,timber,magnolia,0.515,15,myrtle,0160207
+term,timber,hickory,0.392,8,randolph,1020259
+term,timber,bay,0.38,31,island,1190014
+term,timber,gum,0.339,10,mouth,1280190
+term,timber,oak,0.289,7,thomas,1170210
+term,timber,cypress,0.262,8,philip,1900397
+term,undergrowth,briar,0.624,9,vines,0180127
+term,undergrowth,briar,0.48,30,briers,0180080
+term,undergrowth,cabbage palmetto,0.441,36,cabbage,1190017
+term,undergrowth,briar,0.308,6,whitners,1130025
+term,undergrowth,saw palmetto,0.281,7,perpall,1760229
+term,undergrowth,palmetto,0.274,5,entralgo,0160202
+term,undergrowth,bushes,0.264,29,bears,1200259
+term,undergrowth,bushes,0.244,6,bush,1280190
+term,water,lake,0.503,8,shore,1040475
+term,water,creek,0.44,17,sink,1090265
+term,water,branch,0.43,47,bank,0160173
+term,water,creek,0.425,7,brook,0190231
+term,water,stream,0.424,11,channel,1420057
+term,water,spring,0.404,19,march,1170157
+term,water,slough,0.402,19,lightwd,1190004
+term,water,spring,0.38,35,april,0180057
+term,water,branch,0.377,14,cross,0180082
+term,water,branch,0.374,17,secn,1220002
+term,water,branch,0.367,8,balance,1120030
+term,water,slough,0.344,11,lightd,1190003
+term,water,river,0.341,9,levy,1770190
+term,water,creek,0.337,20,wide,0180445
+term,water,branch,0.336,14,base,1040459
+term,water,lake,0.329,7,atlantic,2090739
+term,water,stream,0.327,15,enter,1220040
+term,water,slough,0.326,17,boundry,0160057
+term,water,slough,0.325,41,bndy,0160173
+term,water,branch,0.323,46,parallel,0160072
+term,water,slough,0.318,22,decr,1090237
+term,water,bayou,0.311,8,arredondo,1750416
+term,water,branch,0.311,8,tract,1760218
+term,water,stream,0.307,5,stuck,1090246
+term,water,slough,0.307,8,fallen,131A0153
+term,water,stream,0.306,14,open,0180063
+term,water,stream,0.304,7,signal,1360264
+term,water,slough,0.294,6,meanders,1840346
+term,water,stream,0.293,11,account,1190060
+term,water,slough,0.293,10,qlty,1280196
+term,wetness,wet,0.539,67,water,0180063
+term,wetness,wet,0.352,6,fall,1200229
+term,wetness,wet,0.327,32,tempy,1170047
+term,wetness,wet,0.321,9,covered,1190037
+term,wetness,wet,0.298,155,fell,1200190
+term,wetness,inundated,0.297,5,regained,1450366
+term,wetness,wet,0.286,5,yellow,1450465
+term,wetness,inundated,0.28,36,continued,0160250
+term,wetness,wet,0.279,408,temporary,1040443
+term,wetness,wet,0.277,41,temp,1170063
+term,wetness,inundated,0.251,8,returned,1170339
