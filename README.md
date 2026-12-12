@@ -1,8 +1,6 @@
 # armed-occupation-act 
 *A Spatial History of the Armed Occupation Act of 1842*
 
-### [Overleaf Draft](https://www.overleaf.com/project/6ac98ed87517ad9581826c9d/share#45c76b703f4153953cf35a6a1c3698a2d680f85e72bdd25f)
-
 ### Research Question
 
 #### Among Armed Occupation Act claimants from 1842–1848, why did claims fail?
@@ -56,6 +54,7 @@ armed-occupation-act/
 ├── conflict-layer.ipynb                            # Extracting conflict features for layer
 ├── analysis.ipynb                                  # Quantitative analysis and hypothesis testing
 ├── environment.yml                                 # Conda stuff
+├── A_Spatial_History_*.pdf                         # Final project
 ├── FUTURE.md                                       # Post-course project plans (scratch)
 └── README.md                                       # You are here
 ```
