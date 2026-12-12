@@ -53,12 +53,12 @@ N52,Newnansville,52,40,Bernard Skiffington,annulled,annulled or cancelled,1843.0
 N53,Newnansville,53,40,Solomon Godwin,annulled,annulled or cancelled,1843.0,1.0,2.0,single man,surveyed,False,True,False,True
 N54,Newnansville,54,40,John Dyess,failed to prove settlement in one year,annulled or cancelled,1843.0,1.0,7.0,single man,surveyed,True,False,True,True
 N55,Newnansville,55,40,William Mills,failed to prove settlement in one year,annulled or cancelled,1843.0,1.0,9.0,single man,surveyed,True,False,True,True
-N56,Newnansville,56,40,Henry Agnew,no outcome recorded,no outcome recorded,1843.0,1.0,10.0,single man,surveyed,False,False,True,True
+N61,Newnansville,61,40,Henry Agnew,annulled,annulled or cancelled,1843.0,1.0,10.0,single man,surveyed,False,True,False,True
 N57,Newnansville,57,40,Ashley H. Brooks,annulled,annulled or cancelled,1843.0,1.0,10.0,single man,unknown,False,True,False,True
 N58,Newnansville,58,40,Allen B. Munden,no outcome recorded,no outcome recorded,1843.0,1.0,10.0,head of family,surveyed,False,False,True,True
 N59,Newnansville,59,40,Allen Godwin,no outcome recorded,no outcome recorded,1843.0,1.0,10.0,head of family,not surveyed,False,False,True,True
 N60,Newnansville,60,40,Henry Benner,no outcome recorded,no outcome recorded,1843.0,1.0,7.0,single man,surveyed,False,False,True,True
-N61,Newnansville,61,40,Edward Dennison,annulled,annulled or cancelled,1843.0,1.0,9.0,single man,surveyed,False,True,False,True
+N60½,Newnansville,60½,40,Edward Dennison,annulled,annulled or cancelled,1843.0,1.0,9.0,single man,surveyed,False,True,False,True
 N62,Newnansville,62,40,Rebecca Munden,no outcome recorded,no outcome recorded,1843.0,1.0,10.0,head of family,surveyed,False,False,True,True
 N63,Newnansville,63,40,Allen B. Munden,no outcome recorded,no outcome recorded,1843.0,1.0,10.0,head of family,surveyed,False,False,True,True
 N64,Newnansville,64,40,Malcolm Galbreath,no outcome recorded,no outcome recorded,1842.0,11.0,10.0,head of family,surveyed,False,False,True,True
@@ -187,10 +187,10 @@ N186,Newnansville,186,41,Warren Harville,no outcome recorded,no outcome recorded
 N187,Newnansville,187,41,Council Stokes,no outcome recorded,no outcome recorded,1843.0,1.0,31.0,head of family,surveyed,False,False,True,True
 N188,Newnansville,188,41,Samuel Johnson,annulled,annulled or cancelled,1843.0,2.0,18.0,single man,not surveyed,False,True,False,True
 N189,Newnansville,189,41,"Lew. Mallet Prevost, jr",annulled,annulled or cancelled,1843.0,3.0,2.0,unknown,not surveyed,False,True,False,True
-N190,Newnansville,190,41,David Cason,failed to prove settlement in one year,annulled or cancelled,1843.0,3.0,7.0,single man,unknown,True,False,True,True
+N190,Newnansville,190,41,David Cason,annulled,annulled or cancelled,1843.0,3.0,7.0,single man,unknown,False,True,False,True
 N191,Newnansville,191,41,"William Curry, sen",no outcome recorded,no outcome recorded,1842.0,11.0,22.0,single man,surveyed,False,False,True,True
 N192,Newnansville,192,42,Jesse D. Dykes.,failed to prove settlement in one year,annulled or cancelled,1842.0,11.0,22.0,head of family,unknown,True,False,True,True
-N193,Newnansville,193,42,James Blitch.,no outcome recorded,no outcome recorded,1842.0,11.0,3.0,head of family,surveyed,False,False,True,True
+N189½,Newnansville,189½,42,James Blitch.,failed to prove settlement in one year,annulled or cancelled,1842.0,11.0,3.0,head of family,surveyed,True,False,True,True
 N194,Newnansville,194,42,George J. Curry.,no outcome recorded,no outcome recorded,1843.0,2.0,21.0,single man,surveyed,False,False,True,True
 N195,Newnansville,195,42,"William Curry, jr.",failed to prove settlement in one year,annulled or cancelled,1843.0,1.0,17.0,single man,unknown,True,False,True,True
 N196,Newnansville,196,42,George Rawls.,failed to prove settlement in one year,annulled or cancelled,1843.0,2.0,21.0,single man,unknown,True,False,True,True
@@ -276,21 +276,21 @@ N275,Newnansville,275,42,Wiley C. Ballard.,no outcome recorded,no outcome record
 N276,Newnansville,276,42,Lewis Ballard.,no outcome recorded,no outcome recorded,1843.0,3.0,11.0,head of family,surveyed,False,False,True,True
 N277,Newnansville,277,42,Mary Hall.,failed to prove settlement in one year,annulled or cancelled,1843.0,2.0,22.0,head of family,not surveyed,True,False,True,True
 N278,Newnansville,278,42,Warren Hall.,annulled,annulled or cancelled,1843.0,2.0,13.0,head of family,not surveyed,False,True,False,True
-N279,Newnansville,279,42,"East half of northeast quarter, and east half of northeast quarter of section 25, township 10, range 22.",annulled,annulled or cancelled,1843.0,2.0,13.0,unknown,unknown,False,True,False,True
-N280,Newnansville,280,42,William R. Hays.,no outcome recorded,no outcome recorded,1843.0,3.0,11.0,head of family,not surveyed,False,False,True,True
-N281,Newnansville,281,42,Goulds-b. Helvinson.,no outcome recorded,no outcome recorded,1843.0,3.0,14.0,single man,not surveyed,False,False,True,True
-N282,Newnansville,282,42,William T. Brown.,no outcome recorded,no outcome recorded,1843.0,2.0,7.0,head of family,surveyed,False,False,True,True
-N283,Newnansville,283,42,William Sykes.,no outcome recorded,no outcome recorded,1843.0,3.0,15.0,single man,surveyed,False,False,True,True
-N284,Newnansville,284,42,Thomas Donelly.,no outcome recorded,no outcome recorded,1843.0,3.0,17.0,single man,surveyed,False,False,True,True
-N285,Newnansville,285,42,John Scott.,no outcome recorded,no outcome recorded,1843.0,3.0,17.0,head of family,surveyed,False,False,True,True
-N286,Newnansville,286,42,William D. Freeman.,no outcome recorded,no outcome recorded,1843.0,3.0,17.0,head of family,not surveyed,False,False,True,True
-N287,Newnansville,287,42,Lambert Hays.,no outcome recorded,no outcome recorded,1843.0,3.0,17.0,head of family,not surveyed,False,False,True,True
-N288,Newnansville,288,42,Jeremiah B. Pearson.,no outcome recorded,no outcome recorded,1843.0,3.0,18.0,head of family,not surveyed,False,False,True,True
-N289,Newnansville,289,42,John Bates.,no outcome recorded,no outcome recorded,1843.0,3.0,18.0,single man,not surveyed,False,False,True,True
-N290,Newnansville,290,42,Parke Jones.,no outcome recorded,no outcome recorded,1843.0,3.0,18.0,head of family,not surveyed,False,False,True,True
-N291,Newnansville,291,42,Richard Howard.,annulled,annulled or cancelled,1843.0,2.0,9.0,head of family,not surveyed,False,True,False,True
-N292,Newnansville,292,42,William D. Mears.,failed to prove settlement in one year,annulled or cancelled,1843.0,2.0,18.0,head of family,not surveyed,True,False,True,True
-N293,Newnansville,293,42,J. W. Cathey.,failed to prove settlement in one year,annulled or cancelled,1843.0,3.0,15.0,single man,surveyed,True,False,True,True
+N279,Newnansville,279,42,John H. Heek.,annulled,annulled or cancelled,1843.0,2.0,13.0,unknown,unknown,False,True,False,True
+N281,Newnansville,281,42,William R. Hays.,no outcome recorded,no outcome recorded,1843.0,3.0,11.0,head of family,not surveyed,False,False,True,True
+N282,Newnansville,282,42,Goulds-b. Helvinson.,no outcome recorded,no outcome recorded,1843.0,3.0,14.0,single man,not surveyed,False,False,True,True
+N283,Newnansville,283,42,William T. Brown.,no outcome recorded,no outcome recorded,1843.0,2.0,7.0,head of family,surveyed,False,False,True,True
+N284,Newnansville,284,42,William Sykes.,no outcome recorded,no outcome recorded,1843.0,3.0,15.0,single man,surveyed,False,False,True,True
+N285,Newnansville,285,42,Thomas Donelly.,no outcome recorded,no outcome recorded,1843.0,3.0,17.0,single man,surveyed,False,False,True,True
+N286,Newnansville,286,42,John Scott.,no outcome recorded,no outcome recorded,1843.0,3.0,17.0,head of family,surveyed,False,False,True,True
+N287,Newnansville,287,42,William D. Freeman.,no outcome recorded,no outcome recorded,1843.0,3.0,17.0,head of family,not surveyed,False,False,True,True
+N288,Newnansville,288,42,Lambert Hays.,no outcome recorded,no outcome recorded,1843.0,3.0,17.0,head of family,not surveyed,False,False,True,True
+N289,Newnansville,289,42,Jeremiah B. Pearson.,no outcome recorded,no outcome recorded,1843.0,3.0,18.0,head of family,not surveyed,False,False,True,True
+N290,Newnansville,290,42,John Bates.,no outcome recorded,no outcome recorded,1843.0,3.0,18.0,single man,not surveyed,False,False,True,True
+N291,Newnansville,291,42,Parke Jones.,no outcome recorded,no outcome recorded,1843.0,3.0,18.0,head of family,not surveyed,False,False,True,True
+N292,Newnansville,292,42,Richard Howard.,failed to prove settlement in one year,annulled or cancelled,1843.0,2.0,9.0,head of family,not surveyed,True,False,True,True
+N293,Newnansville,293,42,William D. Mears.,failed to prove settlement in one year,annulled or cancelled,1843.0,2.0,18.0,head of family,not surveyed,True,False,True,True
+N292½,Newnansville,292½,42,J. W. Cathey.,no outcome recorded,no outcome recorded,1843.0,3.0,15.0,single man,surveyed,False,False,True,True
 N294,Newnansville,294,42,Enoch Hollingsworth.,no outcome recorded,no outcome recorded,1843.0,3.0,24.0,head of family,surveyed,False,False,True,True
 N295,Newnansville,295,42,William B. Hooker.,no outcome recorded,no outcome recorded,1843.0,1.0,28.0,head of family,surveyed,False,False,True,True
 N296,Newnansville,296,42,John J. Hooker.,no outcome recorded,no outcome recorded,1843.0,2.0,17.0,single man,not surveyed,False,False,True,True
@@ -743,7 +743,7 @@ N743,Newnansville,743,46,James A. McLeod,no outcome recorded,no outcome recorded
 N744,Newnansville,744,46,Matthew Chesser,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,22.0,single man,unknown,True,False,True,True
 N745,Newnansville,745,46,Daniel Lynn,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,22.0,single man,unknown,True,False,True,True
 N746,Newnansville,746,46,John Chesser,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,22.0,single man,unknown,True,False,True,True
-N747,Newnansville,747,47,William Scott,annulled,annulled or cancelled,1843.0,7.0,22.0,head of family,unknown,False,True,False,True
+N747,Newnansville,747,47,William Scott,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,22.0,head of family,unknown,True,False,True,True
 N748,Newnansville,748,47,William O. Thomas,failed to prove settlement in one year,annulled or cancelled,1843.0,7.0,22.0,head of family,unknown,True,False,True,True
 N749,Newnansville,749,47,Isaac E. Bower,no outcome recorded,no outcome recorded,1843.0,7.0,22.0,single man,unknown,False,False,True,True
 N750,Newnansville,750,47,James J. O'Neill,annulled,annulled or cancelled,1843.0,7.0,21.0,head of family,surveyed,False,True,False,True
@@ -1131,83 +1131,85 @@ S288,St. Augustine,288,63,Hammond Libby,no outcome recorded,no outcome recorded,
 S289,St. Augustine,289,63,Andrew Floyd,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
 S290,St. Augustine,290,63,J. W. Herbert,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
 S291,St. Augustine,291,63,Henry Arnold,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
-S292,St. Augustine,292,63,John B. Evans,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
-S293,St. Augustine,293,63,Francis Holden,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
-S294,St. Augustine,294,63,John Walters,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
-S295,St. Augustine,295,63,Cornelius Dupont,no outcome recorded,no outcome recorded,,,,single man,surveyed,False,False,True,True
-S296,St. Augustine,296,63,Ezra Harris,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
-S297,St. Augustine,297,63,A. G. Hurlburt,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
-S298,St. Augustine,298,63,Thomas H. Weightman,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
-S299,St. Augustine,299,63,Clara Snair,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
-S300,St. Augustine,300,63,"H. E. Vincent, jr.",annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
-S301,St. Augustine,301,63,H. E. Vincent,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
-S302,St. Augustine,302,63,H. E. Vincent,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
-S303,St. Augustine,303,63,T. D. Box,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
-S304,St. Augustine,304,63,Peter G. Hearne,annulled,annulled or cancelled,,,,single man,surveyed,False,True,False,True
-S305,St. Augustine,305,63,James Garrow,annulled,annulled or cancelled,,,,head of family,surveyed,False,True,False,True
-S306,St. Augustine,306,63,Augustin Frederick,annulled,annulled or cancelled,,8.0,1.0,head of family,not surveyed,False,True,False,True
-S307,St. Augustine,307,63,James Manahan,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
-S308,St. Augustine,308,63,Josephine Walter,no outcome recorded,no outcome recorded,,,,unknown,not surveyed,False,False,True,True
-S309,St. Augustine,309,63,T. Douglass,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
-S310,St. Augustine,310,63,F. J. Rudler,abandoned or never occupied,annulled or cancelled,,,,head of family,not surveyed,True,False,True,True
-S311,St. Augustine,311,63,J. T. Berry,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
-S312,St. Augustine,312,63,William M. Frazer,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
-S313,St. Augustine,313,63,Anthony Burdell,abandoned or never occupied,annulled or cancelled,,,,unknown,not surveyed,True,False,True,True
-S314,St. Augustine,314,63,Isadore Bartow,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
-S315,St. Augustine,315,63,George H. Frazer,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
-S316,St. Augustine,316,63,J. L. Frazer,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
-S317,St. Augustine,317,63,Diana Thompson,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
-S318,St. Augustine,318,63,R. C. Thompson,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
-S319,St. Augustine,319,63,William Bell,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
-S320,St. Augustine,320,63,John C. Leitner,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
-S321,St. Augustine,321,63,Norman C. Cady,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
-S322,St. Augustine,322,63,Michael Gallaher,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
-S323,St. Augustine,323,63,William A. Read,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
-S324,St. Augustine,324,63,Charles Kaple,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
-S325,St. Augustine,325,63,A. P. Rudler,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
-S326,St. Augustine,326,63,J. S. M. Baldwin,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
-S327,St. Augustine,327,63,Theodore G. Hearn,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
-S328,St. Augustine,328,63,John B. Stow,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
-S329,St. Augustine,329,63,Frederick Loring,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
-S330,St. Augustine,330,63,George Robinson,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
-S331,St. Augustine,331,63,B. S. Newcomb,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
-S332,St. Augustine,332,63,Henrietta Pool,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
-S333,St. Augustine,333,63,Hiliard Burnham,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
-S334,St. Augustine,334,63,Enos Withington,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
-S335,St. Augustine,335,63,Evelina T. Pool,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
-S336,St. Augustine,336,63,C. A. M. Mitchell,annulled,annulled or cancelled,,,,single man,not surveyed,False,True,False,True
-S337,St. Augustine,337,63,Abraham Cato,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
-S338,St. Augustine,338,63,Alexander Scranton,annulled,annulled or cancelled,,,,head of family,not surveyed,False,True,False,True
-S339,St. Augustine,339,63,Francis Richard,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
-S340,St. Augustine,340,63,John B. Murphy,annulled,annulled or cancelled,,,,unknown,not surveyed,False,True,False,True
-S341,St. Augustine,341,64,B. C. Dimick,annulled,annulled or cancelled,,8.0,2.0,single man,unknown,False,True,False,True
+S292,St. Augustine,292,63,John B. Evans,abandoned or never occupied,annulled or cancelled,,,,single man,not surveyed,True,False,True,True
+S291½,St. Augustine,291½,63,Francis Holden,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S293,St. Augustine,293,63,John Walters,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S294,St. Augustine,294,63,Cornelius Dupont,no outcome recorded,no outcome recorded,,,,single man,surveyed,False,False,True,True
+S295,St. Augustine,295,63,Ezra Harris,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S296,St. Augustine,296,63,A. G. Hurlburt,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S297,St. Augustine,297,63,Thomas H. Weightman,no outcome recorded,no outcome recorded,,,,head of family,not surveyed,False,False,True,True
+S298,St. Augustine,298,63,Clara Snair,abandoned or never occupied,annulled or cancelled,,,,head of family,not surveyed,True,False,True,True
+S300,St. Augustine,300,63,"H. E. Vincent, jr.",abandoned or never occupied,annulled or cancelled,,,,unknown,not surveyed,True,False,True,True
+S301,St. Augustine,301,63,H. E. Vincent,abandoned or never occupied,annulled or cancelled,,,,head of family,not surveyed,True,False,True,True
+S299,St. Augustine,299,63,H. E. Vincent,abandoned or never occupied,annulled or cancelled,,,,head of family,not surveyed,True,False,True,True
+S300½,St. Augustine,300½,63,T. D. Box,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S302,St. Augustine,302,63,Peter G. Hearne,no outcome recorded,no outcome recorded,,,,single man,surveyed,False,False,True,True
+S303,St. Augustine,303,63,James Garrow,no outcome recorded,no outcome recorded,,,,head of family,surveyed,False,False,True,True
+S304,St. Augustine,304,63,Augustin Frederick,abandoned or never occupied,annulled or cancelled,,8.0,1.0,head of family,not surveyed,True,False,True,True
+S305,St. Augustine,305,63,James Manahan,abandoned or never occupied,annulled or cancelled,,,,unknown,not surveyed,True,False,True,True
+S306,St. Augustine,306,63,Josephine Walter,abandoned or never occupied,annulled or cancelled,,,,unknown,not surveyed,True,False,True,True
+S307,St. Augustine,307,63,T. Douglass,abandoned or never occupied,annulled or cancelled,,,,single man,not surveyed,True,False,True,True
+S308,St. Augustine,308,63,F. J. Rudler,abandoned or never occupied,annulled or cancelled,,,,head of family,not surveyed,True,False,True,True
+S309,St. Augustine,309,63,J. T. Berry,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S310,St. Augustine,310,63,William M. Frazer,abandoned or never occupied,annulled or cancelled,,,,head of family,not surveyed,True,False,True,True
+S311,St. Augustine,311,63,Anthony Burdell,no outcome recorded,no outcome recorded,,,,unknown,not surveyed,False,False,True,True
+S312,St. Augustine,312,63,Isadore Bartow,no outcome recorded,no outcome recorded,,,,single man,not surveyed,False,False,True,True
+S313,St. Augustine,313,63,George H. Frazer,abandoned or never occupied,annulled or cancelled,,,,head of family,not surveyed,True,False,True,True
+S314,St. Augustine,314,63,J. L. Frazer,abandoned or never occupied,annulled or cancelled,,,,unknown,not surveyed,True,False,True,True
+S315,St. Augustine,315,63,Diana Thompson,abandoned or never occupied,annulled or cancelled,,,,head of family,not surveyed,True,False,True,True
+S316,St. Augustine,316,63,R. C. Thompson,abandoned or never occupied,annulled or cancelled,,,,single man,not surveyed,True,False,True,True
+S317,St. Augustine,317,63,William Bell,abandoned or never occupied,annulled or cancelled,,,,head of family,not surveyed,True,False,True,True
+S318,St. Augustine,318,63,John C. Leitner,abandoned or never occupied,annulled or cancelled,,,,single man,not surveyed,True,False,True,True
+S319,St. Augustine,319,63,Norman C. Cady,abandoned or never occupied,annulled or cancelled,,,,head of family,not surveyed,True,False,True,True
+S320,St. Augustine,320,63,Michael Gallaher,abandoned or never occupied,annulled or cancelled,,,,single man,not surveyed,True,False,True,True
+S321,St. Augustine,321,63,William A. Read,abandoned or never occupied,annulled or cancelled,,,,unknown,not surveyed,True,False,True,True
+S322,St. Augustine,322,63,Charles Kaple,abandoned or never occupied,annulled or cancelled,,,,head of family,not surveyed,True,False,True,True
+S323,St. Augustine,323,63,A. P. Rudler,abandoned or never occupied,annulled or cancelled,,,,single man,not surveyed,True,False,True,True
+S324,St. Augustine,324,63,J. S. M. Baldwin,abandoned or never occupied,annulled or cancelled,,,,head of family,not surveyed,True,False,True,True
+S325,St. Augustine,325,63,Theodore G. Hearn,abandoned or never occupied,annulled or cancelled,,,,single man,not surveyed,True,False,True,True
+S326,St. Augustine,326,63,John B. Stow,abandoned or never occupied,annulled or cancelled,,,,head of family,not surveyed,True,False,True,True
+S327,St. Augustine,327,63,Frederick Loring,abandoned or never occupied,annulled or cancelled,,,,unknown,not surveyed,True,False,True,True
+S328,St. Augustine,328,63,George Robinson,abandoned or never occupied,annulled or cancelled,,,,single man,not surveyed,True,False,True,True
+S329,St. Augustine,329,63,B. S. Newcomb,abandoned or never occupied,annulled or cancelled,,,,head of family,not surveyed,True,False,True,True
+S330,St. Augustine,330,63,Henrietta Pool,abandoned or never occupied,annulled or cancelled,,,,unknown,not surveyed,True,False,True,True
+S331,St. Augustine,331,63,Hiliard Burnham,no outcome recorded,no outcome recorded,,,,unknown,not surveyed,False,False,True,True
+S332,St. Augustine,332,63,Enos Withington,abandoned or never occupied,annulled or cancelled,,,,single man,not surveyed,True,False,True,True
+S333,St. Augustine,333,63,Evelina T. Pool,abandoned or never occupied,annulled or cancelled,,,,head of family,not surveyed,True,False,True,True
+S334,St. Augustine,334,63,C. A. M. Mitchell,abandoned or never occupied,annulled or cancelled,,,,single man,not surveyed,True,False,True,True
+S335,St. Augustine,335,63,Abraham Cato,no outcome recorded,no outcome recorded,,,,unknown,not surveyed,False,False,True,True
+S336,St. Augustine,336,63,Alexander Scranton,abandoned or never occupied,annulled or cancelled,,,,head of family,not surveyed,True,False,True,True
+S337,St. Augustine,337,63,Francis Richard,abandoned or never occupied,annulled or cancelled,,,,unknown,not surveyed,True,False,True,True
+S338,St. Augustine,338,63,John B. Murphy,abandoned or never occupied,annulled or cancelled,,,,unknown,not surveyed,True,False,True,True
+S339,St. Augustine,339,63,Mary Byrd,abandoned or never occupied,annulled or cancelled,,,,unknown,not surveyed,True,False,True,True
+S340,St. Augustine,340,63,Lucius S. Morris,abandoned or never occupied,annulled or cancelled,,,,single man,not surveyed,True,False,True,True
+S341,St. Augustine,341,64,B. C. Dimick,abandoned or never occupied,annulled or cancelled,,8.0,2.0,single man,unknown,True,False,True,True
 S342,St. Augustine,342,64,William M. Hight,no outcome recorded,no outcome recorded,,,,head of family,unknown,False,False,True,True
-S343,St. Augustine,343,64,Francis Midlam,annulled,annulled or cancelled,,,,head of family,unknown,False,True,False,True
+S343,St. Augustine,343,64,Francis Midlam,abandoned or never occupied,annulled or cancelled,,,,head of family,unknown,True,False,True,True
 S344,St. Augustine,344,64,Sebron Richardson,abandoned or never occupied,annulled or cancelled,,,,unknown,unknown,True,False,True,True
-S345,St. Augustine,345,64,George W. Ashby,annulled,annulled or cancelled,,,,single man,unknown,False,True,False,True
-S346,St. Augustine,346,64,Charles D. Young,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
+S345,St. Augustine,345,64,George W. Ashby,abandoned or never occupied,annulled or cancelled,,,,single man,unknown,True,False,True,True
+S346,St. Augustine,346,64,Charles D. Young,abandoned or never occupied,annulled or cancelled,,,,unknown,unknown,True,False,True,True
 S347,St. Augustine,347,64,Lawrence N. James,abandoned or never occupied,annulled or cancelled,,,,unknown,unknown,True,False,True,True
-S348,St. Augustine,348,64,Thaddeus S. Stoy,annulled,annulled or cancelled,,,,head of family,unknown,False,True,False,True
-S349,St. Augustine,349,64,Benjamin Douglass,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
-S350,St. Augustine,350,64,J. W. Weightman,annulled,annulled or cancelled,,,,single man,unknown,False,True,False,True
-S351,St. Augustine,351,64,Anna Winter,annulled,annulled or cancelled,,,,head of family,unknown,False,True,False,True
-S352,St. Augustine,352,64,William S. Alexander,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
-S353,St. Augustine,353,64,Eliza Attaway,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
-S354,St. Augustine,354,64,John P. Neyland,annulled,annulled or cancelled,,,,single man,unknown,False,True,False,True
-S355,St. Augustine,355,64,Paul Pritchard,annulled,annulled or cancelled,,,,head of family,unknown,False,True,False,True
-S356,St. Augustine,356,64,James H. Gardner,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
-S357,St. Augustine,357,64,James W. Lamkin,annulled,annulled or cancelled,,,,single man,unknown,False,True,False,True
-S358,St. Augustine,358,64,James Higginbotham,annulled,annulled or cancelled,,,,head of family,unknown,False,True,False,True
-S359,St. Augustine,359,64,Anthony G. Richards,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
-S360,St. Augustine,360,64,John R. Evertson,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
-S361,St. Augustine,361,64,Obadiah Stoddard,annulled,annulled or cancelled,,,,single man,unknown,False,True,False,True
-S362,St. Augustine,362,64,Rafael A. De la Torre,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
-S363,St. Augustine,363,64,Charles E. Sullivan,annulled,annulled or cancelled,,,,head of family,unknown,False,True,False,True
-S364,St. Augustine,364,64,Theodore J. Flotard,annulled,annulled or cancelled,,,,single man,unknown,False,True,False,True
-S365,St. Augustine,365,64,Adele Flotard,annulled,annulled or cancelled,,,,head of family,unknown,False,True,False,True
-S366,St. Augustine,366,64,Seymour Halliday,annulled,annulled or cancelled,,,,single man,unknown,False,True,False,True
-S367,St. Augustine,367,64,William Benson,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
-S368,St. Augustine,368,64,John G. McGillvary,annulled,annulled or cancelled,,,,unknown,unknown,False,True,False,True
+S348,St. Augustine,348,64,Thaddeus S. Stoy,abandoned or never occupied,annulled or cancelled,,,,head of family,unknown,True,False,True,True
+S349,St. Augustine,349,64,Benjamin Douglass,abandoned or never occupied,annulled or cancelled,,,,unknown,unknown,True,False,True,True
+S350,St. Augustine,350,64,J. W. Weightman,abandoned or never occupied,annulled or cancelled,,,,single man,unknown,True,False,True,True
+S351,St. Augustine,351,64,Anna Winter,abandoned or never occupied,annulled or cancelled,,,,head of family,unknown,True,False,True,True
+S352,St. Augustine,352,64,William S. Alexander,abandoned or never occupied,annulled or cancelled,,,,unknown,unknown,True,False,True,True
+S353,St. Augustine,353,64,Eliza Attaway,abandoned or never occupied,annulled or cancelled,,,,unknown,unknown,True,False,True,True
+S354,St. Augustine,354,64,John P. Neyland,abandoned or never occupied,annulled or cancelled,,,,single man,unknown,True,False,True,True
+S355,St. Augustine,355,64,Paul Pritchard,abandoned or never occupied,annulled or cancelled,,,,head of family,unknown,True,False,True,True
+S356,St. Augustine,356,64,James H. Gardner,abandoned or never occupied,annulled or cancelled,,,,unknown,unknown,True,False,True,True
+S357,St. Augustine,357,64,James W. Lamkin,abandoned or never occupied,annulled or cancelled,,,,single man,unknown,True,False,True,True
+S358,St. Augustine,358,64,James Higginbotham,abandoned or never occupied,annulled or cancelled,,,,head of family,unknown,True,False,True,True
+S359,St. Augustine,359,64,Anthony G. Richards,abandoned or never occupied,annulled or cancelled,,,,unknown,unknown,True,False,True,True
+S360,St. Augustine,360,64,John R. Evertson,abandoned or never occupied,annulled or cancelled,,,,unknown,unknown,True,False,True,True
+S361,St. Augustine,361,64,Obadiah Stoddard,abandoned or never occupied,annulled or cancelled,,,,single man,unknown,True,False,True,True
+S362,St. Augustine,362,64,Rafael A. De la Torre,abandoned or never occupied,annulled or cancelled,,,,unknown,unknown,True,False,True,True
+S363,St. Augustine,363,64,Charles E. Sullivan,abandoned or never occupied,annulled or cancelled,,,,head of family,unknown,True,False,True,True
+S364,St. Augustine,364,64,Theodore J. Flotard,abandoned or never occupied,annulled or cancelled,,,,single man,unknown,True,False,True,True
+S365,St. Augustine,365,64,Adele Flotard,abandoned or never occupied,annulled or cancelled,,,,head of family,unknown,True,False,True,True
+S366,St. Augustine,366,64,Seymour Halliday,abandoned or never occupied,annulled or cancelled,,,,single man,unknown,True,False,True,True
+S367,St. Augustine,367,64,William Benson,abandoned or never occupied,annulled or cancelled,,,,unknown,unknown,True,False,True,True
+S368,St. Augustine,368,64,John G. McGillvary,abandoned or never occupied,annulled or cancelled,,,,unknown,unknown,True,False,True,True
 S1,St. Augustine,1,65,Frederick Weedon,no outcome recorded,no outcome recorded,1842.0,10.0,11.0,head of family,not surveyed,False,False,True,True
 S2,St. Augustine,2,65,Jesse A. Brush,annulled,annulled or cancelled,1842.0,11.0,25.0,head of family,unknown,False,True,False,True
 S3,St. Augustine,3,65,John Simpson,no outcome recorded,no outcome recorded,1842.0,12.0,7.0,head of family,surveyed,False,False,True,True
@@ -1318,4 +1320,3 @@ S107,St. Augustine,107,65,"John Pellicier, jr",annulled,annulled or cancelled,18
 S108,St. Augustine,108,65,Andrew J. Pellicier,annulled,annulled or cancelled,1843.0,5.0,16.0,single man,unknown,False,True,False,True
 S109,St. Augustine,109,65,Francis Pellicier,annulled,annulled or cancelled,1843.0,5.0,16.0,single man,unknown,False,True,False,True
 S110,St. Augustine,110,65,Charlotte Ayeres,no outcome recorded,no outcome recorded,1843.0,5.0,16.0,head of family,not surveyed,False,False,True,True
-"N747,",Newnansville,"747,",60,William Scott,failed to prove settlement in one year,annulled or cancelled,,,,unknown,unknown,True,False,True,True
